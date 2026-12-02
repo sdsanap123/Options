@@ -10,13 +10,17 @@ import sys
 import json
 import subprocess
 import requests
+import threading
+import logging
 import streamlit.components.v1 as components
+
+logger = logging.getLogger(__name__)
 
 # Ensure local directories are in path
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from utils.tickers import ALL_CATEGORIES
-from utils.data_fetcher import analyze_ticker, fetch_batch_intraday_data
+from utils.data_fetcher import analyze_ticker, analyze_orb_vwap_index, fetch_batch_intraday_data
 from utils.stock_utils import load_equity_data
 from utils.ai_analyzer import score_signal, get_news_sentiment
 from utils.database import (
@@ -354,6 +358,96 @@ def _is_market_hours() -> bool:
     market_close = now_ist.replace(hour=15, minute=45, second=0, microsecond=0)
     return market_open <= now_ist <= market_close
 
+# ── Background Scanner Daemon Thread (Runs 24/7 on Server / Cloud) ───────────
+BACKGROUND_WORKER_STATUS = {
+    "is_running": False,
+    "last_scan_time": "Never",
+    "last_found_count": 0,
+    "last_error": None
+}
+
+def start_background_scanner():
+    """Starts a background daemon thread that scans markets and sends Telegram notifications even when browser tabs are closed."""
+    if BACKGROUND_WORKER_STATUS["is_running"]:
+        return
+
+    def _worker_loop():
+        BACKGROUND_WORKER_STATUS["is_running"] = True
+        logger.info("⚡ Background Scanner Daemon Thread Started!")
+        
+        while True:
+            try:
+                # Retrieve Telegram token & chat_id from environment or secrets
+                tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "")
+                tg_chat = os.getenv("TELEGRAM_CHAT_ID", "")
+                try:
+                    tg_token = tg_token or st.secrets.get("TELEGRAM_BOT_TOKEN", "")
+                    tg_chat = tg_chat or st.secrets.get("TELEGRAM_CHAT_ID", "")
+                except Exception:
+                    pass
+
+                # Check market hours
+                if _is_market_hours():
+                    default_tickers = ALL_CATEGORIES.get("High Beta / Options Active", ALL_CATEGORIES["Nifty 50"])
+                    batch_data, err_msg = fetch_batch_intraday_data(default_tickers, interval="5m", period="5d")
+                    
+                    found_signals = []
+                    if not err_msg and batch_data:
+                        for ticker in default_tickers:
+                            pre_fetched = batch_data.get(ticker)
+                            if ticker in ("^NSEI", "^BSESN"):
+                                res = analyze_orb_vwap_index(ticker, interval="5m", period="5d", pre_fetched_df=pre_fetched)
+                            else:
+                                res = analyze_ticker(
+                                    ticker, interval="5m", period="5d",
+                                    pre_fetched_df=pre_fetched,
+                                    st_period=10, st_multiplier=1.2, min_vol_ratio=1.5
+                                )
+                            if res and res.get('setup_triggered'):
+                                found_signals.append(res)
+                    
+                    BACKGROUND_WORKER_STATUS["last_scan_time"] = get_ist_now().strftime("%H:%M:%S IST")
+                    BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
+
+                    if found_signals:
+                        save_recommendations_batch(found_signals, validity_days=7)
+                        
+                        if tg_token and tg_chat:
+                            tg_lines = [f"⚡ <b>BACKGROUND SCANNER: SETUP DETECTED ({len(found_signals)})</b>\n"]
+                            for sig in found_signals[:10]:
+                                sym = sig['symbol'].replace('.NS', '')
+                                d = sig['direction']
+                                p = sig['current_price']
+                                sl = sig['stop_loss']
+                                t = sig.get('target_2_0', p)
+                                vr = sig['volume_ratio']
+                                rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
+                                emoji = "🟢" if d == "LONG" else "🔴"
+                                tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
+                            
+                            tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
+                            send_telegram_notification(tg_token, tg_chat, tg_msg)
+
+                    # Sleep 2 minutes between scans during market hours
+                    time.sleep(120)
+                else:
+                    BACKGROUND_WORKER_STATUS["last_scan_time"] = f"{get_ist_now().strftime('%H:%M:%S IST')} (Off-Market)"
+                    time.sleep(1800)
+
+            except Exception as e:
+                BACKGROUND_WORKER_STATUS["last_error"] = str(e)
+                time.sleep(180)
+
+    t = threading.Thread(target=_worker_loop, daemon=True)
+    t.start()
+
+@st.cache_resource
+def init_background_scanner():
+    start_background_scanner()
+    return True
+
+init_background_scanner()
+
 # Sidebar Configuration
 st.sidebar.markdown("### ⚙️ Scanner Settings")
 
@@ -397,11 +491,20 @@ st.sidebar.markdown("---")
 # 1. Ticker Source Selection
 ticker_source = st.sidebar.selectbox(
     "Select Ticker List",
-    options=["Nifty 50", "Bank Nifty", "High Beta / Options Active", "All NSE Stocks", "Custom List"],
-    index=2
+    options=["Nifty & Sensex Options", "Nifty 50", "Bank Nifty", "High Beta / Options Active", "All NSE Stocks", "Custom List"],
+    index=0
 )
 
-if ticker_source == "Custom List":
+if ticker_source == "Nifty & Sensex Options":
+    ns_map = {"NIFTY (^NSEI)": "^NSEI", "SENSEX (^BSESN)": "^BSESN"}
+    ns_selected = st.sidebar.multiselect(
+        "Select Index for VWAP + ORB (5m)",
+        options=list(ns_map.keys()),
+        default=list(ns_map.keys())
+    )
+    tickers = [ns_map[k] for k in ns_selected] or ["^NSEI", "^BSESN"]
+    st.sidebar.caption("📌 Strategy: 5-min VWAP + ORB (9:15–9:30) & PDH/PDL Break-Retest (ATM Options)")
+elif ticker_source == "Custom List":
     custom_input = st.sidebar.text_area(
         "Enter Tickers (comma-separated)",
         value="RELIANCE, HDFCBANK, TATAMOTORS, SBIN"
@@ -574,17 +677,25 @@ def run_scan():
         my_bar.progress(progress_val, text=f"Analyzing {symbol_name} ({idx+1}/{total})")
 
         pre_fetched = batch_data.get(ticker)
-        res = analyze_ticker(
-            ticker, 
-            interval=timeframe, 
-            period="5d", 
-            st_lookback=st_lookback, 
-            ignore_volume=ignore_vol,
-            pre_fetched_df=pre_fetched,
-            st_period=10,
-            st_multiplier=st_mult,
-            min_vol_ratio=vol_mult
-        )
+        if ticker in ("^NSEI", "^BSESN"):
+            res = analyze_orb_vwap_index(
+                ticker,
+                interval="5m",
+                period="5d",
+                pre_fetched_df=pre_fetched,
+            )
+        else:
+            res = analyze_ticker(
+                ticker, 
+                interval=timeframe, 
+                period="5d", 
+                st_lookback=st_lookback, 
+                ignore_volume=ignore_vol,
+                pre_fetched_df=pre_fetched,
+                st_period=10,
+                st_multiplier=st_mult,
+                min_vol_ratio=vol_mult
+            )
 
         if res:
             if res['setup_triggered']:
@@ -1287,3 +1398,8 @@ if auto_refresh:
         )
         time.sleep(3600)   # 1-hour heartbeat during off-hours
         st.rerun()
+
+st.sidebar.caption(
+    f"🤖 **Background Server Scanner:** {'🟢 Active' if BACKGROUND_WORKER_STATUS['is_running'] else '⚪ Stopped'} "
+    f"(Last scan: {BACKGROUND_WORKER_STATUS['last_scan_time']})"
+)

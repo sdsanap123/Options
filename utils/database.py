@@ -64,7 +64,10 @@ def _get_connection():
             import psycopg2
             from psycopg2.extras import RealDictCursor
             if "url" in cloud_cfg:
-                conn = psycopg2.connect(cloud_cfg["url"], cursor_factory=RealDictCursor)
+                url = cloud_cfg["url"]
+                if url.startswith("postgres://"):
+                    url = url.replace("postgres://", "postgresql://", 1)
+                conn = psycopg2.connect(url, cursor_factory=RealDictCursor)
             else:
                 conn = psycopg2.connect(
                     host=cloud_cfg.get("host", "localhost"),
@@ -72,6 +75,7 @@ def _get_connection():
                     dbname=cloud_cfg.get("dbname", cloud_cfg.get("database", "postgres")),
                     user=cloud_cfg.get("user", cloud_cfg.get("username", "postgres")),
                     password=cloud_cfg.get("password", ""),
+                    sslmode=cloud_cfg.get("sslmode", "require"),
                     cursor_factory=RealDictCursor
                 )
             return conn, 'postgres'

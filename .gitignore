@@ -1,0 +1,14 @@
+# Secrets & Environment variables
+.streamlit/secrets.toml
+.env
+
+# Python cache & build outputs
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Databases & local data
+*.db
+options_recommendations.db

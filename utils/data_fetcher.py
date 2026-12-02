@@ -348,3 +348,147 @@ def analyze_ticker(
     except Exception as e:
         logger.error(f"Error analyzing {symbol}: {str(e)}")
         return None
+
+
+def analyze_orb_vwap_index(
+    symbol: str,
+    interval: str = "5m",
+    period: str = "5d",
+    pre_fetched_df: Optional[pd.DataFrame] = None,
+) -> Optional[Dict]:
+    """
+    VWAP + Opening Range Breakout (ORB) 5-min strategy for NIFTY (^NSEI) & SENSEX (^BSESN) ATM options:
+    - Marks Previous Day High/Low (PDH/PDL) and First 15-min High/Low (9:15-9:30 AM ORB).
+    - Enters ATM options only when price breaks and retests one of these levels in alignment with 5-min VWAP.
+    """
+    df = pre_fetched_df.copy() if pre_fetched_df is not None else fetch_intraday_data(symbol, interval=interval, period=period)
+    if df is None or len(df) < 10:
+        return None
+
+    try:
+        df = df.copy()
+        if df.index.tz is not None:
+            df.index = df.index.tz_convert('Asia/Kolkata')
+        else:
+            df.index = df.index.tz_localize('Asia/Kolkata')
+
+        df['EMA_9'] = calculate_ema(df, period=9)
+        if df['Volume'].sum() > 0:
+            df['VWAP'] = calculate_vwap(df)
+        else:
+            # Index tickers on yfinance often report 0 volume; use intraday cumulative typical price mean
+            tp = (df['High'] + df['Low'] + df['Close']) / 3.0
+            df['VWAP'] = tp.groupby(df.index.date).expanding().mean().reset_index(level=0, drop=True)
+
+        st_df = calculate_supertrend(df, period=10, multiplier=1.2)
+        df = pd.concat([df, st_df], axis=1)
+        df['Vol_SMA20'] = df['Volume'].rolling(window=20).mean()
+
+        dates = sorted(set(df.index.date))
+        if len(dates) < 2:
+            return None
+
+        today_date = dates[-1]
+        prev_date = dates[-2]
+
+        prev_df = df[df.index.date == prev_date]
+        today_df = df[df.index.date == today_date]
+        if prev_df.empty or today_df.empty:
+            return None
+
+        pdh = float(prev_df['High'].max())
+        pdl = float(prev_df['Low'].min())
+
+        orb_df = today_df[(today_df.index.hour == 9) & (today_df.index.minute >= 15) & (today_df.index.minute < 30)]
+        orb_high = float(orb_df['High'].max()) if not orb_df.empty else float(today_df.iloc[0]['High'])
+        orb_low = float(orb_df['Low'].min()) if not orb_df.empty else float(today_df.iloc[0]['Low'])
+
+        post_orb = today_df[(today_df.index.hour > 9) | ((today_df.index.hour == 9) & (today_df.index.minute >= 30))]
+
+        row = today_df.iloc[-1]
+        close = float(row['Close'])
+        vwap = float(row['VWAP']) if not pd.isna(row['VWAP']) else close
+        ema_9 = float(row['EMA_9']) if not pd.isna(row['EMA_9']) else close
+        st_line = float(row['ST_Line']) if 'ST_Line' in row and not pd.isna(row['ST_Line']) else close
+        volume = float(row['Volume'])
+        vol_sma = float(row['Vol_SMA20']) if 'Vol_SMA20' in row and not pd.isna(row['Vol_SMA20']) and row['Vol_SMA20'] > 0 else 0.0
+
+        step = 50 if "NSEI" in symbol.upper() else 100
+        atm_strike = int(round(close / step) * step)
+        index_name = "NIFTY" if "NSEI" in symbol.upper() else "SENSEX"
+
+        direction = 'N/A'
+        setup_triggered = False
+        retested_level = None
+        sl_source = 'N/A'
+        stop_loss = close
+
+        if len(post_orb) >= 2:
+            prior = post_orb.iloc[:-1]
+            # Check LONG (above VWAP, break & retest of PDH or ORB High)
+            if close > vwap:
+                for lvl_name, lvl_val in [("PDH", pdh), ("ORB High", orb_high)]:
+                    broke = (prior['Close'] > lvl_val).any()
+                    retested = float(row['Low']) <= lvl_val * 1.0015 and close > lvl_val
+                    if broke and retested:
+                        direction = 'LONG'
+                        setup_triggered = True
+                        retested_level = lvl_name
+                        stop_loss = min(float(row['Low']), lvl_val * 0.999)
+                        sl_source = f"{lvl_name} Retest ({lvl_val:.2f})"
+                        break
+
+            # Check SHORT (below VWAP, break & retest of PDL or ORB Low)
+            if not setup_triggered and close < vwap:
+                for lvl_name, lvl_val in [("PDL", pdl), ("ORB Low", orb_low)]:
+                    broke = (prior['Close'] < lvl_val).any()
+                    retested = float(row['High']) >= lvl_val * 0.9985 and close < lvl_val
+                    if broke and retested:
+                        direction = 'SHORT'
+                        setup_triggered = True
+                        retested_level = lvl_name
+                        stop_loss = max(float(row['High']), lvl_val * 1.001)
+                        sl_source = f"{lvl_name} Retest ({lvl_val:.2f})"
+                        break
+
+        risk = abs(close - stop_loss) if setup_triggered else 0.0
+        if risk == 0 and setup_triggered:
+            risk = close * 0.002
+            stop_loss = close - risk if direction == 'LONG' else close + risk
+
+        target_1_5 = (close + 1.5 * risk) if direction == 'LONG' else (close - 1.5 * risk) if direction == 'SHORT' else close
+        target_2_0 = (close + 2.0 * risk) if direction == 'LONG' else (close - 2.0 * risk) if direction == 'SHORT' else close
+        opt_type = "CE" if direction == 'LONG' else "PE" if direction == 'SHORT' else "ATM"
+        atm_option = f"{index_name} {atm_strike} {opt_type}"
+
+        return {
+            'symbol': symbol,
+            'index_name': index_name,
+            'timestamp': df.index[-1].strftime('%H:%M:%S') if hasattr(df.index[-1], 'strftime') else str(df.index[-1]),
+            'direction': direction,
+            'current_price': close,
+            'vwap': vwap,
+            'ema_9': ema_9,
+            'supertrend': st_line,
+            'volume': volume,
+            'vol_sma20': vol_sma,
+            'volume_ratio': volume / vol_sma if vol_sma > 0 else 0.0,
+            'stop_loss': stop_loss,
+            'sl_source': sl_source,
+            'target_1_5': target_1_5,
+            'target_2_0': target_2_0,
+            'risk': risk,
+            'df': df.tail(50),
+            'candle_type': '5m ORB+VWAP',
+            'setup_triggered': setup_triggered,
+            'strategy': 'VWAP + ORB (5m)',
+            'pdh': pdh,
+            'pdl': pdl,
+            'orb_high': orb_high,
+            'orb_low': orb_low,
+            'atm_option': atm_option,
+            'retested_level': retested_level,
+        }
+    except Exception as e:
+        logger.error(f"Error in ORB+VWAP analysis for {symbol}: {str(e)}")
+        return None

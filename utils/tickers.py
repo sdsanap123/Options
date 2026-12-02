@@ -26,7 +26,12 @@ HIGH_BETA_OPTIONS_TICKERS = [
     "PFC.NS", "RECLTD.NS", "JINDALSTEL.NS", "COALINDIA.NS", "ONGC.NS"
 ]
 
+NIFTY_SENSEX_TICKERS = [
+    "^NSEI", "^BSESN"
+]
+
 ALL_CATEGORIES = {
+    "Nifty & Sensex Options": NIFTY_SENSEX_TICKERS,
     "Nifty 50": NIFTY_50_TICKERS,
     "Bank Nifty": BANK_NIFTY_TICKERS,
     "High Beta / Options Active": HIGH_BETA_OPTIONS_TICKERS
