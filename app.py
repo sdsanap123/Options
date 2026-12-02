@@ -14,6 +14,15 @@ import threading
 import logging
 import streamlit.components.v1 as components
 
+logging.basicConfig(
+    level=logging.DEBUG,
+    format="%(asctime)s [%(levelname)s] %(name)s:%(lineno)d - %(message)s",
+    handlers=[
+        logging.StreamHandler(sys.stdout),
+        logging.FileHandler("debug.log", encoding="utf-8")
+    ],
+    force=True
+)
 logger = logging.getLogger(__name__)
 
 # Ensure local directories are in path

@@ -71,7 +71,7 @@ def fetch_batch_intraday_data(tickers: List[str], interval: str = "5m", period: 
     ticker_map = {}  # Maps standardized back to original input symbol
     for t in tickers:
         std_t = t
-        if not std_t.endswith('.NS') and '.' not in std_t:
+        if not std_t.startswith('^') and not std_t.endswith('.NS') and '.' not in std_t:
             std_t += '.NS'
         standardized_tickers.append(std_t)
         ticker_map[std_t] = t
