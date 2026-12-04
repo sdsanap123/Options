@@ -286,8 +286,8 @@ def analyze_ticker(
             entry_long = s_high + 0.05 * s_atr
             entry_short = s_low - 0.05 * s_atr
 
-            long_triggered = long_armed and (live_high >= entry_long) and vol_condition
-            short_triggered = short_armed and (live_low <= entry_short) and vol_condition
+            long_triggered = long_armed and (live_high >= entry_long) and (live_close >= entry_long) and vol_condition
+            short_triggered = short_armed and (live_low <= entry_short) and (live_close <= entry_short) and vol_condition
 
             if long_triggered or short_triggered:
                 direction = "LONG" if long_triggered else "SHORT"
