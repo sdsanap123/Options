@@ -498,9 +498,14 @@ with st.sidebar.expander("🔐 Upstox Data Feed", expanded=not _upstox.is_config
             st.rerun()
     else:
         st.info("Using yfinance fallback. Login to enable real-time Upstox data.")
+        if not (_upstox_key and _upstox_secret):
+            _upstox_key = st.text_input("Upstox API Key", value=_upstox_key, key="upstox_api_key_input")
+            _upstox_secret = st.text_input("Upstox API Secret", value=_upstox_secret, type="password", key="upstox_api_secret_input")
         if _upstox_key and _upstox_secret:
             _login_url = _upstox.get_login_url(_upstox_key, _upstox_redirect)
             st.link_button("🔑 Login with Upstox", _login_url, use_container_width=True)
+        else:
+            st.caption("Enter API Key & Secret above (or in Streamlit Secrets) to enable 1-click login.")
         _manual_tok = st.text_input("Or paste Access Token", type="password", key="upstox_manual_tok")
         if _manual_tok:
             os.environ["UPSTOX_ACCESS_TOKEN"] = _manual_tok.strip()
