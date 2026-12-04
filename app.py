@@ -457,7 +457,55 @@ def init_background_scanner():
 
 init_background_scanner()
 
+# ── Upstox OAuth & Secrets Sync ────────────────────────────────────────────────
+from utils import upstox_client as _upstox
+
+def _get_secret(key: str, default: str = "") -> str:
+    val = os.getenv(key, "")
+    if not val:
+        try:
+            val = st.secrets.get(key, default)
+        except Exception:
+            val = default
+    return str(val or default)
+
+if not os.getenv("UPSTOX_ACCESS_TOKEN"):
+    _sec_tok = _get_secret("UPSTOX_ACCESS_TOKEN")
+    if _sec_tok:
+        os.environ["UPSTOX_ACCESS_TOKEN"] = _sec_tok
+
+_upstox_key = _get_secret("UPSTOX_API_KEY")
+_upstox_secret = _get_secret("UPSTOX_API_SECRET")
+_upstox_redirect = _get_secret("UPSTOX_REDIRECT_URI", "http://localhost:8501")
+
+# Handle OAuth redirect callback (?code=...)
+if "code" in st.query_params and _upstox_key and _upstox_secret:
+    _auth_code = st.query_params["code"]
+    _new_token = _upstox.exchange_code_for_token(_auth_code, _upstox_key, _upstox_secret, _upstox_redirect)
+    if _new_token:
+        os.environ["UPSTOX_ACCESS_TOKEN"] = _new_token
+        st.session_state["upstox_token"] = _new_token
+        st.query_params.clear()
+        st.rerun()
+
 # Sidebar Configuration
+with st.sidebar.expander("🔐 Upstox Data Feed", expanded=not _upstox.is_configured()):
+    if _upstox.is_configured():
+        st.success("Connected to Upstox API")
+        if st.button("Disconnect Upstox", use_container_width=True):
+            os.environ.pop("UPSTOX_ACCESS_TOKEN", None)
+            st.session_state.pop("upstox_token", None)
+            st.rerun()
+    else:
+        st.info("Using yfinance fallback. Login to enable real-time Upstox data.")
+        if _upstox_key and _upstox_secret:
+            _login_url = _upstox.get_login_url(_upstox_key, _upstox_redirect)
+            st.link_button("🔑 Login with Upstox", _login_url, use_container_width=True)
+        _manual_tok = st.text_input("Or paste Access Token", type="password", key="upstox_manual_tok")
+        if _manual_tok:
+            os.environ["UPSTOX_ACCESS_TOKEN"] = _manual_tok.strip()
+            st.rerun()
+
 st.sidebar.markdown("### ⚙️ Scanner Settings")
 
 # ── AI Settings ───────────────────────────────────────────────────────────────
@@ -1092,8 +1140,8 @@ with tab1:
 <div class="metric-value vol-breakout">{vol_ratio:.1f}x</div>
 </div>
 <div>
-<div class="metric-label">Entry Range (9EMA – VWAP)</div>
-<div class="metric-value" style="font-size: 1.1rem; font-weight: 500;">₹{min(ema_9, vwap):.2f} – ₹{max(ema_9, vwap):.2f}</div>
+<div class="metric-label">{'Entry Trigger (Stop)' if signal.get('entry_stop') else 'Entry Range (9EMA – VWAP)'}</div>
+<div class="metric-value" style="font-size: 1.1rem; font-weight: 500;">{f"₹{signal['entry_stop']:.2f}" if signal.get('entry_stop') else f"₹{min(ema_9, vwap):.2f} – ₹{max(ema_9, vwap):.2f}"}</div>
 </div>
 <div>
 <div class="metric-label">Candle Type</div>

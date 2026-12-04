@@ -4,15 +4,27 @@ import numpy as np
 import logging
 import requests
 from typing import Dict, Optional, List, Tuple
-from utils.indicators import calculate_ema, calculate_vwap, calculate_supertrend
+from utils.indicators import (
+    calculate_ema,
+    calculate_vwap,
+    calculate_supertrend,
+    calculate_atr,
+    add_compression_signals,
+)
+from utils import upstox_client
 
 logger = logging.getLogger(__name__)
 
 def fetch_intraday_data(symbol: str, interval: str = "5m", period: str = "5d") -> Optional[pd.DataFrame]:
     """
     Fetch historical intraday data for a given symbol.
-    period='5d' or '2d' ensures enough data for indicators like 20-period SMA/EMA.
+    Uses Upstox API v2 when UPSTOX_ACCESS_TOKEN is set, with yfinance fallback.
     """
+    if upstox_client.is_configured():
+        df_upstox = upstox_client.fetch_intraday_upstox(symbol, interval=interval, period=period)
+        if df_upstox is not None and not df_upstox.empty:
+            return df_upstox
+
     ticker_symbol = symbol
     if not ticker_symbol.endswith('.NS') and '.' not in ticker_symbol:
         ticker_symbol += '.NS'
@@ -65,6 +77,11 @@ def fetch_batch_intraday_data(tickers: List[str], interval: str = "5m", period: 
     """
     if not tickers:
         return {}, "No tickers specified."
+
+    if upstox_client.is_configured():
+        results = upstox_client.fetch_batch_upstox(tickers, interval=interval, period=period)
+        if results:
+            return results, None
 
     # Standardize tickers to have .NS suffix if needed
     standardized_tickers = []
@@ -196,6 +213,9 @@ def analyze_ticker(
         # Calculate Indicators
         df['EMA_9'] = calculate_ema(df, period=9)
         df['VWAP'] = calculate_vwap(df)
+        df['ATR_14'] = calculate_atr(df, period=14)
+        df['VWAP_Slope'] = df['VWAP'] - df['VWAP'].shift(3)
+        df = add_compression_signals(df)
         
         st_df = calculate_supertrend(df, period=st_period, multiplier=st_multiplier)
         df = pd.concat([df, st_df], axis=1)
@@ -207,102 +227,98 @@ def analyze_ticker(
         tf_minutes = int(interval.replace('m', '')) if 'm' in interval else 5
         tf_seconds = tf_minutes * 60.0
 
-        # Check candles (live candle offset=-1 evaluated first, then closed offset=-2)
-        for offset in [-1, -2]:
-            if abs(offset) > len(df):
-                continue
-                
-            row = df.iloc[offset]
-            
-            close = float(row['Close'])
-            volume = float(row['Volume'])
-            vol_sma = float(row['Vol_SMA20']) if 'Vol_SMA20' in row and row['Vol_SMA20'] > 0 else 0
-            vwap = float(row['VWAP'])
-            ema_9 = float(row['EMA_9'])
-            st_line = float(row['ST_Line'])
-            st_dir = int(row['ST_Direction'])
-            
-            # Time-Weighted Projected Volume Calculation on Live Candle
-            if offset == -1 and vol_sma > 0:
+        # Regime + Setup evaluated on closed candle (-2); Trigger evaluated on live candle (-1)
+        if len(df) >= 2:
+            setup_row = df.iloc[-2]
+            live_row = df.iloc[-1]
+
+            s_close = float(setup_row['Close'])
+            s_high = float(setup_row['High'])
+            s_low = float(setup_row['Low'])
+            s_vwap = float(setup_row['VWAP'])
+            s_ema9 = float(setup_row['EMA_9'])
+            s_atr = float(setup_row['ATR_14']) if pd.notna(setup_row['ATR_14']) else s_close * 0.002
+            s_vwap_slope = float(setup_row['VWAP_Slope']) if pd.notna(setup_row['VWAP_Slope']) else 0.0
+            s_st_dir = int(setup_row['ST_Direction'])
+            s_compressed = bool(setup_row.get('inside_bar', False) or setup_row.get('NR7', False))
+
+            # 1. Regime filter (direction only)
+            bullish_regime = (s_st_dir == 1) and (s_vwap_slope > 0)
+            bearish_regime = (s_st_dir == -1) and (s_vwap_slope < 0)
+
+            if st_lookback > 0:
+                start_idx = max(0, len(df) - 2 - st_lookback)
+                end_idx = len(df) - 1
+                trigger_window = df.iloc[start_idx:end_idx]
+                bullish_regime = bullish_regime and trigger_window['ST_Buy_Trigger'].any()
+                bearish_regime = bearish_regime and trigger_window['ST_Sell_Trigger'].any()
+
+            # 2. Setup (closed candle): ATR-based pullback to value OR compression, and not extended
+            near_value_long = min(abs(s_low - s_vwap), abs(s_low - s_ema9)) <= 0.3 * s_atr
+            near_value_short = min(abs(s_high - s_vwap), abs(s_high - s_ema9)) <= 0.3 * s_atr
+
+            not_extended_long = (s_close - s_vwap) < 1.5 * s_atr
+            not_extended_short = (s_vwap - s_close) < 1.5 * s_atr
+
+            long_armed = bullish_regime and (near_value_long or s_compressed) and not_extended_long
+            short_armed = bearish_regime and (near_value_short or s_compressed) and not_extended_short
+
+            # 3. Trigger (live candle): break of setup_high/low + buffer
+            live_close = float(live_row['Close'])
+            live_high = float(live_row['High'])
+            live_low = float(live_row['Low'])
+            live_volume = float(live_row['Volume'])
+            vol_sma = float(live_row['Vol_SMA20']) if 'Vol_SMA20' in live_row and live_row['Vol_SMA20'] > 0 else 0
+
+            if vol_sma > 0:
                 try:
                     candle_ts = df.index[-1]
                     now_ts = pd.Timestamp.now(tz=candle_ts.tz) if candle_ts.tz is not None else pd.Timestamp.now()
-                    elapsed_sec = (now_ts - candle_ts).total_seconds()
-                    # Bound elapsed seconds between 10s and tf_seconds
-                    elapsed_sec = max(10.0, min(tf_seconds, elapsed_sec))
-                    projected_volume = (volume / elapsed_sec) * tf_seconds
-                    effective_vol_ratio = projected_volume / vol_sma
+                    elapsed_sec = max(10.0, min(tf_seconds, (now_ts - candle_ts).total_seconds()))
+                    effective_vol_ratio = ((live_volume / elapsed_sec) * tf_seconds) / vol_sma
                 except Exception:
-                    effective_vol_ratio = volume / vol_sma if vol_sma > 0 else 0
+                    effective_vol_ratio = live_volume / vol_sma
             else:
-                effective_vol_ratio = volume / vol_sma if vol_sma > 0 else 0
+                effective_vol_ratio = 0.0
 
-            # 1. Volume Velocity Condition
             vol_condition = ignore_volume or (effective_vol_ratio > min_vol_ratio)
-            
-            # 2. Background Trend State Filter (Supertrend 10, 1.2)
-            state_long = st_dir == 1
-            state_short = st_dir == -1
-            
-            if st_lookback > 0:
-                start_idx = max(0, len(df) + offset - st_lookback)
-                end_idx = len(df) + offset + 1
-                trigger_window = df.iloc[start_idx:end_idx]
-                state_long = state_long and trigger_window['ST_Buy_Trigger'].any()
-                state_short = state_short and trigger_window['ST_Sell_Trigger'].any()
 
-            # 3. Proximity to Value Filter (within 0.1% distance of VWAP or 9 EMA)
-            # Long: Close > VWAP and within 0.1% of VWAP or 9 EMA
-            vwap_dist_long = (close - vwap) / vwap
-            ema_dist = abs(close - ema_9) / ema_9
-            prox_long = (close > vwap) and (vwap_dist_long <= 0.001 or ema_dist <= 0.001)
+            entry_long = s_high + 0.05 * s_atr
+            entry_short = s_low - 0.05 * s_atr
 
-            # Short: Close < VWAP and within 0.1% of VWAP or 9 EMA
-            vwap_dist_short = (vwap - close) / vwap
-            prox_short = (close < vwap) and (vwap_dist_short <= 0.001 or ema_dist <= 0.001)
+            long_triggered = long_armed and (live_high >= entry_long) and vol_condition
+            short_triggered = short_armed and (live_low <= entry_short) and vol_condition
 
-            # 4. Micro-Breakout Filter (vs previous closed candle offset -2)
-            prev_row = df.iloc[offset - 1] if len(df) >= abs(offset - 1) else row
-            prev_high = float(prev_row['High'])
-            prev_low = float(prev_row['Low'])
+            if long_triggered or short_triggered:
+                direction = "LONG" if long_triggered else "SHORT"
+                entry_price = entry_long if direction == "LONG" else entry_short
 
-            micro_breakout_long = close > prev_high
-            micro_breakout_short = close < prev_low
-
-            is_long_setup = vol_condition and state_long and prox_long and micro_breakout_long
-            is_short_setup = vol_condition and state_short and prox_short and micro_breakout_short
-            
-            if is_long_setup or is_short_setup:
-                direction = "LONG" if is_long_setup else "SHORT"
-                
-                # Stop Loss Placement & Risk Floor (0.05%)
                 if direction == "LONG":
-                    sl_raw = min(ema_9, vwap)
+                    sl_raw = s_low - 0.1 * s_atr
+                    risk = max(abs(entry_price - sl_raw), entry_price * 0.0005)
+                    stop_loss = entry_price - risk
+                    target_1_5 = entry_price + (1.5 * risk)
+                    target_2_0 = entry_price + (2.0 * risk)
+                    sl_source = "Setup Low - 0.1*ATR"
                 else:
-                    sl_raw = max(ema_9, vwap)
-                    
-                risk = max(abs(close - sl_raw), close * 0.0005)
-                
-                if direction == "LONG":
-                    stop_loss = close - risk
-                    target_1_5 = close + (1.5 * risk)
-                    target_2_0 = close + (2.0 * risk)
-                    sl_source = "min(9 EMA, VWAP)"
-                else:
-                    stop_loss = close + risk
-                    target_1_5 = close - (1.5 * risk)
-                    target_2_0 = close - (2.0 * risk)
-                    sl_source = "max(9 EMA, VWAP)"
-                    
+                    sl_raw = s_high + 0.1 * s_atr
+                    risk = max(abs(sl_raw - entry_price), entry_price * 0.0005)
+                    stop_loss = entry_price + risk
+                    target_1_5 = entry_price - (1.5 * risk)
+                    target_2_0 = entry_price - (2.0 * risk)
+                    sl_source = "Setup High + 0.1*ATR"
+
+                setup_tag = "Compression" if s_compressed else "Pullback"
                 return {
                     'symbol': symbol,
-                    'timestamp': df.index[offset].strftime('%H:%M:%S') if hasattr(df.index[offset], 'strftime') else str(df.index[offset]),
+                    'timestamp': df.index[-1].strftime('%H:%M:%S') if hasattr(df.index[-1], 'strftime') else str(df.index[-1]),
                     'direction': direction,
-                    'current_price': close,
-                    'vwap': vwap,
-                    'ema_9': ema_9,
-                    'supertrend': st_line,
-                    'volume': volume,
+                    'current_price': live_close,
+                    'entry_stop': entry_price,
+                    'vwap': float(live_row['VWAP']),
+                    'ema_9': float(live_row['EMA_9']),
+                    'supertrend': float(live_row['ST_Line']),
+                    'volume': live_volume,
                     'vol_sma20': vol_sma,
                     'volume_ratio': effective_vol_ratio,
                     'stop_loss': stop_loss,
@@ -311,7 +327,7 @@ def analyze_ticker(
                     'target_2_0': target_2_0,
                     'risk': risk,
                     'df': df.tail(50),
-                    'candle_type': 'Live Candle (-1)' if offset == -1 else 'Closed Candle (-2)',
+                    'candle_type': f'Trigger ({setup_tag})',
                     'setup_triggered': True
                 }
                 

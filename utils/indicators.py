@@ -5,6 +5,24 @@ def calculate_ema(df: pd.DataFrame, period: int = 9, column: str = 'Close') -> p
     """Calculate Exponential Moving Average."""
     return df[column].ewm(span=period, adjust=False).mean()
 
+def calculate_atr(df: pd.DataFrame, period: int = 14) -> pd.Series:
+    """Calculate Average True Range (Wilder's EMA)."""
+    high, low, close = df['High'], df['Low'], df['Close']
+    tr = pd.concat([
+        high - low,
+        (high - close.shift(1)).abs(),
+        (low - close.shift(1)).abs(),
+    ], axis=1).max(axis=1)
+    return tr.ewm(alpha=1 / period, adjust=False).mean()
+
+def add_compression_signals(df: pd.DataFrame) -> pd.DataFrame:
+    """Add inside_bar and NR7 (narrowest range of last 7 candles) flags."""
+    df = df.copy()
+    candle_range = df['High'] - df['Low']
+    df['inside_bar'] = (df['High'] < df['High'].shift(1)) & (df['Low'] > df['Low'].shift(1))
+    df['NR7'] = candle_range == candle_range.rolling(7).min()
+    return df
+
 def calculate_vwap(df: pd.DataFrame) -> pd.Series:
     """
     Calculate intraday Volume Weighted Average Price (VWAP).
