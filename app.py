@@ -1065,7 +1065,7 @@ if st.session_state.get('notify_signals'):
 
 # ── Layout Tabs ────────────────────────────────────────────────────────────────
 
-tab1, tab2, tab3 = st.tabs(["🔥 Active Signals & Charts", "📋 All Scanned Tickers", "💾 Saved Recommendations DB"])
+tab1, tab2, tab3, tab4 = st.tabs(["🔥 Active Signals & Charts", "📋 All Scanned Tickers", "💾 Saved Recommendations DB", "📊 Signal Backtester"])
 
 # TAB 1: Active Signals
 with tab1:
@@ -1465,3 +1465,9 @@ st.sidebar.caption(
     f"🤖 **Background Server Scanner:** {'🟢 Active' if BACKGROUND_WORKER_STATUS['is_running'] else '⚪ Stopped'} "
     f"(Last scan: {BACKGROUND_WORKER_STATUS['last_scan_time']})"
 )
+
+
+# TAB 4: Signal Backtester
+with tab4:
+    import backtest_app
+    backtest_app.main()
