@@ -194,14 +194,10 @@ def main():
     st.subheader("📊 Options Signal Backtester")
     c_src, c_cfg = st.columns(2)
     with c_src:
-        source = st.radio("Load signals from:", ["Upload CSV / JSON", "Local SQLite DB"], horizontal=True)
         raw_df = pd.DataFrame()
-        if source == "Upload CSV / JSON":
-            uploaded = st.file_uploader("Upload telegram_chat.csv or signals.json", type=["csv", "json"])
-            if uploaded:
-                raw_df = load_from_csv(uploaded) if uploaded.name.endswith(".csv") else load_from_json(uploaded)
-        else:
-            raw_df = load_from_db()
+        uploaded = st.file_uploader("Upload telegram_chat.csv or signals.json", type=["csv", "json"])
+        if uploaded:
+            raw_df = load_from_csv(uploaded) if uploaded.name.endswith(".csv") else load_from_json(uploaded)
 
     with c_cfg:
         c_i, c_l = st.columns(2)
