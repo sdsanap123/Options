@@ -767,11 +767,9 @@ def run_scan():
                     close = res['current_price']
                     res['target_custom'] = close + (rr_factor * risk) if res['direction'] == 'LONG' else close - (rr_factor * risk)
 
-                    # ── Signal Guards: 15:00 cutoff, SHORT 5x vol gate, Upstox OI Walls ──
+                    # ── Signal Guards: 15:00 cutoff, Upstox OI Walls ──
                     _now_ist = datetime.now(pytz.timezone("Asia/Kolkata"))
                     if _now_ist.hour >= 15:
-                        continue
-                    if res['direction'] == 'SHORT' and not ignore_vol and res['volume_ratio'] < 5.0:
                         continue
                     if _upstox.is_configured():
                         from backtest_app import fetch_upstox_oi
