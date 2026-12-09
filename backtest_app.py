@@ -245,6 +245,12 @@ def main():
             st.plotly_chart(px.line(valid_sorted, x="timestamp", y="cum_r", title="Cumulative R-Multiple"), use_container_width=True)
 
         st.dataframe(res, use_container_width=True)
+        st.download_button(
+            "⬇️ Export Backtest CSV",
+            data=res.to_csv(index=False).encode("utf-8"),
+            file_name=f"backtest_results_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv",
+            mime="text/csv",
+        )
 
 
 if __name__ == "__main__":
