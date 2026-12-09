@@ -1388,8 +1388,8 @@ with tab3:
 
         # Recommendation Details Expander
         st.markdown("#### 🔍 Detailed Recommendation Cards & Actions")
-        for rec in db_recs:
-            rec_id = rec['id']
+        for rec_idx, rec in enumerate(db_recs):
+            rec_id = rec.get('id', rec_idx)
             sym = rec['symbol']
             dir_str = rec['direction']
             ts = rec['timestamp_ist']
