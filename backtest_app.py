@@ -128,7 +128,7 @@ def fetch_upstox_oi(symbol: str) -> dict:
 
 
 # --- 3. Backtest Engine ---
-def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int = 1) -> pd.DataFrame:
+def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int = 1, check_next_day_10am: bool = False) -> pd.DataFrame:
     results = []
     progress = st.progress(0)
     total = len(df)
@@ -142,6 +142,8 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
         if not ohlc.empty:
             ohlc.index = pd.to_datetime(ohlc.index).tz_localize(None)
             end_ts = ts + timedelta(days=lookahead_days)
+            if check_next_day_10am and ts.hour >= 14 and (ts.hour > 14 or ts.minute >= 30):
+                end_ts = (ts + timedelta(days=1)).replace(hour=10, minute=0, second=0)
             bars = ohlc[(ohlc.index >= ts) & (ohlc.index <= end_ts)]
             if bars.empty:
                 bars = ohlc[ohlc.index >= ts]
@@ -209,13 +211,14 @@ def main():
 
     f1, f2, f3, f4 = st.columns(4)
     dirs = f1.multiselect("Direction", ["LONG", "SHORT"], default=["LONG", "SHORT"])
-    min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=0.0, step=0.5)
+    min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=3.0, step=0.5)
     min_ai = f3.number_input("Min AI Score", min_value=0, max_value=100, value=0, step=5)
     min_rr = f4.number_input("Min R:R", min_value=0.0, value=1.5, step=0.25)
 
-    q1, q2 = st.columns(2)
+    q1, q2, q3 = st.columns(3)
     skip_pre_open = q1.checkbox("Filter out pre-09:15 signals", value=True)
     require_short_oi = q2.checkbox("Require bearish OI (PCR <= 1.0) for SHORTs (uses Live OI)", value=False)
+    check_next_day_10am = q3.checkbox("Check late entries (>=14:30) through next day 10:00 AM", value=True)
 
     filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
     if skip_pre_open:
@@ -239,7 +242,7 @@ def main():
     st.write(f"Loaded **{len(filtered)}** signals (after filters).")
 
     if st.button("🚀 Run Backtest", type="primary"):
-        res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead)
+        res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead, check_next_day_10am=check_next_day_10am)
         if fetch_oi or require_short_oi:
             oi_map = {sym: fetch_upstox_oi(sym) for sym in res["symbol"].unique()}
             res["pcr"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("pcr"))
