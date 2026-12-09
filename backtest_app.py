@@ -207,12 +207,39 @@ def main():
         raw_df["date_only"] = pd.to_datetime(raw_df["timestamp"]).dt.date
         raw_df = raw_df.drop_duplicates(subset=["symbol", "direction", "date_only"]).drop(columns=["date_only"])
 
+<<<<<<< Updated upstream
     f1, f2, f3 = st.columns(3)
     dirs = f1.multiselect("Direction", ["LONG", "SHORT"], default=["LONG", "SHORT"])
     min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=0.0, step=0.5)
     min_ai = f3.number_input("Min AI Score", min_value=0, max_value=100, value=0, step=5)
 
     filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
+=======
+    f1, f2, f3, f4 = st.columns(4)
+    dirs = f1.multiselect("Direction", ["LONG", "SHORT"], default=["LONG", "SHORT"])
+    min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=0.0, step=0.5)
+    min_ai = f3.number_input("Min AI Score", min_value=0, max_value=100, value=0, step=5)
+    min_rr = f4.number_input("Min R:R", min_value=0.0, value=1.5, step=0.25)
+
+    q1, q2 = st.columns(2)
+    skip_pre_open = q1.checkbox("Filter out pre-09:15 signals", value=True)
+    require_short_oi = q2.checkbox("Require bearish OI (PCR <= 1.0) for SHORTs (uses Live OI)", value=False)
+
+    filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
+    if skip_pre_open:
+        filtered = filtered[pd.to_datetime(filtered["timestamp"]).dt.time >= pd.to_datetime("09:15").time()]
+
+    # Enforce valid SL/Target direction and minimum R:R
+    is_long = filtered["direction"] == "LONG"
+    valid_long = is_long & (filtered["sl"] < filtered["entry"]) & (filtered["entry"] < filtered["target"])
+    valid_short = (~is_long) & (filtered["target"] < filtered["entry"]) & (filtered["entry"] < filtered["sl"])
+    filtered = filtered[valid_long | valid_short].copy()
+    if min_rr > 0:
+        risk = (filtered["entry"] - filtered["sl"]).abs()
+        reward = (filtered["target"] - filtered["entry"]).abs()
+        filtered = filtered[(risk > 0) & ((reward / risk) >= min_rr)]
+
+>>>>>>> Stashed changes
     if min_vol > 0:
         filtered = filtered[filtered["vol_ratio"].fillna(0) >= min_vol]
     if min_ai > 0:
@@ -222,11 +249,20 @@ def main():
 
     if st.button("🚀 Run Backtest", type="primary"):
         res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead)
+<<<<<<< Updated upstream
         if fetch_oi:
+=======
+        if fetch_oi or require_short_oi:
+>>>>>>> Stashed changes
             oi_map = {sym: fetch_upstox_oi(sym) for sym in res["symbol"].unique()}
             res["pcr"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("pcr"))
             res["max_ce_oi"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("max_ce_strike"))
             res["max_pe_oi"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("max_pe_strike"))
+<<<<<<< Updated upstream
+=======
+            if require_short_oi:
+                res = res[(res["direction"] != "SHORT") | (res["pcr"].fillna(999) <= 1.0)]
+>>>>>>> Stashed changes
 
         valid = res[res["outcome"].isin(["WIN", "LOSS", "OPEN"])]
         wins = (valid["outcome"] == "WIN").sum()
