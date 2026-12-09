@@ -1366,7 +1366,6 @@ with tab3:
         }
         
         # Present table
-        display_cols = [c for c in display_cols if c in df_recs.columns]
         view_df = df_recs[display_cols].rename(columns=rename_map)
         st.dataframe(view_df, width='stretch')
 
