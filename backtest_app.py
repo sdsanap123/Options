@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import sqlite3
 from datetime import datetime, timedelta
@@ -95,8 +96,12 @@ def fetch_upstox_oi(symbol: str) -> dict:
     if not ikey:
         return {}
     try:
+        token = os.getenv("UPSTOX_ACCESS_TOKEN", "").strip()
+        if not token:
+            return {}
+        headers = {"Authorization": f"Bearer {token}", "Accept": "application/json"}
         s = _get_session()
-        c_resp = s.get("https://api.upstox.com/v2/option/contract", params={"instrument_key": ikey}, timeout=8)
+        c_resp = s.get("https://api.upstox.com/v2/option/contract", params={"instrument_key": ikey}, headers=headers, timeout=8)
         contracts = c_resp.json().get("data", []) if c_resp.status_code == 200 else []
         expiries = sorted({c.get("expiry") for c in contracts if c.get("expiry")})
         if not expiries:
@@ -104,6 +109,7 @@ def fetch_upstox_oi(symbol: str) -> dict:
         oc_resp = s.get(
             "https://api.upstox.com/v2/option/chain",
             params={"instrument_key": ikey, "expiry_date": expiries[0]},
+            headers=headers,
             timeout=8,
         )
         if oc_resp.status_code != 200:

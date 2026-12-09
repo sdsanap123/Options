@@ -767,6 +767,21 @@ def run_scan():
                     close = res['current_price']
                     res['target_custom'] = close + (rr_factor * risk) if res['direction'] == 'LONG' else close - (rr_factor * risk)
 
+                    # ── Signal Guards: 15:00 cutoff, SHORT 5x vol gate, Upstox OI Walls ──
+                    _now_ist = datetime.now(pytz.timezone("Asia/Kolkata"))
+                    if _now_ist.hour >= 15:
+                        continue
+                    if res['direction'] == 'SHORT' and not ignore_vol and res['volume_ratio'] < 5.0:
+                        continue
+                    if _upstox.is_configured():
+                        from backtest_app import fetch_upstox_oi
+                        _oi = fetch_upstox_oi(symbol_name)
+                        _pcr, _ce_wall, _pe_wall = _oi.get('pcr'), _oi.get('max_ce_strike'), _oi.get('max_pe_strike')
+                        if res['direction'] == 'LONG' and _ce_wall and res['target_custom'] >= _ce_wall:
+                            continue
+                        if res['direction'] == 'SHORT' and ((_pcr is not None and _pcr > 1.0) or (_pe_wall and (res['target_custom'] < _pe_wall or close <= _pe_wall * 1.005))):
+                            continue
+
                     # ── AI: News Sentiment ──────────────────────────────────────
                     if ai_enabled:
                         my_bar.progress((idx + 1) / total, text=f"🤖 AI: News for {symbol_name}...")
