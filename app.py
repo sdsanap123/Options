@@ -1226,6 +1226,14 @@ with tab2:
     else:
         if st.session_state.all_ticker_metrics:
             df_log = pd.DataFrame(st.session_state.all_ticker_metrics)
+            if _upstox.is_configured():
+                from backtest_app import fetch_upstox_oi
+                _sym_col = next((c for c in ("Symbol", "Ticker", "symbol", "ticker") if c in df_log.columns), None)
+                if _sym_col:
+                    _oi_cache = {s: fetch_upstox_oi(str(s).replace(".NS", "")) for s in df_log[_sym_col].dropna().unique()}
+                    df_log["PCR"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("pcr"))
+                    df_log["Max CE OI"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("max_ce_strike"))
+                    df_log["Max PE OI"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("max_pe_strike"))
             st.dataframe(df_log, width='stretch')
         else:
             st.warning("No data retrieved for scanned tickers.")
