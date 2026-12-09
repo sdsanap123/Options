@@ -72,6 +72,17 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
 
 def get_recommendations(date_filter: str = None, symbol_filter: str = None, validity_days: int = 7, **kwargs) -> list[dict]:
     rows = _fetch_all_rows()
+    for i, r in enumerate(rows):
+        r.setdefault("id", i + 1)
+        r.setdefault("created_date", str(r.get("timestamp_ist", ""))[:10])
+        r.setdefault("days_remaining", validity_days)
+        for k in ("current_price", "stop_loss", "target", "volume_ratio", "vwap", "ema_9", "supertrend", "risk"):
+            try:
+                r[k] = float(r.get(k) or 0.0)
+            except (TypeError, ValueError):
+                r[k] = 0.0
+        for k in ("candle_type", "sl_source", "ai_reasoning", "ai_trade_advice", "news_sentiment", "news_summary"):
+            r.setdefault(k, "N/A")
     if date_filter and date_filter != "All":
         rows = [r for r in rows if str(r.get("timestamp_ist", "")).startswith(date_filter)]
     if symbol_filter and symbol_filter != "All":
