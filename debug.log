@@ -30389,3 +30389,1089 @@
 2026-12-09 09:52:29,385 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
 2026-12-09 09:52:29,452 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
 2026-12-09 09:52:29,457 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,584 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,585 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,585 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,585 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,597 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,598 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,598 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,597 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,683 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,687 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,687 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,687 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,691 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,692 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,697 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,702 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,747 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,761 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,775 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,777 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,788 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,806 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,870 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,873 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,882 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,883 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,883 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,883 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,950 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,959 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,963 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,965 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:30,966 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,972 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,972 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:30,973 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:31,015 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,051 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,056 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:31,067 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,067 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,067 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:54:31,067 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,068 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,124 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:54:31,129 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:09,384 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:55:09,821 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-09 09:55:09,822 [INFO] utils.data_fetcher:97 - Downloading batch intraday data for 26 tickers...
+2026-12-09 09:55:09,823 [DEBUG] yfinance:121 - Entering download()
+2026-12-09 09:55:09,825 [DEBUG] yfinance:133 - Disabling multithreading because DEBUG logging enabled
+2026-12-09 09:55:09,826 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:09,832 [DEBUG] peewee:3722 - ('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+2026-12-09 09:55:09,835 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['AXISBANK.NS', 1, 0])
+2026-12-09 09:55:09,837 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:09,838 [DEBUG] yfinance:205 - AXISBANK.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:09,838 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:09,839 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:09,839 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/AXISBANK.NS
+2026-12-09 09:55:09,840 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:09,841 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:09,841 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:09,841 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:09,841 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:09,842 [DEBUG] yfinance:121 -         Entering _load_cookie_curlCffi()
+2026-12-09 09:55:09,845 [DEBUG] peewee:3722 - ('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+2026-12-09 09:55:09,883 [DEBUG] peewee:3722 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-12-09 09:55:09,885 [DEBUG] yfinance:126 -         Exiting _load_cookie_curlCffi()
+2026-12-09 09:55:09,887 [DEBUG] yfinance:240 - reusing persistent cookie
+2026-12-09 09:55:09,888 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:09,889 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:09,889 [DEBUG] yfinance:121 -         Entering _get_cookie_basic()
+2026-12-09 09:55:09,890 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:09,891 [DEBUG] yfinance:126 -         Exiting _get_cookie_basic()
+2026-12-09 09:55:10,158 [DEBUG] yfinance:286 - crumb = 'vxsiCijchco'
+2026-12-09 09:55:10,159 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,159 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,159 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:10,365 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:10,366 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:10,366 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:10,369 [DEBUG] yfinance:327 - AXISBANK.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:56
+2026-12-09 09:55:10,385 [DEBUG] yfinance:359 - AXISBANK.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:56+05:30
+2026-12-09 09:55:10,388 [DEBUG] yfinance:454 - AXISBANK.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:56+05:30
+2026-12-09 09:55:10,401 [DEBUG] yfinance:541 - AXISBANK.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:10,401 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:10,402 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:10,402 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:10,403 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['TATASTEEL.NS', 1, 0])
+2026-12-09 09:55:10,403 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:10,404 [DEBUG] yfinance:205 - TATASTEEL.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,404 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:10,404 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:10,404 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/TATASTEEL.NS
+2026-12-09 09:55:10,404 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,404 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:10,404 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:10,405 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,405 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:10,405 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:10,405 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:10,405 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:10,405 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:10,406 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,406 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,406 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:10,483 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:10,484 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:10,484 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:10,487 [DEBUG] yfinance:327 - TATASTEEL.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:59
+2026-12-09 09:55:10,535 [DEBUG] yfinance:359 - TATASTEEL.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:59+05:30
+2026-12-09 09:55:10,538 [DEBUG] yfinance:454 - TATASTEEL.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:59+05:30
+2026-12-09 09:55:10,549 [DEBUG] yfinance:541 - TATASTEEL.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:10,550 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:10,550 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:10,550 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:10,551 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['RECLTD.NS', 1, 0])
+2026-12-09 09:55:10,551 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:10,551 [DEBUG] yfinance:205 - RECLTD.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,551 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:10,552 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:10,552 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/RECLTD.NS
+2026-12-09 09:55:10,552 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,552 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:10,552 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:10,552 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,552 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:10,553 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:10,553 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:10,553 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:10,553 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:10,553 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,553 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,554 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:10,708 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:10,709 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:10,709 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:10,711 [DEBUG] yfinance:327 - RECLTD.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:52
+2026-12-09 09:55:10,720 [DEBUG] yfinance:359 - RECLTD.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:52+05:30
+2026-12-09 09:55:10,722 [DEBUG] yfinance:454 - RECLTD.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:52+05:30
+2026-12-09 09:55:10,734 [DEBUG] yfinance:541 - RECLTD.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:10,735 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:10,735 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:10,736 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:10,736 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['JINDALSTEL.NS', 1, 0])
+2026-12-09 09:55:10,737 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:10,737 [DEBUG] yfinance:205 - JINDALSTEL.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,737 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:10,737 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:10,738 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/JINDALSTEL.NS
+2026-12-09 09:55:10,738 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,738 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:10,738 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:10,738 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,738 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:10,739 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:10,739 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:10,739 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:10,739 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:10,739 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,739 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,740 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:10,821 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:10,822 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:10,822 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:10,824 [DEBUG] yfinance:327 - JINDALSTEL.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:57
+2026-12-09 09:55:10,837 [DEBUG] yfinance:359 - JINDALSTEL.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:57+05:30
+2026-12-09 09:55:10,843 [DEBUG] yfinance:454 - JINDALSTEL.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:57+05:30
+2026-12-09 09:55:10,857 [DEBUG] yfinance:541 - JINDALSTEL.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:10,857 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:10,857 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:10,858 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:10,858 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['TMCV.NS', 1, 0])
+2026-12-09 09:55:10,859 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:10,859 [DEBUG] yfinance:205 - TMCV.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,859 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:10,859 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:10,859 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/TMCV.NS
+2026-12-09 09:55:10,859 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,860 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:10,860 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:10,860 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,860 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:10,860 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:10,860 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:10,860 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:10,861 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:10,861 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,861 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,861 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:10,944 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:10,945 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:10,945 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:10,947 [DEBUG] yfinance:327 - TMCV.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:00
+2026-12-09 09:55:10,955 [DEBUG] yfinance:359 - TMCV.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:10,958 [DEBUG] yfinance:454 - TMCV.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:10,965 [DEBUG] yfinance:541 - TMCV.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:10,966 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:10,966 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:10,966 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:10,967 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['SBIN.NS', 1, 0])
+2026-12-09 09:55:10,967 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:10,967 [DEBUG] yfinance:205 - SBIN.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,967 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:10,968 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:10,968 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/SBIN.NS
+2026-12-09 09:55:10,968 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:10,968 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:10,968 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:10,968 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,969 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:10,969 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:10,969 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:10,969 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:10,969 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:10,970 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:10,970 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:10,970 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,045 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,046 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,046 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,048 [DEBUG] yfinance:327 - SBIN.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:58
+2026-12-09 09:55:11,056 [DEBUG] yfinance:359 - SBIN.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:11,059 [DEBUG] yfinance:454 - SBIN.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:11,069 [DEBUG] yfinance:541 - SBIN.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:11,070 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,070 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,070 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,071 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['RELIANCE.NS', 1, 0])
+2026-12-09 09:55:11,071 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,071 [DEBUG] yfinance:205 - RELIANCE.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,072 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,072 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,072 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/RELIANCE.NS
+2026-12-09 09:55:11,072 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,072 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,072 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,073 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,073 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,073 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,073 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,073 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,073 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,073 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,074 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,074 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,148 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,148 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,148 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,151 [DEBUG] yfinance:327 - RELIANCE.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:02
+2026-12-09 09:55:11,160 [DEBUG] yfinance:359 - RELIANCE.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,163 [DEBUG] yfinance:454 - RELIANCE.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,175 [DEBUG] yfinance:541 - RELIANCE.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,175 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,175 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,176 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,176 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['ADANIENT.NS', 1, 0])
+2026-12-09 09:55:11,177 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,177 [DEBUG] yfinance:205 - ADANIENT.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,177 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,177 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,177 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/ADANIENT.NS
+2026-12-09 09:55:11,178 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,178 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,178 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,178 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,178 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,178 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,178 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,179 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,179 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,179 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,179 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,179 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,259 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,259 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,259 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,261 [DEBUG] yfinance:327 - ADANIENT.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:02
+2026-12-09 09:55:11,268 [DEBUG] yfinance:359 - ADANIENT.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,270 [DEBUG] yfinance:454 - ADANIENT.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,280 [DEBUG] yfinance:541 - ADANIENT.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,280 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,280 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,281 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,281 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['M&M.NS', 1, 0])
+2026-12-09 09:55:11,281 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,281 [DEBUG] yfinance:205 - M&M.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,282 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,282 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,282 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/M&M.NS
+2026-12-09 09:55:11,282 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,282 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,282 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,282 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,282 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,283 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,283 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,283 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,283 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,283 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,283 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,283 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,366 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,367 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,367 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,372 [DEBUG] yfinance:327 - M&M.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:02
+2026-12-09 09:55:11,380 [DEBUG] yfinance:359 - M&M.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,385 [DEBUG] yfinance:454 - M&M.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:11,394 [DEBUG] yfinance:541 - M&M.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,395 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,395 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,395 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,395 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['DLF.NS', 1, 0])
+2026-12-09 09:55:11,396 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,396 [DEBUG] yfinance:205 - DLF.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,396 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,396 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,396 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/DLF.NS
+2026-12-09 09:55:11,396 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,397 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,397 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,397 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,397 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,397 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,397 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,397 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,398 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,398 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,398 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,398 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,486 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,487 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,487 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,489 [DEBUG] yfinance:327 - DLF.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:11,495 [DEBUG] yfinance:359 - DLF.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,498 [DEBUG] yfinance:454 - DLF.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,508 [DEBUG] yfinance:541 - DLF.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,508 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,508 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,509 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,509 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['INDHOTEL.NS', 1, 0])
+2026-12-09 09:55:11,509 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,509 [DEBUG] yfinance:205 - INDHOTEL.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,510 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,510 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,510 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/INDHOTEL.NS
+2026-12-09 09:55:11,510 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,510 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,510 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,510 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,510 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,511 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,511 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,511 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,511 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,511 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,511 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,511 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,598 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,598 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,598 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,600 [DEBUG] yfinance:327 - INDHOTEL.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:11,607 [DEBUG] yfinance:359 - INDHOTEL.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,609 [DEBUG] yfinance:454 - INDHOTEL.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,617 [DEBUG] yfinance:541 - INDHOTEL.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,618 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,618 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,618 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,618 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['MARUTI.NS', 1, 0])
+2026-12-09 09:55:11,619 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,619 [DEBUG] yfinance:205 - MARUTI.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,619 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,619 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,619 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/MARUTI.NS
+2026-12-09 09:55:11,619 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,619 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,620 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,620 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,620 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,620 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,620 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,620 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,620 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,621 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,621 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,621 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,712 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,713 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,713 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,715 [DEBUG] yfinance:327 - MARUTI.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:58
+2026-12-09 09:55:11,721 [DEBUG] yfinance:359 - MARUTI.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:11,723 [DEBUG] yfinance:454 - MARUTI.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:11,732 [DEBUG] yfinance:541 - MARUTI.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:11,732 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,732 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,733 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,733 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['HAL.NS', 1, 0])
+2026-12-09 09:55:11,733 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,733 [DEBUG] yfinance:205 - HAL.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,734 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,734 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,734 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/HAL.NS
+2026-12-09 09:55:11,734 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,734 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,734 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,734 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,734 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,734 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,735 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,735 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,735 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,735 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,735 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,735 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,814 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,814 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,814 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,816 [DEBUG] yfinance:327 - HAL.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:01
+2026-12-09 09:55:11,823 [DEBUG] yfinance:359 - HAL.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:01+05:30
+2026-12-09 09:55:11,826 [DEBUG] yfinance:454 - HAL.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:01+05:30
+2026-12-09 09:55:11,835 [DEBUG] yfinance:541 - HAL.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,835 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,836 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,836 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,836 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['INFY.NS', 1, 0])
+2026-12-09 09:55:11,837 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,837 [DEBUG] yfinance:205 - INFY.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,837 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,837 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,837 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/INFY.NS
+2026-12-09 09:55:11,837 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,838 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,838 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,838 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,838 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,838 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,838 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,838 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,839 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,839 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,839 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,839 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:11,917 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:11,917 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:11,917 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:11,919 [DEBUG] yfinance:327 - INFY.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:11,926 [DEBUG] yfinance:359 - INFY.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,928 [DEBUG] yfinance:454 - INFY.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:11,936 [DEBUG] yfinance:541 - INFY.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:11,937 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:11,937 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:11,938 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:11,938 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['BAJAJFINSV.NS', 1, 0])
+2026-12-09 09:55:11,939 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:11,939 [DEBUG] yfinance:205 - BAJAJFINSV.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,939 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:11,939 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:11,939 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/BAJAJFINSV.NS
+2026-12-09 09:55:11,939 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:11,939 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:11,940 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:11,940 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:11,940 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:11,940 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:11,941 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,034 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,035 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,035 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,037 [DEBUG] yfinance:327 - BAJAJFINSV.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:12,044 [DEBUG] yfinance:359 - BAJAJFINSV.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,046 [DEBUG] yfinance:454 - BAJAJFINSV.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,054 [DEBUG] yfinance:541 - BAJAJFINSV.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,054 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,054 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,055 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,055 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['BEL.NS', 1, 0])
+2026-12-09 09:55:12,056 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,056 [DEBUG] yfinance:205 - BEL.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,056 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,056 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,056 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/BEL.NS
+2026-12-09 09:55:12,056 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,056 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,057 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,057 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,057 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,057 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,058 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,139 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,139 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,139 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,141 [DEBUG] yfinance:327 - BEL.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:12,147 [DEBUG] yfinance:359 - BEL.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,149 [DEBUG] yfinance:454 - BEL.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,157 [DEBUG] yfinance:541 - BEL.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,158 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,158 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,158 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,158 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['COALINDIA.NS', 1, 0])
+2026-12-09 09:55:12,159 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,159 [DEBUG] yfinance:205 - COALINDIA.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,159 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,159 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,159 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/COALINDIA.NS
+2026-12-09 09:55:12,159 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,159 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,160 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,160 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,160 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,160 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,160 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,160 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,160 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,160 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,161 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,161 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,284 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,284 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,285 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,287 [DEBUG] yfinance:327 - COALINDIA.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:12,293 [DEBUG] yfinance:359 - COALINDIA.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,295 [DEBUG] yfinance:454 - COALINDIA.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,303 [DEBUG] yfinance:541 - COALINDIA.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,303 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,303 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,304 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,304 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['GMRAIRPORT.NS', 1, 0])
+2026-12-09 09:55:12,304 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,305 [DEBUG] yfinance:205 - GMRAIRPORT.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,305 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,305 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,305 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/GMRAIRPORT.NS
+2026-12-09 09:55:12,305 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,305 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,305 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,306 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,306 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,306 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,306 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,306 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,306 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,306 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,306 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,307 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,388 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,388 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,388 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,390 [DEBUG] yfinance:327 - GMRAIRPORT.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:24:58
+2026-12-09 09:55:12,396 [DEBUG] yfinance:359 - GMRAIRPORT.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:12,398 [DEBUG] yfinance:454 - GMRAIRPORT.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:54:58+05:30
+2026-12-09 09:55:12,406 [DEBUG] yfinance:541 - GMRAIRPORT.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:50:00+05:30
+2026-12-09 09:55:12,406 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,407 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,407 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,407 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['ICICIBANK.NS', 1, 0])
+2026-12-09 09:55:12,407 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,408 [DEBUG] yfinance:205 - ICICIBANK.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,408 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,408 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,408 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/ICICIBANK.NS
+2026-12-09 09:55:12,408 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,408 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,408 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,408 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,409 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,409 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,409 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,493 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,493 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,494 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,496 [DEBUG] yfinance:327 - ICICIBANK.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:04
+2026-12-09 09:55:12,501 [DEBUG] yfinance:359 - ICICIBANK.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:04+05:30
+2026-12-09 09:55:12,503 [DEBUG] yfinance:454 - ICICIBANK.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:04+05:30
+2026-12-09 09:55:12,512 [DEBUG] yfinance:541 - ICICIBANK.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,512 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,512 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,512 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,513 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['TMPV.NS', 1, 0])
+2026-12-09 09:55:12,513 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,513 [DEBUG] yfinance:205 - TMPV.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,513 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,514 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,514 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/TMPV.NS
+2026-12-09 09:55:12,514 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,514 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,514 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,514 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,514 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,514 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,514 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,515 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,515 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,515 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,515 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,515 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,773 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,774 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,774 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,776 [DEBUG] yfinance:327 - TMPV.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:12,782 [DEBUG] yfinance:359 - TMPV.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,783 [DEBUG] yfinance:454 - TMPV.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,793 [DEBUG] yfinance:541 - TMPV.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,793 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,794 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,794 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,794 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['HDFCBANK.NS', 1, 0])
+2026-12-09 09:55:12,794 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,795 [DEBUG] yfinance:205 - HDFCBANK.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,795 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,795 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,795 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/HDFCBANK.NS
+2026-12-09 09:55:12,795 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,795 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,795 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,796 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,796 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,796 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,796 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,796 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,796 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,796 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,797 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,797 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,887 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,887 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,887 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,889 [DEBUG] yfinance:327 - HDFCBANK.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:12,898 [DEBUG] yfinance:359 - HDFCBANK.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,901 [DEBUG] yfinance:454 - HDFCBANK.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:12,909 [DEBUG] yfinance:541 - HDFCBANK.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:12,910 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:12,910 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:12,910 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:12,911 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['TCS.NS', 1, 0])
+2026-12-09 09:55:12,911 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:12,911 [DEBUG] yfinance:205 - TCS.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,911 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:12,911 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:12,911 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/TCS.NS
+2026-12-09 09:55:12,911 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:12,912 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:12,912 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:12,912 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,912 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:12,912 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:12,912 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:12,912 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:12,912 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:12,912 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:12,913 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:12,913 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:12,987 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:12,987 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:12,987 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:12,990 [DEBUG] yfinance:327 - TCS.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:04
+2026-12-09 09:55:12,996 [DEBUG] yfinance:359 - TCS.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:04+05:30
+2026-12-09 09:55:12,998 [DEBUG] yfinance:454 - TCS.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:04+05:30
+2026-12-09 09:55:13,007 [DEBUG] yfinance:541 - TCS.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:13,007 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:13,008 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:13,008 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:13,008 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['ONGC.NS', 1, 0])
+2026-12-09 09:55:13,008 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:13,009 [DEBUG] yfinance:205 - ONGC.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,009 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:13,009 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:13,009 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/ONGC.NS
+2026-12-09 09:55:13,009 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,009 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:13,009 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:13,009 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:13,010 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:13,010 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,010 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:13,193 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:13,193 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:13,193 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:13,195 [DEBUG] yfinance:327 - ONGC.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:02
+2026-12-09 09:55:13,201 [DEBUG] yfinance:359 - ONGC.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:13,203 [DEBUG] yfinance:454 - ONGC.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:02+05:30
+2026-12-09 09:55:13,211 [DEBUG] yfinance:541 - ONGC.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:13,212 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:13,212 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:13,212 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:13,213 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['BAJFINANCE.NS', 1, 0])
+2026-12-09 09:55:13,213 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:13,213 [DEBUG] yfinance:205 - BAJFINANCE.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,213 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:13,213 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:13,213 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/BAJFINANCE.NS
+2026-12-09 09:55:13,213 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,214 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:13,214 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:13,214 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,214 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:13,214 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:13,214 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:13,214 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:13,214 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:13,214 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:13,215 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,215 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:13,290 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:13,290 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:13,291 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:13,293 [DEBUG] yfinance:327 - BAJFINANCE.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:13,299 [DEBUG] yfinance:359 - BAJFINANCE.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,301 [DEBUG] yfinance:454 - BAJFINANCE.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,309 [DEBUG] yfinance:541 - BAJFINANCE.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:13,309 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:13,309 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:13,309 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:13,310 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['ADANIPORTS.NS', 1, 0])
+2026-12-09 09:55:13,310 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:13,310 [DEBUG] yfinance:205 - ADANIPORTS.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,310 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:13,310 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:13,311 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/ADANIPORTS.NS
+2026-12-09 09:55:13,311 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,311 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:13,311 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:13,311 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,311 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:13,311 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:13,312 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:13,312 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:13,312 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:13,312 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:13,312 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,312 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:13,395 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:13,395 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:13,395 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:13,397 [DEBUG] yfinance:327 - ADANIPORTS.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:13,403 [DEBUG] yfinance:359 - ADANIPORTS.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,405 [DEBUG] yfinance:454 - ADANIPORTS.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,414 [DEBUG] yfinance:541 - ADANIPORTS.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:13,414 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:13,414 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:13,414 [DEBUG] yfinance:121 -  Entering history()
+2026-12-09 09:55:13,415 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['PFC.NS', 1, 0])
+2026-12-09 09:55:13,415 [DEBUG] yfinance:121 -   Entering history()
+2026-12-09 09:55:13,415 [DEBUG] yfinance:205 - PFC.NS: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,415 [DEBUG] yfinance:121 -    Entering get()
+2026-12-09 09:55:13,416 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-09 09:55:13,416 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/PFC.NS
+2026-12-09 09:55:13,416 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-09 09:55:13,416 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-09 09:55:13,416 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-09 09:55:13,416 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,416 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-09 09:55:13,416 [DEBUG] yfinance:237 - reusing cookie
+2026-12-09 09:55:13,416 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-09 09:55:13,417 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-09 09:55:13,417 [DEBUG] yfinance:261 - reusing crumb
+2026-12-09 09:55:13,417 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-09 09:55:13,417 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-09 09:55:13,417 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-09 09:55:13,495 [DEBUG] yfinance:484 - response code=200
+2026-12-09 09:55:13,495 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-09 09:55:13,495 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-09 09:55:13,497 [DEBUG] yfinance:327 - PFC.NS: yfinance received OHLC data: 2026-12-03 03:45:00 -> 2026-12-09 04:25:03
+2026-12-09 09:55:13,503 [DEBUG] yfinance:359 - PFC.NS: OHLC after cleaning: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,505 [DEBUG] yfinance:454 - PFC.NS: OHLC after combining events: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:03+05:30
+2026-12-09 09:55:13,514 [DEBUG] yfinance:541 - PFC.NS: yfinance returning OHLC: 2026-12-03 09:15:00+05:30 -> 2026-12-09 09:55:00+05:30
+2026-12-09 09:55:13,514 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-09 09:55:13,514 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-09 09:55:13,526 [DEBUG] yfinance:126 - Exiting download()
+2026-12-09 09:55:13,553 [INFO] utils.data_fetcher:164 - Successfully processed 26 out of 26 tickers in batch download.
+2026-12-09 09:55:17,585 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:55:17,590 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-09 09:55:17,761 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-09 09:55:17,815 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:55:24,384 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:55:26,055 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:55:26,067 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-09 09:55:26,154 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2232444
+2026-12-09 09:55:26,670 [INFO] utils.upstox_client:49 - Loaded 2804 NSE_EQ instruments from Upstox.
+2026-12-09 09:55:26,719 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-09 09:55:26,720 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-09 09:55:26,721 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-09 09:55:26,722 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-09 09:55:26,723 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-09 09:55:26,723 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-09 09:55:26,724 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-09 09:55:26,724 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-09 09:55:26,789 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,789 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,789 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,815 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,816 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,815 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,817 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,819 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,833 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,838 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,904 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,908 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,912 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,914 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,915 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,924 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,924 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,925 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:26,953 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,976 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:26,998 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,003 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,004 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,004 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,004 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,009 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,017 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,017 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,050 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,087 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,092 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,092 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,097 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,097 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,105 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,109 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,107 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,139 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,169 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,175 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,179 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,185 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,189 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,190 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,190 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,189 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,199 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:55:27,254 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,261 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,263 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,264 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:27,277 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:55:28,401 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 2579
+2026-12-09 09:55:28,444 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE002A01018&expiry_date=2026-12-29 HTTP/1.1" 200 5562
+2026-12-09 09:55:28,488 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 2052
+2026-12-09 09:55:28,526 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE062A01020&expiry_date=2026-12-29 HTTP/1.1" 200 4675
+2026-12-09 09:55:28,562 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE155A01022 HTTP/1.1" 200 1355
+2026-12-09 09:55:28,601 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE155A01022&expiry_date=2026-12-29 HTTP/1.1" 200 3126
+2026-12-09 09:55:28,637 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-09 09:55:28,675 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE081A01020 HTTP/1.1" 200 1647
+2026-12-09 09:55:28,719 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE081A01020&expiry_date=2026-12-29 HTTP/1.1" 200 3572
+2026-12-09 09:55:28,762 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 2064
+2026-12-09 09:55:28,798 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE040A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4224
+2026-12-09 09:55:28,850 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 3366
+2026-12-09 09:55:28,891 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE090A01021&expiry_date=2026-12-29 HTTP/1.1" 200 6144
+2026-12-09 09:55:28,928 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE238A01034 HTTP/1.1" 200 2674
+2026-12-09 09:55:28,966 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE238A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4711
+2026-12-09 09:55:29,004 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 2004
+2026-12-09 09:55:29,042 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE009A01021&expiry_date=2026-12-29 HTTP/1.1" 200 4656
+2026-12-09 09:55:29,081 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 2246
+2026-12-09 09:55:29,119 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE467B01029&expiry_date=2026-12-29 HTTP/1.1" 200 4775
+2026-12-09 09:55:29,156 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE296A01032 HTTP/1.1" 200 2340
+2026-12-09 09:55:29,191 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE296A01032&expiry_date=2026-12-29 HTTP/1.1" 200 4462
+2026-12-09 09:55:29,232 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE918I01026 HTTP/1.1" 200 2082
+2026-12-09 09:55:29,269 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE918I01026&expiry_date=2026-12-29 HTTP/1.1" 200 3755
+2026-12-09 09:55:29,312 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE423A01024 HTTP/1.1" 200 1290
+2026-12-09 09:55:29,356 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE423A01024&expiry_date=2026-12-29 HTTP/1.1" 200 2542
+2026-12-09 09:55:29,389 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE742F01042 HTTP/1.1" 200 1802
+2026-12-09 09:55:29,421 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE742F01042&expiry_date=2026-12-29 HTTP/1.1" 200 3336
+2026-12-09 09:55:29,458 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE585B01010 HTTP/1.1" 200 2587
+2026-12-09 09:55:29,495 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE585B01010&expiry_date=2026-12-29 HTTP/1.1" 200 5284
+2026-12-09 09:55:29,532 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE101A01026 HTTP/1.1" 200 1611
+2026-12-09 09:55:29,569 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE101A01026&expiry_date=2026-12-29 HTTP/1.1" 200 3008
+2026-12-09 09:55:29,606 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE053A01029 HTTP/1.1" 200 1772
+2026-12-09 09:55:29,644 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE053A01029&expiry_date=2026-12-29 HTTP/1.1" 200 3125
+2026-12-09 09:55:29,686 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE271C01023 HTTP/1.1" 200 1621
+2026-12-09 09:55:29,731 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE271C01023&expiry_date=2026-12-29 HTTP/1.1" 200 3320
+2026-12-09 09:55:29,775 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE776C01039 HTTP/1.1" 200 2090
+2026-12-09 09:55:29,818 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE776C01039&expiry_date=2026-12-29 HTTP/1.1" 200 3298
+2026-12-09 09:55:29,852 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE066F01020 HTTP/1.1" 200 2361
+2026-12-09 09:55:29,888 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE066F01020&expiry_date=2026-12-29 HTTP/1.1" 200 4102
+2026-12-09 09:55:29,925 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE263A01024 HTTP/1.1" 200 1764
+2026-12-09 09:55:29,960 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE263A01024&expiry_date=2026-12-29 HTTP/1.1" 200 3363
+2026-12-09 09:55:29,999 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE134E01011 HTTP/1.1" 200 1547
+2026-12-09 09:55:30,033 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE134E01011&expiry_date=2026-12-29 HTTP/1.1" 200 2798
+2026-12-09 09:55:30,065 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE020B01018 HTTP/1.1" 200 1378
+2026-12-09 09:55:30,095 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE020B01018&expiry_date=2026-12-29 HTTP/1.1" 200 2572
+2026-12-09 09:55:30,129 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE749A01030 HTTP/1.1" 200 1366
+2026-12-09 09:55:30,179 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE749A01030&expiry_date=2026-12-29 HTTP/1.1" 200 2245
+2026-12-09 09:55:30,218 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE522F01014 HTTP/1.1" 200 2164
+2026-12-09 09:55:30,261 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE522F01014&expiry_date=2026-12-29 HTTP/1.1" 200 4486
+2026-12-09 09:55:30,303 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE213A01029 HTTP/1.1" 200 2502
+2026-12-09 09:55:30,339 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE213A01029&expiry_date=2026-12-29 HTTP/1.1" 200 4951
+2026-12-09 09:57:14,879 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,881 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,881 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,881 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,889 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,891 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,897 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,897 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:14,980 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,980 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,982 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,982 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,987 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,988 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,988 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:14,991 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,047 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,056 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,068 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,070 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,070 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,070 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,070 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,075 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,103 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,103 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,155 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,156 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,161 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,162 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,161 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,164 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,169 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,171 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,228 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,237 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,237 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,237 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,245 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,246 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,246 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,247 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,296 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,323 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,323 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,329 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,329 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,330 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,339 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,346 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:57:15,401 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:57:15,406 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,507 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,508 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,508 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,508 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,516 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,517 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,517 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,518 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,609 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,611 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,612 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,615 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,616 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,616 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,619 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,624 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,693 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,693 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,694 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,712 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,712 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,714 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,790 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,791 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,791 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,794 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,796 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,796 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,800 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,808 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,864 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,868 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,875 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:16,961 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,964 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,964 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,964 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,967 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,969 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,976 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:16,977 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:17,034 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:17,042 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:17,074 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:17,083 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:28,204 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:59:28,225 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-09 09:59:28,294 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2232444
+2026-12-09 09:59:28,870 [INFO] utils.upstox_client:49 - Loaded 2804 NSE_EQ instruments from Upstox.
+2026-12-09 09:59:28,908 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-09 09:59:28,993 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-09 09:59:40,630 [INFO] utils.database:218 - Database initialized successfully using backend: SQLITE
+2026-12-09 09:59:40,648 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-09 09:59:40,650 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-09 09:59:40,652 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-09 09:59:40,652 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-09 09:59:40,653 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-09 09:59:40,654 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-09 09:59:40,654 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-09 09:59:40,672 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,708 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,720 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,720 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,723 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,733 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,747 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,748 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,748 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,764 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,799 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,824 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,832 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,843 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,847 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,851 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,854 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,856 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,870 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,872 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,874 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,895 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,915 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,939 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,940 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,948 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:40,961 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,967 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,978 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:40,987 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,007 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,010 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,012 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,015 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,033 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,033 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,034 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,070 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,076 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,086 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,092 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,093 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,099 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,102 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,118 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,147 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,150 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,155 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,167 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-09/2026-12-04 HTTP/1.1" 200 None
+2026-12-09 09:59:41,183 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,204 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:41,208 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-09 09:59:42,354 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30

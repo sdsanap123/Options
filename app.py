@@ -599,7 +599,7 @@ timeframe = "2m" if "2" in timeframe_label else "5m"
 # 3. Setup parameters
 st.sidebar.markdown("---")
 st.sidebar.markdown("### 🎯 Criteria Thresholds")
-vol_mult = st.sidebar.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=3.0, step=0.1)
+vol_mult = st.sidebar.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=1.5, step=0.1)
 st_mult = st.sidebar.slider("Supertrend Multiplier", min_value=1.0, max_value=3.0, value=1.2, step=0.1)
 
 # Add Supertrend Flip Lookback slider
@@ -766,19 +766,6 @@ def run_scan():
                     risk = res['risk']
                     close = res['current_price']
                     res['target_custom'] = close + (rr_factor * risk) if res['direction'] == 'LONG' else close - (rr_factor * risk)
-
-                    # ── Signal Guards: 15:00 cutoff, Upstox OI Walls ──
-                    _now_ist = datetime.now(pytz.timezone("Asia/Kolkata"))
-                    if _now_ist.hour >= 15:
-                        continue
-                    if _upstox.is_configured():
-                        from backtest_app import fetch_upstox_oi
-                        _oi = fetch_upstox_oi(symbol_name)
-                        _pcr, _ce_wall, _pe_wall = _oi.get('pcr'), _oi.get('max_ce_strike'), _oi.get('max_pe_strike')
-                        if res['direction'] == 'LONG' and _ce_wall and res['target_custom'] >= _ce_wall:
-                            continue
-                        if res['direction'] == 'SHORT' and ((_pcr is not None and _pcr > 1.0) or (_pe_wall and (res['target_custom'] < _pe_wall or close <= _pe_wall * 1.005))):
-                            continue
 
                     # ── AI: News Sentiment ──────────────────────────────────────
                     if ai_enabled:
