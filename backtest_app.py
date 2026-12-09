@@ -89,9 +89,12 @@ def fetch_ohlc(symbol: str, interval: str = "5m", period: str = "10d") -> pd.Dat
     return df if df is not None else pd.DataFrame()
 
 
-@st.cache_data(ttl=600, show_spinner=False)
 def fetch_upstox_oi(symbol: str) -> dict:
     """Fetch Upstox Option Chain OI summary (PCR, Max Call OI, Max Put OI)."""
+    cache = st.session_state.setdefault("_oi_cache", {})
+    now = datetime.now().timestamp()
+    if symbol in cache and (now - cache[symbol]["ts"]) < 600 and cache[symbol]["data"]:
+        return cache[symbol]["data"]
     ikey = get_instrument_key(symbol)
     if not ikey:
         return {}
@@ -124,11 +127,14 @@ def fetch_upstox_oi(symbol: str) -> dict:
             if pe.get("oi"):
                 pe_oi[strike] = pe_oi.get(strike, 0) + pe["oi"]
         tot_ce, tot_pe = sum(ce_oi.values()), sum(pe_oi.values())
-        return {
+        data = {
             "pcr": round(tot_pe / tot_ce, 2) if tot_ce else None,
             "max_ce_strike": max(ce_oi, key=ce_oi.get) if ce_oi else None,
             "max_pe_strike": max(pe_oi, key=pe_oi.get) if pe_oi else None,
         }
+        if data["pcr"] is not None:
+            cache[symbol] = {"ts": now, "data": data}
+        return data
     except Exception:
         return {}
 
