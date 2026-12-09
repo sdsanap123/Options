@@ -599,7 +599,7 @@ timeframe = "2m" if "2" in timeframe_label else "5m"
 # 3. Setup parameters
 st.sidebar.markdown("---")
 st.sidebar.markdown("### 🎯 Criteria Thresholds")
-vol_mult = st.sidebar.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=1.5, step=0.1)
+vol_mult = st.sidebar.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=3.0, step=0.1)
 st_mult = st.sidebar.slider("Supertrend Multiplier", min_value=1.0, max_value=3.0, value=1.2, step=0.1)
 
 # Add Supertrend Flip Lookback slider
