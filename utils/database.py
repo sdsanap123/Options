@@ -1,6 +1,5 @@
 """Google Sheets (Apps Script Web App) backend for saving & reading signals."""
 
-import logging
 import os
 from datetime import datetime, timedelta
 
@@ -8,8 +7,6 @@ import pytz
 import requests
 
 _IST = pytz.timezone("Asia/Kolkata")
-_logger = logging.getLogger(__name__)
-_CACHED_URL = ""
 
 
 def get_ist_now() -> datetime:
@@ -17,9 +14,6 @@ def get_ist_now() -> datetime:
 
 
 def _get_webhook_url() -> str:
-    global _CACHED_URL
-    if _CACHED_URL:
-        return _CACHED_URL
     url = os.getenv("GSHEET_WEBHOOK_URL", "").strip()
     if not url:
         try:
@@ -27,9 +21,6 @@ def _get_webhook_url() -> str:
             url = str(st.secrets.get("GSHEET_WEBHOOK_URL", "")).strip()
         except Exception:
             pass
-    if url:
-        _CACHED_URL = url
-        os.environ.setdefault("GSHEET_WEBHOOK_URL", url)
     return url
 
 
@@ -71,12 +62,11 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
             "ai_grade": ai.get("grade", s.get("ai_grade", "")),
         })
     try:
-        r = requests.post(url, json=payload, timeout=20)
+        r = requests.post(url, json=payload, timeout=10)
         if r.status_code == 200:
             return len(payload)
-        _logger.warning(f"GSheet POST failed ({r.status_code}): {r.text[:200]}")
-    except Exception as e:
-        _logger.warning(f"GSheet POST error: {e}")
+    except Exception:
+        pass
     return 0
 
 
