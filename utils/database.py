@@ -58,8 +58,12 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
             "stop_loss": s.get("stop_loss", ""),
             "target": s.get("target_custom") or s.get("target", ""),
             "volume_ratio": s.get("volume_ratio", ""),
+            "candle_type": s.get("candle_type", ""),
             "ai_score": ai.get("score", s.get("ai_score", "")),
             "ai_grade": ai.get("grade", s.get("ai_grade", "")),
+            "pcr": s.get("pcr", ""),
+            "max_ce_oi": s.get("max_ce_oi", ""),
+            "max_pe_oi": s.get("max_pe_oi", ""),
         })
     try:
         r = requests.post(url, json=payload, timeout=10)
@@ -87,7 +91,13 @@ def get_recommendations(date_filter: str = None, symbol_filter: str = None, vali
         rows = [r for r in rows if str(r.get("timestamp_ist", "")).startswith(date_filter)]
     if symbol_filter and symbol_filter != "All":
         rows = [r for r in rows if str(r.get("symbol", "")).upper() == symbol_filter.upper()]
-    return rows
+    seen, deduped = set(), []
+    for r in reversed(rows):
+        key = (str(r.get("symbol", "")).upper(), str(r.get("direction", "")).upper(), r["created_date"])
+        if key not in seen:
+            seen.add(key)
+            deduped.append(r)
+    return list(reversed(deduped))
 
 
 def get_recommendations_by_date(date_str: str, validity_days: int = 7) -> list[dict]:
