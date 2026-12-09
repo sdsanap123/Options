@@ -208,6 +208,7 @@ def main():
         raw_df = raw_df.drop_duplicates(subset=["symbol", "direction", "date_only"]).drop(columns=["date_only"])
 
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     f1, f2, f3 = st.columns(3)
     dirs = f1.multiselect("Direction", ["LONG", "SHORT"], default=["LONG", "SHORT"])
     min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=0.0, step=0.5)
@@ -215,6 +216,8 @@ def main():
 
     filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
 =======
+=======
+>>>>>>> Stashed changes
     f1, f2, f3, f4 = st.columns(4)
     dirs = f1.multiselect("Direction", ["LONG", "SHORT"], default=["LONG", "SHORT"])
     min_vol = f2.number_input("Min Vol Ratio", min_value=0.0, value=0.0, step=0.5)
@@ -239,6 +242,9 @@ def main():
         reward = (filtered["target"] - filtered["entry"]).abs()
         filtered = filtered[(risk > 0) & ((reward / risk) >= min_rr)]
 
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
     if min_vol > 0:
         filtered = filtered[filtered["vol_ratio"].fillna(0) >= min_vol]
@@ -250,7 +256,11 @@ def main():
     if st.button("🚀 Run Backtest", type="primary"):
         res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead)
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
         if fetch_oi:
+=======
+        if fetch_oi or require_short_oi:
+>>>>>>> Stashed changes
 =======
         if fetch_oi or require_short_oi:
 >>>>>>> Stashed changes
@@ -259,6 +269,11 @@ def main():
             res["max_ce_oi"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("max_ce_strike"))
             res["max_pe_oi"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("max_pe_strike"))
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+=======
+            if require_short_oi:
+                res = res[(res["direction"] != "SHORT") | (res["pcr"].fillna(999) <= 1.0)]
+>>>>>>> Stashed changes
 =======
             if require_short_oi:
                 res = res[(res["direction"] != "SHORT") | (res["pcr"].fillna(999) <= 1.0)]
