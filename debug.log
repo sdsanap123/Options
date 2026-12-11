@@ -46873,3 +46873,895 @@
 2026-12-09 16:39:54,908 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
 2026-12-09 16:39:54,909 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
 2026-12-09 16:39:55,518 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnS6ShfnSG4NsT7Lt6Bb3_KB7GbvM7av7GQFpQe5VogOoAnQfr1GrcOBcJ37dS942b179hrEr5BG5Q7vnMOiftzJUe1gb9B_fp7A2XPMXlEGOFul3a_xXOwOOQI5Iv2q5VqLBkgzRviOBjJIBErWyWxb6NGlMgRFYihKbok9tSjoDjbCTHcGt5GpN5S2onB3OK22H5Xrhw8HA1ldRluTQdU928p7pVJHg42jizevqPEq0C_veUXOwUOOXXNykpyByNLJsHOjogZG7CJKpHMzMMDyT6ZYoA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:03,742 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-11 07:25:03,767 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:04,808 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:06,064 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:06,137 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:06,707 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRuQ6644OEZKIzYw3f3kCKqf54vfDpuA0vhrB_RG3NeOMEZpsdmMVfIuCli526g9RKPV8R-HnE9acamqLQ2rpuuF6WUOZ3S87ZUzEdImp-zpM_pMkM1TFtewzOxH5LwFBkvTFQV1u_WSZd8KyCQviDqlLLwzkeiguPEwXJRpZyHdG736cI5nPbRsVqbH0SaxWJev4nYtTrJ1qB-4srX4SQML8498hMlNe9MI7AXglrDSgBDhf7OHPHuQcPjLfPmtzqm2V1Y7geBjJJs7GyseolahaziWQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:06,718 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:07,478 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:07,480 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:07,955 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQ35xyxauoLI-uCDNl_G-Hx9ijcbkPkl1wGfFFjMHvlrw0v_IM5BqrkqvWAOqhQnMQmeVzOhHzZDg0iRXuNCtGWE_F0FODPObJyeM78Pr98uG7yIPkWRzYKeAmNSaexE8om4Wt96mDdU3fqTpQX9xGbClMuw2svLFzwAoBqr-hEwDcEhMHgl53DwuRfvyd8PKRfxCMMCiqICDQlD2r3odEZ8XNT0JyVJVVd0o90a58k5uatNL12cs9SNim5KD3KuH02XOswXbQ8r4wpkuhWdK2pV0fsRA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:07,959 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:08,429 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:08,430 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:08,905 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSvz0kG-zYeBsT7JO-n6YB01EDJ_CBtYYljuCVrORqV1g40QVUa8N--3FXkar7GuhjYqJxQvdT3Tll850pr-ggUnRP80CWzoalZgTR2n3vFG-7IHcFz4xDkwRffNT3T6nR4S9lKCuex3vDkYnSNE30VOiCD7Ofp2P6vI1XC6tn6NfTB5sS0V8gbAJXDUvm5s3Gbb_NItAyJbJZVnna6wETnDURbSeWjPqH2Bh4Jo_griq5WKp9u6cnPoZt5b49IpwqvZH9rrr6Yjhj94rAB43T0CMdIIQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:08,930 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:09,950 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:09,952 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:10,340 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTPCEY6m75Vo5wAXgSqW4ShDxXtYsLaa6MQs3uh1wQp4dRp5uD06ySwNsBNXTaNXcsl-yYaUVSaCCsJF3BeDnv9IwZm1BI7b3VNv0YEJYX8UJMZjwp5rXMMu-kehnr-EqqizoVN2LMCkHGLTsUhgTYkXhnI_mIXHmY6sdqX2dtjdseShau6OnC0_uyi0jZzJVkWyvXb__1oezOwW_QQ6GQrpmKYMdUjWkXzUevH_OENBiagcSskYMUiddV2apY-VRbU348agga8KjOh_k49gWV-R7fuPg&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:10,361 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:10,931 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:10,932 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:11,313 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSKaQMsejOyjm4jyX9LH-PZQYbqKqgSAv1jrgMbxd6T-guMg4nUBXWH6rZwAAa_vbWBpWqZN-JICJE7-0ky2ji8f5SmtEAu9Du1X25_Fp3LKEsr1Fujj_iysSBEAxU3Ay8GoYaVJhDatIR66vFFk_djfxBFWjUUbB4LEFd4VHkqxBhStsZ-aQGo8d5Ps-Tp66t5viywI6B_-hAkiLiIi4nX-PWo25GPhYXEEhfpOwZM1rRcnIqlv7zmjmMZ4pYX6YpiTDiaqXYOtz4Vgj-YG8zHXlxU1Q&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:12,229 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:12,231 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:12,653 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRDgOfL2VpMx0uLTWKtD0GyBSu6tx1-Hvf_RS8zFIkRaoijPh2ojWX05Ewi2gs8awgy6nTlLtRbN5oDQ6HHwpVO9if_l1k8w6juyNaogUIVvJZfcJPUbKWhlIUOpmfo2hKW36rIs5DfJNw66kG-t8S5kuUdB-G3Wzcc55c2gg_5Yt-Uktet5XHDuceDV8xWiD6s5O0Qy05qfUy7cMfJg7kxc7eKBldeTcaH2G4axhuFxRxl78dsi9WZXSS7EpVjN1lqVKxf4urohzKhl-PTbv1VKSrWuw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:29,727 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:25:29,856 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-11 07:25:29,932 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:31,938 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:31,939 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:32,420 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTPwZsOoU0VoMzYpwm19WU-tuxIo27eTKXI6PKIsBxYr7PwVqdoCRXJHC6pLJK6OZ24eaK79HIPmgEwGRpR1vfoJtcw4O24l4EPZtgel9fsqQcze704lPHAYdXeKMcHY_dbmkJsznYUGDPi9yVqoguKq_ZY3eO73Ik9fPYvRJaSTJ0JgPXslNeg907PGZd5Kl2HYFa5v3uWIYkJ2UOvPprlVd8D5C29SLiQmctnb4shPerkmuBVHXrBdu-4zr4Hi1J_TV_LZ0SaER5j6BXafcK00yeeJQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:32,433 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:34,645 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:34,646 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:35,126 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSSbV5Bz5x76WDC9A-uoYeYAlTY4YxIkeB3EmsodwHfTnrQ5R4HdmUf47Wp1m2bu3ryvsjBNuJRD1ZGaR81XO-zh_JHm2SJJd5dKU7R3zcbJZCmvAzhywnOBSQgMNLU5jXyhoWnVG0JqtM97TwvnJX6bOcC5lxSmBMHY9P7lTCNwwzelFYb5bUJoHysxqWZpzKdKw95J4pNFAFfpS7cKSsvkyVxuvBa6vcMua6YlKfER7fK_T5EetTjSMTi2wV44HcrmBx8opAGC5xvYAKYOyMPCqMuHQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:35,147 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:37,413 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:37,414 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:37,811 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSBFYhFC2UAq2bmS-uQ7EOITfndurhs0Qaw9qj11EZrAfuS-gRSsaEqA2TZwthHuYu6G8eWXaKhk79v6kMWPyBW07DHu9SBGiHfhjEiY1IZaPeshnBC-kQlSZBGEx74KVEiENLdW0IowYfFbbfEh7bi0v4ItO5N4LK6tIjt53L6CILu9e6xOVr5onWyOST3fByjfCcXVWdFchTmSS1LgI6uQl5Re1jrYl9_Bv975Ox4E3MIAMFE59F37tGp0XP6gosgYT1Y7KTasLeKaI_Lr1x6FB608w&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:39,926 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:41,804 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:41,806 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:42,205 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQL51SHRaT7hu8iXcNzwc0GE98xOPX8s-nXMk2mvzPZMYBzUwRkPsgoPsham5kD-e_wk-kZuoc7z13YxkkDc_huTHKBIQQPOLI_VJN1rsCBYC6sAYNrNqs67LdJtdMU3HmOaIVIXJy1E7OrqRycj87aM5hjaZMyB2oh67o2abGu2CSpB1zechiZGKoFTX5lwujGO1vdr_VzF68iet2WPHOm3IUAd8ppZKx78rRpgP0f7gu8MEf8QrZ6LvPxtARK11MWbM8ymRsX5QRj90ZIEKc82y5VHQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:42,213 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:43,876 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:43,877 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:44,327 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTue_JMJaAC1R5d7TtYDP989O84jW8wke9s97-yVpZdhVstnG5gnWwiLvb0yiXq_OgetEIjyh-VKSbHXVnZmu4v2u9Llyr4VS2tdf13NOda5LHcEVaGCwKy1NFZHj8RR9GA_iFcSXXeZzmibtsgxWPqYFVWAp2WcKaSuPIcmYrJMYo1Meo6FayomMnHs2PQTOJZBSLg46ZEL8moydOzr-It_9bg-7A8G5R5qQp9Sp0QCuHr50jW4WoAKN25qmVE3gqrSEGfGbtR5OAv1ZZ66uAWD0ZkOg&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:25:44,345 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:25:46,785 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:25:46,786 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:25:47,230 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTeGaHj4ady_mntJb7f5PfT8FmmYEoFF74YLN10XNmVB323GYpYRQ-QcYXfh2tCxcscQt4soR1FBpWQNsTSm-aZ18fnp4OJXY5tMVXScvrtZcc1pH5yZPH6TNzHmmrQmpJDt2hnWPUATmjDFOJjEoaUJCHq4JkN8P5vF0DBkWQbInjVS4EpmQFyR4dNCL-4A1b3q3dQX5buhB6YZCYSUwMJ07gt7wIa7U4bMNh6Jz3E2DeEZnc0ZRCkCQR2zhLWNQPvj37jh_32FZp5B2Sw3JX8F-xi8Q&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:22,762 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-11 07:26:22,776 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:25,379 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:25,380 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:25,838 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSf5r04rYq7UosqWd27JcAQMtul41U-QQTVBAVKQ1mkHcc9574lXtbrmq9-Wf7NFLOHcnZPjd4YDE17wVIFiWXRAfdaiwwuBICtXWjywTXFn_PeWJKvC2AN68xAtHunInkgNXzxnXrHtjBqcPxeKMQHAQ1oTdgUjCe7alMJZEzFsTVkPya_CLbqwKivexRyzxvDDJLFjSbtryKaZnyfLfUgMBlybkC9rQSlDlN0vmpbX1n0dM9Bt6U_qlk4azQWEfthLopzZLl8LW8g_AfBxCUnwI-atw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:25,844 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:28,402 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:28,403 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:28,828 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSCKZQAv85gvgNGNYIkhYM1qMretsskgzbjFdve-dyVvoqP54CO7pgNhuDCGQhrnkJxOblxLhewklVfPUaNLwpH5WiX1BmfQsGGgKupc_E_2A8Sq9wYjyLnpLwDVo53hr8mKVjPW6H14dV5eSsBRv8Ek-5sBooFVeYuyw31x1peu_LfrQfGLw5VwrRQUgqFgc3bcTZ-cAhq4ao976B_yux6lFSSQAJ1BCAHjs2ep_B6Y46kYkfhXyfOwZqerkZqBgLz8NoVXY5obkzajjEPN5_jF0n4zA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:28,847 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:30,706 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:30,707 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:31,904 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTmchQL2KHMUKl6tDXPOLEpKphuWTCbMZq9uJCsSNUBx6qAghja27AfCGMd2pj4bJbCcWyTbbf4joXg6Ww1XvDla1mCaBAYz1PWEUSdKyWxdt4oeGvLUboJ0WeCT_WkF1yMNRS5nmrxGptNZ3-RTfyKMHfJPu-6CrZ15rwlOuHWRPjE8CvRVSgtRHPEtxyz_BO55Rd_Uro_K0e88cmZKvE8AJiRjHpO0zbaPhqEiOtFA3qJxNQg3nZWUmsJC67FakMYMq3FtXuIjU1SrwrC1ka6Fn8z2g&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:32,293 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:26:32,466 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-11 07:26:32,535 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:34,171 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:34,173 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:34,603 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnT0CogIB8JTkP2FKVt_JIGacmF715nmwgiND1OGygUdy71FZkAkbbg8r9dkRDTqUSrSir4q7cUpJAhZdlkuUiEcgkyio0-yzlG29QFbjhZXXy32VbPOSwwq4p7R0gjzPsvgP5lpPVyDqke0iXIM6Jyuu5bSSILfafUIhQoGU4IAAQRquiJgjYUY50IfpW--qkJ_oYy0xoQyf7oszs50tMqi_KnzUWVCCACVIfQD_44R-mas8Ph-ech52hsw2yvn-Gi6XhymY6K1JFWXOPA2lrkx4xN6XA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:34,610 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:36,553 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:36,554 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:37,021 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRIvc3b-udN8f55eSsZRAxgNNsk-QiPQ9jE9XdxKAb3Ai3sKdl6dBP1OvyunznH3AL6R46PvK-mERMnMrbW8bcDjI4aP8oCV8YiNeI3ju8_HTuzjHr0Td6FL4K30DkmnYRMy0WkDqw2rIuK_qNkX2tJofYNMFm3MeSfEwQ0tyFwL5QYRuE2W74QLYzMGfmVLCVbedrvArkXC8qhcIWxsywcltFAuYs-tvIbIRzvMjSStJzduG1UwjM8hTtehtzQP76Ga-y0tApN8NMv6VocODpUj6KQGQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:37,041 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:38,961 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:38,962 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:39,367 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRxSEplPUBAQ7lYtkGt6fpjXWxbQEB3T-bebhwN4Fgcq6Vf6B52bCX7df0P72gGpVhcKHGuORdzdY5DdBS6GkDmSvbXN0iK2jrcB29KP5WJo3hG4S2GXgV5b5CmgsYwJP0CMmvHuDHe2zXTYsC2VfJZEv_u6QbQXSAilfHQYi5OZ6_GdhrCXjT7wHvDyMIK6FYLuAUKRyLqVWeLn3UymmpCh3gU5zsohFRP7rTwMQ0jAmpDdgb45B89PD6UNmFeCxWGBFDPsTYtJ0O4sHF2xW762KtF0g&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:42,393 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:45,939 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:45,941 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:46,337 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTsI7mf73IncA7H_lP1AdzlZhWIDAo_e1kjNvPE5hu2WjBH5--qNmgzlRtda7FSUDlkkdfGv9BaPy37dWMdc9ka_k6Ww3a-KcGfBV8s06laYm9XqT2VH-XNmuycJZEtOWv6lYE5if7FklNBwOA4yRmwErnY2-QwTBrutkhgbMDOTHBPgowDKmK-dPdArWpCKrO8F9A1LOCIaiOscWJNyTxNGGfzY_gwcfkZNvduUZRNJPYSee4Yy8NYtSIZd035U6qmG2DGRGhCHjhR2uv5Vd4y0wWJCw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:46,350 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:48,485 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:48,486 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:48,866 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRCepCXYLpJtzAg5Ae8CkZKA9587HbWgwa-lWcIPIqRxikHi9nWutlwJGSqqplwYW6GDUE7gqzs0y-OM03_YBUV-pNOZoUtwoZN6VisoFaWQUi87aOBhj1LMSpThxAUV5Q9h9lfNLNgTlfRy_IG1vOoYsRt2I434L7tmXlJrvJmaJZmL68m-Tjei7DnqW19B6ObJOunTpn86-4JD1fHzo9_KxoNNtBEA4Blvbs9jg7EYt1Sufc6fboNpstuCFOaBP5WYMv5cwAU5psBjcAgf9kcoOWUEw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:26:48,881 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:26:51,070 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:26:51,071 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:26:51,540 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQFJJ4b1eqoltDx-d1crUzw4iEtiTOEtHSVSXxKYNY9Jf7vIo68FXqKP2SUQDlENTzug3SAZwjHysuH83zLDHmNB5DjhSTK-uH8zR2JPoDfLSQOPiHmTEQuoqIRCqWHF2bjV21f_uLXiL6KSgjWSN9ZjTMrgekxtlZeSPFjfNPuuD_BTN8XNM2v4AUtpWnSQB9_JuAqlZ7LfFKsvYZbuWoUrL4rW7UlR6geRt3oS2nNciCQEduYDFZYLmlg3bPfcHnmkMojiD2vUl7JWiiv8XsngVoe_w&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:28:00,761 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:28:00,853 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:28:01,576 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:28:01,638 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:28:01,639 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-11 07:28:01,640 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-11 07:28:01,642 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-11 07:28:01,642 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-11 07:28:01,642 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-11 07:28:01,642 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-11 07:28:01,643 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-11 07:28:01,743 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,745 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,745 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,746 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,762 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,767 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,768 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,788 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:01,930 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,930 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,931 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,939 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,940 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,940 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,941 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:01,941 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,028 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,028 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,029 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,029 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,030 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,031 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,040 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,041 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,172 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,172 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,176 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,177 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,176 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,178 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,182 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,182 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,230 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,232 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,235 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,236 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,236 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,247 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,248 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,248 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,394 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,399 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,400 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,401 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,401 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,402 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,408 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,410 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,433 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,449 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:28:02,471 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:02,489 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:28:04,182 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:28:06,524 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "POST /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:28:06,526 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:28:07,673 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSoxVA8btYpoGn7ujjtSrlRAP0YPH8cZNNkRpdAuuSwy5QFxog5eqNpBEXpuCYwvbE9zUbg4vMrxKmbnK6zW2GhsEnYlVYbyGCZUfXwYR-Q5m07TvtTrOaDg_nxiI1Xs3tQyFVLJge2EfZ3VgEQW1BzcK8xo8DXVO6BoF-0KpAP_pRluwmJYejjTULjhzS082cbNf6c94oNSBQfYjBdfHf724-7qy0dkERe_kpYjYOuNtW3nRIC1pIsqcFu41ST6Knv4yRr4URnpXwuMCeX9kocPYg67g&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:28:08,027 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 2617
+2026-12-11 07:28:08,087 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE002A01018&expiry_date=2026-12-29 HTTP/1.1" 200 5627
+2026-12-11 07:28:08,127 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 1963
+2026-12-11 07:28:08,160 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE062A01020&expiry_date=2026-12-29 HTTP/1.1" 200 4742
+2026-12-11 07:28:08,201 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE155A01022 HTTP/1.1" 200 1290
+2026-12-11 07:28:08,236 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE155A01022&expiry_date=2026-12-29 HTTP/1.1" 200 3178
+2026-12-11 07:28:08,280 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:28:08,319 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE081A01020 HTTP/1.1" 200 1642
+2026-12-11 07:28:08,349 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE081A01020&expiry_date=2026-12-29 HTTP/1.1" 200 3499
+2026-12-11 07:28:08,392 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 1986
+2026-12-11 07:28:08,426 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE040A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4343
+2026-12-11 07:28:08,468 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 3352
+2026-12-11 07:28:08,508 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE090A01021&expiry_date=2026-12-29 HTTP/1.1" 200 6463
+2026-12-11 07:28:08,547 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE238A01034 HTTP/1.1" 200 2509
+2026-12-11 07:28:08,583 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE238A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4697
+2026-12-11 07:28:08,627 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 1960
+2026-12-11 07:28:08,661 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE009A01021&expiry_date=2026-12-29 HTTP/1.1" 200 4899
+2026-12-11 07:28:08,701 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 2289
+2026-12-11 07:28:08,737 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE467B01029&expiry_date=2026-12-29 HTTP/1.1" 200 5044
+2026-12-11 07:28:08,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE296A01032 HTTP/1.1" 200 2270
+2026-12-11 07:28:08,811 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE296A01032&expiry_date=2026-12-29 HTTP/1.1" 200 4424
+2026-12-11 07:28:08,850 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE918I01026 HTTP/1.1" 200 2025
+2026-12-11 07:28:08,885 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE918I01026&expiry_date=2026-12-29 HTTP/1.1" 200 3756
+2026-12-11 07:28:08,923 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE423A01024 HTTP/1.1" 200 1308
+2026-12-11 07:28:08,958 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE423A01024&expiry_date=2026-12-29 HTTP/1.1" 200 2608
+2026-12-11 07:28:08,997 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE742F01042 HTTP/1.1" 200 1825
+2026-12-11 07:28:09,028 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE742F01042&expiry_date=2026-12-29 HTTP/1.1" 200 3303
+2026-12-11 07:28:09,068 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE585B01010 HTTP/1.1" 200 2452
+2026-12-11 07:28:09,102 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE585B01010&expiry_date=2026-12-29 HTTP/1.1" 200 5405
+2026-12-11 07:28:09,140 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE101A01026 HTTP/1.1" 200 1593
+2026-12-11 07:28:09,171 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE101A01026&expiry_date=2026-12-29 HTTP/1.1" 200 3065
+2026-12-11 07:28:09,212 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE053A01029 HTTP/1.1" 200 1735
+2026-12-11 07:28:09,243 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE053A01029&expiry_date=2026-12-29 HTTP/1.1" 200 3239
+2026-12-11 07:28:09,281 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE271C01023 HTTP/1.1" 200 1610
+2026-12-11 07:28:09,313 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE271C01023&expiry_date=2026-12-29 HTTP/1.1" 200 3368
+2026-12-11 07:28:09,350 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE776C01039 HTTP/1.1" 200 2064
+2026-12-11 07:28:09,385 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE776C01039&expiry_date=2026-12-29 HTTP/1.1" 200 3332
+2026-12-11 07:28:09,426 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE066F01020 HTTP/1.1" 200 2354
+2026-12-11 07:28:09,456 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE066F01020&expiry_date=2026-12-29 HTTP/1.1" 200 4367
+2026-12-11 07:28:09,492 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE263A01024 HTTP/1.1" 200 1761
+2026-12-11 07:28:09,521 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE263A01024&expiry_date=2026-12-29 HTTP/1.1" 200 3312
+2026-12-11 07:28:09,559 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE134E01011 HTTP/1.1" 200 1475
+2026-12-11 07:28:09,590 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE134E01011&expiry_date=2026-12-29 HTTP/1.1" 200 2780
+2026-12-11 07:28:09,627 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE020B01018 HTTP/1.1" 200 1344
+2026-12-11 07:28:09,663 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE020B01018&expiry_date=2026-12-29 HTTP/1.1" 200 2565
+2026-12-11 07:28:09,699 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE749A01030 HTTP/1.1" 200 1372
+2026-12-11 07:28:09,736 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE749A01030&expiry_date=2026-12-29 HTTP/1.1" 200 2352
+2026-12-11 07:28:09,774 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE522F01014 HTTP/1.1" 200 2092
+2026-12-11 07:28:09,807 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE522F01014&expiry_date=2026-12-29 HTTP/1.1" 200 4407
+2026-12-11 07:28:09,845 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE213A01029 HTTP/1.1" 200 2389
+2026-12-11 07:28:09,877 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE213A01029&expiry_date=2026-12-29 HTTP/1.1" 200 4788
+2026-12-11 07:28:09,883 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:28:11,789 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:28:11,790 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:28:12,181 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSFkPCCIbsVDpSJfQw5AtDQP_0_sOXMI7jjz1VVBTg0X0SEF-atjQejh0HRbUm2Sxxu-uZ8ha7sEVQ1tFrNLgscn-mo_JsUGQsOv8ps4AGD-jEu8ov0kZHdw0qb7sSKeT_IWe82I-g8WEQbVgm5R8_33JB0KQK5-R0d31aoKIsvgXl_DT-csPsYzQef_DWjrY9EFxLolGwHqlJZiHp9ojf3xKbaIDWebr069QaZYZFSSFuHeJovMJfKiXN7fwJlxDFVt2HtGk_b848X8qq6Xquazoy-jA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:28:12,190 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:28:13,905 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:28:13,908 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:28:14,288 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQJCX9V6ZnRnuL-t--Q7duPZHaIdBRxwdVQUbprCSbZa5Sl63BkBR74-xpwKBbzoZKCi8LCBCqIF4Ca4G0SDcRLJdArRNbwd8t5pWooOFgN45UKwqSoBg_SOAALFVWMDfLOAyEny57GsvdKbK9wgi5lF02EDUuEsw-KMFrV0Y7im3bwxaXdJY8bfKKzkY7W0kiEz8MzyxiCEpAMR0Kn61OObUB9aolwHGWnSS_jpMynr80Ozd3V03v-R2zWXGCAOq6DdrY3zrYCjIGS08RnWPjcQE-_Dg&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:28:14,303 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:28:16,035 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:28:16,036 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:28:16,473 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQpKiJKZ0AO44hzbUncMJrrLPqVp8-jPChz7IHerE4d-HTUveqiIvjzLsj0vn5QhSRw6gwATQ2p054UnXDsz-edo_t12llOIAi6v4fr6JGbKV5otAzd9vOssgnOVD6kVDWQD5cqB18GgJoE1jcqEA-Y_xAJkBuSlkpBoL9s-mE6WI1_egdsLB3AygiGrtIUQnV3JjJRWzT0l9FT31xuVt2CaBZW488JPbjthTyy8am0LV1VYp6FVNTj7qpbFUVISgUrNWIxMwiyaEuBEwF5Tz9qLIW4fw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:29:56,753 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-11 07:29:56,770 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:29:59,189 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:29:59,191 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:29:59,591 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQXToBQobzKUt-974lCPRAest-21Ckje9aZfe86KhpJAo690Tg0LSl7NCbIIQlaJpQ9KP7nQGADYXZr1GsdVpQRqxdgolzWeoHpCrLv6VlvRwcvmNWd-kxADYLknIgUIEX2z0V6SKuAIT7QarO-M6IzAJbHuUpk5FghKyHwE8Am254s3OnUigiabAufsVni__2_tYP_eYDF5SEyxKyG1VSvUnKUou0M1Bms_HLEqr0fKaRKOaog6uLaHwG_K-BiBXI7cPvkIKz12NcOuIdLZOOSxnp0lQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:30:07,092 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:30:07,232 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-11 07:30:15,104 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:30:15,538 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQ4-Q48QpN5DESt78xQOGyBM-AWLayfNB1073jZsuRMoTSRO-Ght095kcay7Z_TTwoA8Pg2N80yzaTYzcuibdoQeqXdGjz-CBSgcox0gjl_AZ8Ao8omh14a0vhJV5m4lq7L47Tt2yebeZ5cWSNbOHl-2D1z2TR-2n5QDnEo3TliRlZK9svyNe5vLeTx7GsMbU2KIrW17xyylFfK5gCgbDv2bB2OjYyvV22VqoOlYi7ALQARLf3dpzYqVGunJ1O69hhrVI4Uzaxo2ZaeOL5rtkbTThisYQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:30:19,112 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:30:19,923 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:30:21,840 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:30:21,913 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:30:21,914 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-11 07:30:21,916 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-11 07:30:21,916 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-11 07:30:21,917 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-11 07:30:21,918 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-11 07:30:21,918 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-11 07:30:21,918 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-11 07:30:21,980 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:21,987 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,006 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,006 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,007 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,009 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,010 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,010 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,107 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,108 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,109 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,112 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,112 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,113 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,113 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,115 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,155 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,175 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,175 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,176 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,176 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,176 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,183 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,183 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,204 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,284 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,284 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,286 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,287 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,287 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,288 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,289 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,292 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,342 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,343 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,345 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,347 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,347 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,356 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,356 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,357 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,453 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,455 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,458 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,459 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,460 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,460 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,471 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,471 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,504 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:30:22,515 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:22,544 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:30:26,466 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "POST /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:30:26,907 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnScOmrPfQCEIfDuVpP3ZinynXpYAaVlXWiyOo4Nfu9JQ5L40aGHWiQ1KOC2cWfLuB0xHXZJa2cIUX-IP63gcP8OILRGPo2QxXn5UUaUzSyGXzs3Kqjy4Aqf-bn8-jgbCTHdizfYYN5sRat9Nz1Td5np34LpzzfWszCAMQmYD-03ZceBp0nZATRnlq5kVc6dlHxaaGW5RGs23v_paiF8f-BTElh0sn-WeJa4VAaLMnHlp56snEC-aa3MsmxjrvobNkLGCLph86TIXfXoz5_ncFkYIoByCA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:30:27,154 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 2617
+2026-12-11 07:30:27,187 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE002A01018&expiry_date=2026-12-29 HTTP/1.1" 200 5627
+2026-12-11 07:30:27,230 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 1963
+2026-12-11 07:30:27,264 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE062A01020&expiry_date=2026-12-29 HTTP/1.1" 200 4742
+2026-12-11 07:30:27,305 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE155A01022 HTTP/1.1" 200 1290
+2026-12-11 07:30:27,335 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE155A01022&expiry_date=2026-12-29 HTTP/1.1" 200 3178
+2026-12-11 07:30:27,376 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:30:27,420 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE081A01020 HTTP/1.1" 200 1642
+2026-12-11 07:30:27,453 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE081A01020&expiry_date=2026-12-29 HTTP/1.1" 200 3499
+2026-12-11 07:30:27,488 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 1986
+2026-12-11 07:30:27,523 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE040A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4343
+2026-12-11 07:30:27,567 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 3352
+2026-12-11 07:30:27,604 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE090A01021&expiry_date=2026-12-29 HTTP/1.1" 200 6463
+2026-12-11 07:30:27,641 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE238A01034 HTTP/1.1" 200 2509
+2026-12-11 07:30:27,673 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE238A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4697
+2026-12-11 07:30:27,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 1960
+2026-12-11 07:30:27,741 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE009A01021&expiry_date=2026-12-29 HTTP/1.1" 200 4899
+2026-12-11 07:30:27,783 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 2289
+2026-12-11 07:30:27,820 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE467B01029&expiry_date=2026-12-29 HTTP/1.1" 200 5044
+2026-12-11 07:30:27,860 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE296A01032 HTTP/1.1" 200 2270
+2026-12-11 07:30:27,893 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE296A01032&expiry_date=2026-12-29 HTTP/1.1" 200 4424
+2026-12-11 07:30:27,932 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE918I01026 HTTP/1.1" 200 2025
+2026-12-11 07:30:27,966 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE918I01026&expiry_date=2026-12-29 HTTP/1.1" 200 3756
+2026-12-11 07:30:28,002 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE423A01024 HTTP/1.1" 200 1308
+2026-12-11 07:30:28,036 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE423A01024&expiry_date=2026-12-29 HTTP/1.1" 200 2608
+2026-12-11 07:30:28,110 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE742F01042 HTTP/1.1" 200 1825
+2026-12-11 07:30:28,146 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE742F01042&expiry_date=2026-12-29 HTTP/1.1" 200 3303
+2026-12-11 07:30:28,198 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE585B01010 HTTP/1.1" 200 2452
+2026-12-11 07:30:28,232 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE585B01010&expiry_date=2026-12-29 HTTP/1.1" 200 5405
+2026-12-11 07:30:28,271 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE101A01026 HTTP/1.1" 200 1593
+2026-12-11 07:30:28,304 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE101A01026&expiry_date=2026-12-29 HTTP/1.1" 200 3065
+2026-12-11 07:30:28,342 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE053A01029 HTTP/1.1" 200 1735
+2026-12-11 07:30:28,372 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE053A01029&expiry_date=2026-12-29 HTTP/1.1" 200 3239
+2026-12-11 07:30:28,410 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE271C01023 HTTP/1.1" 200 1610
+2026-12-11 07:30:28,444 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE271C01023&expiry_date=2026-12-29 HTTP/1.1" 200 3368
+2026-12-11 07:30:28,481 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE776C01039 HTTP/1.1" 200 2064
+2026-12-11 07:30:28,515 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE776C01039&expiry_date=2026-12-29 HTTP/1.1" 200 3332
+2026-12-11 07:30:28,553 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE066F01020 HTTP/1.1" 200 2354
+2026-12-11 07:30:28,585 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE066F01020&expiry_date=2026-12-29 HTTP/1.1" 200 4367
+2026-12-11 07:30:28,622 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE263A01024 HTTP/1.1" 200 1761
+2026-12-11 07:30:28,655 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE263A01024&expiry_date=2026-12-29 HTTP/1.1" 200 3312
+2026-12-11 07:30:28,695 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE134E01011 HTTP/1.1" 200 1475
+2026-12-11 07:30:28,726 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE134E01011&expiry_date=2026-12-29 HTTP/1.1" 200 2780
+2026-12-11 07:30:28,762 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE020B01018 HTTP/1.1" 200 1344
+2026-12-11 07:30:28,795 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE020B01018&expiry_date=2026-12-29 HTTP/1.1" 200 2565
+2026-12-11 07:30:28,831 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE749A01030 HTTP/1.1" 200 1372
+2026-12-11 07:30:28,861 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE749A01030&expiry_date=2026-12-29 HTTP/1.1" 200 2352
+2026-12-11 07:30:28,901 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE522F01014 HTTP/1.1" 200 2092
+2026-12-11 07:30:28,937 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE522F01014&expiry_date=2026-12-29 HTTP/1.1" 200 4407
+2026-12-11 07:30:28,972 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE213A01029 HTTP/1.1" 200 2389
+2026-12-11 07:30:29,007 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE213A01029&expiry_date=2026-12-29 HTTP/1.1" 200 4788
+2026-12-11 07:30:30,495 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:30:30,805 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTYCYILkOF2cZLzN8s8MQQMphFiSx2jKIeSeNJvAnVn3Zxudzg7ZdYzTAFrxxVN649PiFnRfBCC-LIqsprINlONMLuvRK_t2iNl_5yis-h9xUN1GWHR2bRbk9LGebKatPiaz88Y8C-s2ODpLEG06HmHkG_Zh2t3lq3JSGoxs5i02v_UlHoxS2vid9jafw_KYEMasesCMRmnUE-l6wxxlXPQPBrArGsUi4WtmY0mbW_d8xsXYJ27znCSCSJ8U1pSe25YI9cJyZmpG7Bik9WvXfIT3JDJvA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:32:16,308 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:32:16,376 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:32:16,979 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:32:17,022 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:32:17,124 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:32:17,128 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:32:20,160 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:32:20,161 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:32:20,545 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTNrlgqKUAdwSHOj1mXUIMWMQs4L75fvcfJ2sTKz9GF6vlrspO4w_jzSBy6OpW_24boqfZ3Kxjg7LzSXSYnIh8ehVqp_mWoagX0gU3pNisbKVxJsDMtUZ-1B65JKj1sK_YDNe592lvCCyGIBUgXW9pfzB97T5FVp6gPAxzMatg4Yr_xSndHxzt6rx8Ng-ytQ_zrHWE8VkcF67EMD5Y6YIqKXTC3221ogZgO9ziD5RePWc3SzTZNlzJ_6RvZsoFBa1TVFS1zIAAptLiKVthQ3k-g-GsU-w&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:36:51,027 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:36:51,094 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:36:51,615 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:36:51,664 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:36:51,665 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-11 07:36:51,666 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-11 07:36:51,667 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-11 07:36:51,667 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-11 07:36:51,668 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-11 07:36:51,668 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-11 07:36:51,668 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-11 07:36:51,738 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,756 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,758 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,758 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,758 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,772 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,774 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,777 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,775 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,871 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,876 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,876 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,878 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,879 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,883 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,884 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,886 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,903 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,927 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,940 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,941 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,945 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,945 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,947 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:51,959 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,971 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:51,979 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,037 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,041 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,044 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,044 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,046 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,050 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,056 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,057 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,087 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,118 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,136 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,137 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,137 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,137 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,143 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,144 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,144 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,170 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,215 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,218 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:36:52,220 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,228 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,229 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,275 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:52,277 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-11 07:36:53,676 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:36:53,681 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:36:56,020 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:36:56,021 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:36:56,411 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTBzyS3iMpr5x_4yKi2s8EVBruTwCGCv9LO_pnu3EdWyWeX9SSznUegwv9jZ_0o1yjsTSCX1PKy1W2FeVcbBfO7GnBuoUlIJ_RUZG2vaZzsPu2steq81fEJsqHuUhtedkcFzBMPT3cHm0pzlMlABlOFNn_nWWqWhN4bQZ2VfWKYIUzpmsQLWT95lWOUwbB5OHVyfPQjBialHIpYNOoCvJfTkA5y22X0fE6QujygN2D30FkLATEwJaXFsETniYw3yr56KF_N6g__50rN5UQAKZS_AmEa1A&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:37:10,925 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-11 07:37:10,941 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:37:12,737 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:37:12,738 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:37:13,124 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSneVaIiEa6loSsjxPL_ZtdrjizYhdFGU7A1UWfgqylhc6bA3ulVNz4XiiF95S-MB7gVsNmAja_EQ49CyPu_0FAzAJyYSGfbNeMo4QP2t34apt4TcPrupIOtsRZKGly9e15zJUMhYT2h6ExMxFLgbw_3sEjJappJYT-en_O3rZax_0vp33e7VZlVaBfpgz3gWjgllInh3Gra1Htv0nCmFP_WljXcBXjAQ9mUnBH7LiklS7Q_cq5L5YrtSPRHoCVQxesUSTYHecs0EFCE4pNeUHrcdfdDQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:37:19,416 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:37:19,552 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-11 07:37:32,842 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:37:33,249 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSz8BGhRcVJd8hhuCJ4vr2YpMhuSSjH71fzpG6JPIAXpuQUSIbEmGoWrZhC-nIQENpbuKUJGUMXMEK3ZARo7rVA3FKIv8GMShPxcjOTnY261ajo0WSL4z3N5X9amjHnjRjunubXwrKNBIYjQFTiEq3As0QQ41EG3P1MDJqa5DJTy-OY3003lATQ5vjqRlHtn7R4YBrVtbyd4w6uKnAOHWqnOUg6Ye3xicSVjKSM1eo2N1AzLlkTHZzmRYI0tvEQXFWt7CflOYEiyJFOFTf7H8uOxM-0dw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:37:39,217 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:37:39,281 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:37:39,795 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:37:39,839 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:37:39,840 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-11 07:37:39,841 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-11 07:37:39,842 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-11 07:37:39,843 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-11 07:37:39,843 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-11 07:37:39,843 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-11 07:37:39,844 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-11 07:37:39,908 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,923 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,923 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,946 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,947 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,947 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,947 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:39,947 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,004 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,016 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,026 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,045 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,051 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,059 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,060 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,073 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,074 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,074 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,074 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,074 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,081 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,127 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,142 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,158 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,160 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,162 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,165 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,179 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,180 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,190 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,200 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,229 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,241 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,241 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,241 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,245 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,246 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,248 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,250 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,322 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,322 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,326 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,327 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,328 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,329 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,338 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,342 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,396 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,399 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:37:40,411 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,412 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,441 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:37:40,915 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE238A01034 HTTP/1.1" 200 2509
+2026-12-11 07:37:40,948 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE238A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4697
+2026-12-11 07:37:41,827 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE749A01030 HTTP/1.1" 200 1372
+2026-12-11 07:37:41,860 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE749A01030&expiry_date=2026-12-29 HTTP/1.1" 200 2352
+2026-12-11 07:37:44,297 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "POST /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:37:44,631 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnRzmwEIwNGdVizuz7uw1vkbnWUmwl3i_JPmdifecp05GsKT6KJmetTxjx-jadvpOfh7_G79SH5cvxBqD7lPQyVbiM_0rlmt2NafynOEzHgY9qxD0ZeFbZOOrQK43YhOE8EpfCEZFbPCuHNQ8G6El5jAuKUGSRnLVZ0_65EDlVNDuGRy0it0IVJY42bS8EzlT74Vk2bvWFsQq2_iYeZwsL_Fzcvb8qO5MiYf3AMBdqX2mYwjf_9w1UfdcD3q8ndcbq7Oe6E10tTCS0xYNnvqyDU-Yt2DSw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:37:44,856 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 2617
+2026-12-11 07:37:44,891 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE002A01018&expiry_date=2026-12-29 HTTP/1.1" 200 5627
+2026-12-11 07:37:44,930 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 1963
+2026-12-11 07:37:44,965 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE062A01020&expiry_date=2026-12-29 HTTP/1.1" 200 4742
+2026-12-11 07:37:45,003 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE155A01022 HTTP/1.1" 200 1290
+2026-12-11 07:37:45,036 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE155A01022&expiry_date=2026-12-29 HTTP/1.1" 200 3178
+2026-12-11 07:37:45,071 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:37:45,110 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE081A01020 HTTP/1.1" 200 1642
+2026-12-11 07:37:45,145 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE081A01020&expiry_date=2026-12-29 HTTP/1.1" 200 3499
+2026-12-11 07:37:45,183 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 1986
+2026-12-11 07:37:45,216 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE040A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4343
+2026-12-11 07:37:45,259 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 3352
+2026-12-11 07:37:45,293 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE090A01021&expiry_date=2026-12-29 HTTP/1.1" 200 6463
+2026-12-11 07:37:45,336 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 1960
+2026-12-11 07:37:45,372 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE009A01021&expiry_date=2026-12-29 HTTP/1.1" 200 4899
+2026-12-11 07:37:45,410 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 2289
+2026-12-11 07:37:45,444 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE467B01029&expiry_date=2026-12-29 HTTP/1.1" 200 5044
+2026-12-11 07:37:45,483 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE296A01032 HTTP/1.1" 200 2270
+2026-12-11 07:37:45,515 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE296A01032&expiry_date=2026-12-29 HTTP/1.1" 200 4424
+2026-12-11 07:37:45,559 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE918I01026 HTTP/1.1" 200 2025
+2026-12-11 07:37:45,636 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE918I01026&expiry_date=2026-12-29 HTTP/1.1" 200 3756
+2026-12-11 07:37:45,675 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE423A01024 HTTP/1.1" 200 1308
+2026-12-11 07:37:45,708 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE423A01024&expiry_date=2026-12-29 HTTP/1.1" 200 2608
+2026-12-11 07:37:45,745 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE742F01042 HTTP/1.1" 200 1825
+2026-12-11 07:37:45,776 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE742F01042&expiry_date=2026-12-29 HTTP/1.1" 200 3303
+2026-12-11 07:37:45,813 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE585B01010 HTTP/1.1" 200 2452
+2026-12-11 07:37:45,848 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE585B01010&expiry_date=2026-12-29 HTTP/1.1" 200 5405
+2026-12-11 07:37:45,889 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE101A01026 HTTP/1.1" 200 1593
+2026-12-11 07:37:45,922 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE101A01026&expiry_date=2026-12-29 HTTP/1.1" 200 3065
+2026-12-11 07:37:45,963 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE053A01029 HTTP/1.1" 200 1735
+2026-12-11 07:37:45,994 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE053A01029&expiry_date=2026-12-29 HTTP/1.1" 200 3239
+2026-12-11 07:37:46,036 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE271C01023 HTTP/1.1" 200 1610
+2026-12-11 07:37:46,069 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE271C01023&expiry_date=2026-12-29 HTTP/1.1" 200 3368
+2026-12-11 07:37:46,110 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE776C01039 HTTP/1.1" 200 2064
+2026-12-11 07:37:46,145 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE776C01039&expiry_date=2026-12-29 HTTP/1.1" 200 3332
+2026-12-11 07:37:46,184 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE066F01020 HTTP/1.1" 200 2354
+2026-12-11 07:37:46,213 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE066F01020&expiry_date=2026-12-29 HTTP/1.1" 200 4367
+2026-12-11 07:37:46,252 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE263A01024 HTTP/1.1" 200 1761
+2026-12-11 07:37:46,282 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE263A01024&expiry_date=2026-12-29 HTTP/1.1" 200 3312
+2026-12-11 07:37:46,321 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE134E01011 HTTP/1.1" 200 1475
+2026-12-11 07:37:46,350 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE134E01011&expiry_date=2026-12-29 HTTP/1.1" 200 2780
+2026-12-11 07:37:46,388 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE020B01018 HTTP/1.1" 200 1344
+2026-12-11 07:37:46,418 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE020B01018&expiry_date=2026-12-29 HTTP/1.1" 200 2565
+2026-12-11 07:37:46,460 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE522F01014 HTTP/1.1" 200 2092
+2026-12-11 07:37:46,487 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE522F01014&expiry_date=2026-12-29 HTTP/1.1" 200 4407
+2026-12-11 07:37:46,527 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE213A01029 HTTP/1.1" 200 2389
+2026-12-11 07:37:46,560 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE213A01029&expiry_date=2026-12-29 HTTP/1.1" 200 4788
+2026-12-11 07:37:48,420 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:37:48,766 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQ5B4ipL4tKTNc_y2ccFftKdFRORu0pva9ULoMoswHpqB2GEN9KIrjfvCIEihvEtWj6-vv5sVGNvubXSos-3S3f1ZjeYJlT5nsS88ga1C2rl0wB87WIpyNHUBxbjpyOFL1JkhUZKTtbMd_L2QWPW5ewWSuYaCCHoSX0tWv5FqCkPxuLnpzDspK0Vc205zFqVPOSr9HdQsmQ0yyjhHCgcAmS3Z-Wa3GOaJQWv3zdigM4E4H5RF0InkOpz6Sb2sSNhxg84Go82eYMK2uxKXBiVEZ6G7nJqw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:39:47,952 [INFO] __main__:385 - ⚡ Background Scanner Daemon Thread Started!
+2026-12-11 07:39:47,970 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.google.com:443
+2026-12-11 07:39:50,238 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:39:50,240 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): script.googleusercontent.com:443
+2026-12-11 07:39:50,840 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnR-BalfHuQdzeT7FfSpGgyhe0wrihaDt-QtS85QmVnVWmL6O9ryaSx7WozjR6PMgnmNLysuOfQwFnTsh_lOo71MUR9WjGYrVtkgv2lhqMuBpOpj3krYrYwUm248GxzXRFb7cgE7opYUlirpB-OMkJeBDSV5w9Cz21J8HuHl85EOZQnIYPg-DZfxcXeMx_ewqiF4pZe49-bkqLd3L2oM9onNwU4yDKFDgiO1pjzVRImI_6wtWvvn9_WUSG5dOKWl1Mfk5xOIvG9CJ-TrncPtd5tcgNJiwg&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:39:58,371 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:39:58,519 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 200 None
+2026-12-11 07:40:55,259 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:40:55,597 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSIRMvbfnYYzbc5cpr9-LOK_vLJ2doHoSvF36C218s4j2V_fSsxBJCL4mnMz-_1pOSZkj_9ssGBtn03mHSVfsMKIbY7tUuJFsrIxt0LgkgRA1rMKnccbRUdk0AJa0ohzjFJbFFG61GP1p0vQH4sTsbHrbn2rVXaDjtPCJ75M8i1vHpWt-4t8E8nQQ31TZjssZhHoRYRfQIrH9ube-yLprfV43ThDNq6qnC3cfLQ8YiDk8C4M61OHOPlhDYZV38339iuDTV5rMjg8Ni4KMidxD9zXHmP-Q&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:42:16,541 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:16,629 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:16,630 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:19,006 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:42:19,470 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnSTtEg0Q2LLYDWK5TokL5MSJ-PJBnezrGbxw1FBKsF6-PAfxed2-1g3DobREl8_qcSwNnjJQ2dl4u_GwGJUpnmELjOMK4nCOZpSKNqiCTlSmcgb8uZs-XnETzhB9dpXYh2dzbliE3mh83mPFxPN_EZM5kzeYKqOujCdTit9zPR9_koGpkVKl7M-3X_Q7PjlUXI3shcRLk9MyCfM21yqmaWgd__T7YLGxMbTTd3qhtI5rXo3p0ZZlC84xzamZsNysUMrAS3cqlHFF1aeXTFXVWNJDextqA&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:42:22,377 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:22,448 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:22,448 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:22,461 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): assets.upstox.com:443
+2026-12-11 07:42:22,519 [DEBUG] urllib3.connectionpool:546 - https://assets.upstox.com:443 "GET /market-quote/instruments/exchange/NSE.json.gz HTTP/1.1" 200 2246245
+2026-12-11 07:42:23,095 [INFO] utils.upstox_client:49 - Loaded 2796 NSE_EQ instruments from Upstox.
+2026-12-11 07:42:23,167 [INFO] utils.data_fetcher:97 - Downloading batch intraday data for 2 tickers...
+2026-12-11 07:42:23,168 [DEBUG] yfinance:121 - Entering download()
+2026-12-11 07:42:23,172 [DEBUG] yfinance:133 - Disabling multithreading because DEBUG logging enabled
+2026-12-11 07:42:23,173 [DEBUG] yfinance:121 -  Entering history()
+2026-12-11 07:42:23,190 [DEBUG] peewee:3722 - ('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+2026-12-11 07:42:23,190 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^NSEI', 1, 0])
+2026-12-11 07:42:23,191 [DEBUG] yfinance:121 -   Entering history()
+2026-12-11 07:42:23,191 [DEBUG] yfinance:205 - ^NSEI: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-11 07:42:23,191 [DEBUG] yfinance:121 -    Entering get()
+2026-12-11 07:42:23,191 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-11 07:42:23,191 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/^NSEI
+2026-12-11 07:42:23,191 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-11 07:42:23,191 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-11 07:42:23,192 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-11 07:42:23,192 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-11 07:42:23,192 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-11 07:42:23,192 [DEBUG] yfinance:121 -         Entering _load_cookie_curlCffi()
+2026-12-11 07:42:23,196 [DEBUG] peewee:3722 - ('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+2026-12-11 07:42:23,197 [DEBUG] peewee:3722 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-12-11 07:42:23,197 [DEBUG] yfinance:126 -         Exiting _load_cookie_curlCffi()
+2026-12-11 07:42:23,197 [DEBUG] yfinance:240 - reusing persistent cookie
+2026-12-11 07:42:23,197 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-11 07:42:23,197 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-11 07:42:23,198 [DEBUG] yfinance:121 -         Entering _get_cookie_basic()
+2026-12-11 07:42:23,198 [DEBUG] yfinance:237 - reusing cookie
+2026-12-11 07:42:23,198 [DEBUG] yfinance:126 -         Exiting _get_cookie_basic()
+2026-12-11 07:42:23,433 [DEBUG] yfinance:286 - crumb = 'vxsiCijchco'
+2026-12-11 07:42:23,434 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-11 07:42:23,434 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-11 07:42:23,434 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:23,665 [DEBUG] yfinance:484 - response code=200
+2026-12-11 07:42:23,665 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-11 07:42:23,665 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-11 07:42:23,668 [DEBUG] yfinance:327 - ^NSEI: yfinance received OHLC data: 2026-12-04 03:45:00 -> 2026-12-10 10:00:00
+2026-12-11 07:42:23,691 [DEBUG] yfinance:359 - ^NSEI: OHLC after cleaning: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,694 [DEBUG] yfinance:454 - ^NSEI: OHLC after combining events: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,701 [DEBUG] yfinance:541 - ^NSEI: yfinance returning OHLC: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,701 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-11 07:42:23,701 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-11 07:42:23,701 [DEBUG] yfinance:121 -  Entering history()
+2026-12-11 07:42:23,702 [DEBUG] peewee:3722 - ('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^BSESN', 1, 0])
+2026-12-11 07:42:23,702 [DEBUG] yfinance:121 -   Entering history()
+2026-12-11 07:42:23,702 [DEBUG] yfinance:205 - ^BSESN: Yahoo GET parameters: {'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-11 07:42:23,702 [DEBUG] yfinance:121 -    Entering get()
+2026-12-11 07:42:23,702 [DEBUG] yfinance:121 -     Entering _make_request()
+2026-12-11 07:42:23,702 [DEBUG] yfinance:445 - url=https://query2.finance.yahoo.com/v8/finance/chart/^BSESN
+2026-12-11 07:42:23,703 [DEBUG] yfinance:446 - params={'range': '5d', 'interval': '5m', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+2026-12-11 07:42:23,703 [DEBUG] yfinance:121 -      Entering _get_cookie_and_crumb()
+2026-12-11 07:42:23,703 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-11 07:42:23,703 [DEBUG] yfinance:121 -       Entering _get_cookie_and_crumb_basic()
+2026-12-11 07:42:23,703 [DEBUG] yfinance:121 -        Entering _get_cookie_basic()
+2026-12-11 07:42:23,703 [DEBUG] yfinance:237 - reusing cookie
+2026-12-11 07:42:23,704 [DEBUG] yfinance:126 -        Exiting _get_cookie_basic()
+2026-12-11 07:42:23,704 [DEBUG] yfinance:121 -        Entering _get_crumb_basic()
+2026-12-11 07:42:23,704 [DEBUG] yfinance:261 - reusing crumb
+2026-12-11 07:42:23,704 [DEBUG] yfinance:126 -        Exiting _get_crumb_basic()
+2026-12-11 07:42:23,704 [DEBUG] yfinance:126 -       Exiting _get_cookie_and_crumb_basic()
+2026-12-11 07:42:23,704 [DEBUG] yfinance:126 -      Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:23,801 [DEBUG] yfinance:484 - response code=200
+2026-12-11 07:42:23,801 [DEBUG] yfinance:126 -     Exiting _make_request()
+2026-12-11 07:42:23,801 [DEBUG] yfinance:126 -    Exiting get()
+2026-12-11 07:42:23,803 [DEBUG] yfinance:327 - ^BSESN: yfinance received OHLC data: 2026-12-04 03:45:00 -> 2026-12-10 10:00:00
+2026-12-11 07:42:23,812 [DEBUG] yfinance:359 - ^BSESN: OHLC after cleaning: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,814 [DEBUG] yfinance:454 - ^BSESN: OHLC after combining events: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,820 [DEBUG] yfinance:541 - ^BSESN: yfinance returning OHLC: 2026-12-04 09:15:00+05:30 -> 2026-12-10 15:25:00+05:30
+2026-12-11 07:42:23,820 [DEBUG] yfinance:126 -   Exiting history()
+2026-12-11 07:42:23,820 [DEBUG] yfinance:126 -  Exiting history()
+2026-12-11 07:42:23,853 [DEBUG] yfinance:126 - Exiting download()
+2026-12-11 07:42:23,860 [INFO] utils.data_fetcher:164 - Successfully processed 2 out of 2 tickers in batch download.
+2026-12-11 07:42:33,924 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:33,990 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:33,991 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:35,689 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:42:36,034 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnTJ_xXdOoop2axKC3pAyPvA-MCa4r60eRztJvc5pdMrIdTZQC9xQmAAyJlwIOct20tgdeNCn7J6rJdasI_qG2WYwalVTVfXOOiyMc1QXT2m2E_TKk8fepSuTsbSps7EJWf2Lsk7SLWQ3oqk5WPTpT5H9XFzFC1nZ6nZ2z3zJ4BLQSrgaERyZwXRj32yJcK3bwbC4zaAF6TewmjB7yRNRkpkTUeGuVA4KPdLCVdCRHkVz2deG6agVNIIpiUTKUEEIubEvyr_OgOWeCKUt0z97axTB2IEvQ&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:42:38,270 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:38,333 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:38,333 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:43,483 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:43,548 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:43,549 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:45,347 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:45,414 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "POST /v2/login/authorization/token HTTP/1.1" 401 None
+2026-12-11 07:42:45,415 [ERROR] utils.upstox_client:206 - Upstox token exchange failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/login/authorization/token
+2026-12-11 07:42:45,429 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (1): api.upstox.com:443
+2026-12-11 07:42:45,429 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (2): api.upstox.com:443
+2026-12-11 07:42:45,431 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (3): api.upstox.com:443
+2026-12-11 07:42:45,432 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (4): api.upstox.com:443
+2026-12-11 07:42:45,432 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (5): api.upstox.com:443
+2026-12-11 07:42:45,433 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (6): api.upstox.com:443
+2026-12-11 07:42:45,433 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (7): api.upstox.com:443
+2026-12-11 07:42:45,434 [DEBUG] urllib3.connectionpool:1048 - Starting new HTTPS connection (8): api.upstox.com:443
+2026-12-11 07:42:45,487 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE081A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,504 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE062A01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,505 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE002A01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,506 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE1TAE01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,506 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE040A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,512 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE238A01034/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,513 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE090A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,525 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE155A01022/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,582 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE081A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,633 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE040A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,639 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE090A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,639 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE002A01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,640 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE1TAE01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,640 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE009A01021/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,640 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE155A01022/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,643 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE238A01034/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,643 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE062A01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,666 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE467B01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,710 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE101A01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE423A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE296A01032/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,714 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE742F01042/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,715 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE585B01010/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,716 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE918I01026/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,717 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE467B01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,716 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE009A01021/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,812 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE918I01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,812 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE423A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,814 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE053A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,814 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE742F01042/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,816 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE585B01010/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,814 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE101A01026/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,817 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE296A01032/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,823 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE271C01023/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,877 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE776C01039/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,878 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE020B01018/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,880 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE066F01020/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,883 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE134E01011/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,895 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE263A01024/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,896 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE749A01030/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,897 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE271C01023/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,897 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE053A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,982 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE020B01018/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,984 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE776C01039/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,985 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE263A01024/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,990 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE522F01014/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,991 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/NSE_EQ%7CINE213A01029/1minute/2026-12-11/2026-12-06 HTTP/1.1" 200 None
+2026-12-11 07:42:45,993 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE066F01020/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:45,998 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE134E01011/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:46,001 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE749A01030/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:46,053 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE522F01014/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:46,057 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/historical-candle/intraday/NSE_EQ%7CINE213A01029/1minute HTTP/1.1" 200 None
+2026-12-11 07:42:47,586 [INFO] utils.ai_analyzer:22 - Groq client initialised successfully.
+2026-12-11 07:42:47,587 [DEBUG] yfinance:121 - Entering post()
+2026-12-11 07:42:47,587 [DEBUG] yfinance:121 -  Entering _make_request()
+2026-12-11 07:42:47,587 [DEBUG] yfinance:445 - url=https://finance.yahoo.com/xhr/ncp?queryRef=latestNews&serviceKey=ncp_fin
+2026-12-11 07:42:47,587 [DEBUG] yfinance:446 - params=None
+2026-12-11 07:42:47,587 [DEBUG] yfinance:121 -   Entering _get_cookie_and_crumb()
+2026-12-11 07:42:47,587 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-11 07:42:47,587 [DEBUG] yfinance:121 -    Entering _get_cookie_and_crumb_basic()
+2026-12-11 07:42:47,587 [DEBUG] yfinance:121 -     Entering _get_cookie_basic()
+2026-12-11 07:42:47,588 [DEBUG] yfinance:237 - reusing cookie
+2026-12-11 07:42:47,588 [DEBUG] yfinance:126 -     Exiting _get_cookie_basic()
+2026-12-11 07:42:47,588 [DEBUG] yfinance:121 -     Entering _get_crumb_basic()
+2026-12-11 07:42:47,588 [DEBUG] yfinance:261 - reusing crumb
+2026-12-11 07:42:47,588 [DEBUG] yfinance:126 -     Exiting _get_crumb_basic()
+2026-12-11 07:42:47,588 [DEBUG] yfinance:126 -    Exiting _get_cookie_and_crumb_basic()
+2026-12-11 07:42:47,588 [DEBUG] yfinance:126 -   Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:47,754 [DEBUG] yfinance:484 - response code=404
+2026-12-11 07:42:47,754 [DEBUG] yfinance:179 - toggling cookie strategy basic -> csrf
+2026-12-11 07:42:47,754 [DEBUG] yfinance:121 -   Entering _get_cookie_and_crumb()
+2026-12-11 07:42:47,754 [DEBUG] yfinance:401 - cookie_mode = 'csrf'
+2026-12-11 07:42:47,754 [DEBUG] yfinance:121 -    Entering _get_crumb_csrf()
+2026-12-11 07:42:47,754 [DEBUG] yfinance:121 -     Entering _get_cookie_csrf()
+2026-12-11 07:42:47,755 [DEBUG] yfinance:121 -      Entering _load_cookie_curlCffi()
+2026-12-11 07:42:47,755 [DEBUG] peewee:3722 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-12-11 07:42:47,757 [DEBUG] yfinance:126 -      Exiting _load_cookie_curlCffi()
+2026-12-11 07:42:47,757 [DEBUG] yfinance:302 - reusing persistent cookie
+2026-12-11 07:42:47,757 [DEBUG] yfinance:126 -     Exiting _get_cookie_csrf()
+2026-12-11 07:42:48,027 [DEBUG] yfinance:394 - crumb = 'vxsiCijchco'
+2026-12-11 07:42:48,028 [DEBUG] yfinance:126 -    Exiting _get_crumb_csrf()
+2026-12-11 07:42:48,028 [DEBUG] yfinance:126 -   Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:48,115 [DEBUG] yfinance:494 - response code=404
+2026-12-11 07:42:48,116 [DEBUG] yfinance:126 -  Exiting _make_request()
+2026-12-11 07:42:48,116 [DEBUG] yfinance:126 - Exiting post()
+2026-12-11 07:42:48,116 [ERROR] utils.ai_analyzer:228 - News sentiment failed for AXISBANK.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-11 07:42:48,250 [DEBUG] groq._base_client:484 - Request options: {'method': 'post', 'url': '/openai/v1/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a10f48d4-98cc-41b9-9ccf-948f8c8fbd4f', 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': 'You are an expert Indian intraday options trader. Analyze this breakout signal and give a confidence score.\n\nSIGNAL DETAILS:\n- Stock: AXISBANK | Direction: LONG\n- Current Price: ₹1424.00\n- VWAP: ₹1421.92 (Price is +0.15% above VWAP)\n- 9 EMA: ₹1422.10 (Price is +0.13% from 9 EMA)\n- Supertrend Line: ₹1420.40 (Price is +0.25% from ST)\n- Volume Ratio: 1.74x average (breakout threshold: 2.0x)\n- Stop-Loss: ₹1421.50 (Source: Setup Low - 0.1*ATR) | Risk: ₹0.71\n- Target 1.5R: ₹1423.28 | Target 2.0R: ₹1423.64\n- Risk-to-Reward: 1:0.5\n- Candle Type: Trigger (Compression)\n- Signal Time: 07:42 IST | Prime Window (09:20–10:30): NO ⚠️\n\nSCORING CRITERIA (weight each factor):\n1. Volume strength (25%): Vol ratio > 3x = very strong. Between 2-3x = moderate.\n2. VWAP distance (20%): Ideal: 0.3%–1.5% above/below VWAP. Too far = chasing.\n3. EMA alignment (20%): Price close to but above/below 9 EMA = cleaner entry.\n4. Supertrend confidence (20%): Tighter ST distance = more reliable support/resistance.\n5. Time of day (15%): 09:20–10:30 AM IST is the prime breakout window.\n\nRespond ONLY with a valid JSON object in this exact format (no markdown, no extra text):\n{\n  "score": <integer 0-100>,\n  "grade": "<A|B|C|D>",\n  "reasoning": "<3-4 concise bullet points separated by |>",\n  "trade_advice": "<one actionable sentence>"\n}\n\nGrade scale: A=80-100 (high conviction), B=60-79 (decent setup), C=40-59 (borderline), D=0-39 (weak/skip).'}], 'model': 'llama-3.3-70b-versatile', 'max_tokens': 300, 'temperature': 0.2}}
+2026-12-11 07:42:48,352 [DEBUG] groq._base_client:1003 - Sending HTTP Request: POST https://api.groq.com/openai/v1/chat/completions
+2026-12-11 07:42:48,352 [DEBUG] httpcore.connection:47 - connect_tcp.started host='api.groq.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-12-11 07:42:48,381 [DEBUG] httpcore.connection:47 - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002AE0230B620>
+2026-12-11 07:42:48,381 [DEBUG] httpcore.connection:47 - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002AE00CFA650> server_hostname='api.groq.com' timeout=5.0
+2026-12-11 07:42:48,530 [DEBUG] httpcore.connection:47 - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002AE0231A210>
+2026-12-11 07:42:48,530 [DEBUG] httpcore.http11:47 - send_request_headers.started request=<Request [b'POST']>
+2026-12-11 07:42:48,531 [DEBUG] httpcore.http11:47 - send_request_headers.complete
+2026-12-11 07:42:48,531 [DEBUG] httpcore.http11:47 - send_request_body.started request=<Request [b'POST']>
+2026-12-11 07:42:48,531 [DEBUG] httpcore.http11:47 - send_request_body.complete
+2026-12-11 07:42:48,531 [DEBUG] httpcore.http11:47 - receive_response_headers.started request=<Request [b'POST']>
+2026-12-11 07:42:48,561 [DEBUG] httpcore.http11:47 - receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Fri, 11 Dec 2026 02:12:37 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'bom'), (b'x-request-id', b'req_01m9hdzcpjep1ar47mfpajyhd5'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'set-cookie', b'__cf_bm=JckOwbFbFd1_uVjIqaz2ZJ.WzUU8G2rR.5xxNYf79KY-1796955157.1874135-1.0.1.1-MVG1rBLJmEJEKrSWNd0v_icJ_TVGqnGhJKDXdFfRFXrjW5BkgHjBUj.8T01W9bJh0sYhIPVLL8pa_MzbH5jpi52D_7oJ.QKfT8gxvEif6cj3QvSCLdHI0AhbuAvelooy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Fri, 11 Dec 2026 02:42:37 GMT'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'br'), (b'CF-RAY', b'a680f72469433f7f-BOM'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-11 07:42:48,561 [INFO] httpx:1025 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-11 07:42:48,562 [DEBUG] httpcore.http11:47 - receive_response_body.started request=<Request [b'POST']>
+2026-12-11 07:42:48,562 [DEBUG] httpcore.http11:47 - receive_response_body.complete
+2026-12-11 07:42:48,563 [DEBUG] httpcore.http11:47 - response_closed.started
+2026-12-11 07:42:48,563 [DEBUG] httpcore.http11:47 - response_closed.complete
+2026-12-11 07:42:48,563 [DEBUG] groq._base_client:1041 - HTTP Response: POST https://api.groq.com/openai/v1/chat/completions "404 Not Found" Headers({'date': 'Fri, 11 Dec 2026 02:12:37 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate', 'server': 'cloudflare', 'vary': 'Origin', 'x-groq-region': 'bom', 'x-request-id': 'req_01m9hdzcpjep1ar47mfpajyhd5', 'via': '1.1 google', 'cf-cache-status': 'DYNAMIC', 'set-cookie': '__cf_bm=JckOwbFbFd1_uVjIqaz2ZJ.WzUU8G2rR.5xxNYf79KY-1796955157.1874135-1.0.1.1-MVG1rBLJmEJEKrSWNd0v_icJ_TVGqnGhJKDXdFfRFXrjW5BkgHjBUj.8T01W9bJh0sYhIPVLL8pa_MzbH5jpi52D_7oJ.QKfT8gxvEif6cj3QvSCLdHI0AhbuAvelooy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Fri, 11 Dec 2026 02:42:37 GMT', 'strict-transport-security': 'max-age=15552000', 'content-encoding': 'br', 'cf-ray': 'a680f72469433f7f-BOM', 'alt-svc': 'h3=":443"; ma=86400'})
+2026-12-11 07:42:48,563 [DEBUG] groq._base_client:1053 - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\Users\Ryzen\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\groq\_base_client.py", line 1051, in request
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ryzen\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 07:42:48,575 [DEBUG] groq._base_client:807 - Not retrying
+2026-12-11 07:42:48,576 [DEBUG] groq._base_client:1070 - Re-raising status error
+2026-12-11 07:42:48,576 [ERROR] utils.ai_analyzer:131 - AI scoring failed for AXISBANK.NS: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-11 07:42:48,621 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE238A01034 HTTP/1.1" 200 2509
+2026-12-11 07:42:48,657 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE238A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4697
+2026-12-11 07:42:49,501 [DEBUG] yfinance:121 - Entering post()
+2026-12-11 07:42:49,501 [DEBUG] yfinance:121 -  Entering _make_request()
+2026-12-11 07:42:49,501 [DEBUG] yfinance:445 - url=https://finance.yahoo.com/xhr/ncp?queryRef=latestNews&serviceKey=ncp_fin
+2026-12-11 07:42:49,501 [DEBUG] yfinance:446 - params=None
+2026-12-11 07:42:49,501 [DEBUG] yfinance:121 -   Entering _get_cookie_and_crumb()
+2026-12-11 07:42:49,501 [DEBUG] yfinance:401 - cookie_mode = 'csrf'
+2026-12-11 07:42:49,501 [DEBUG] yfinance:121 -    Entering _get_crumb_csrf()
+2026-12-11 07:42:49,502 [DEBUG] yfinance:369 - reusing crumb
+2026-12-11 07:42:49,502 [DEBUG] yfinance:126 -    Exiting _get_crumb_csrf()
+2026-12-11 07:42:49,502 [DEBUG] yfinance:126 -   Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:49,594 [DEBUG] yfinance:484 - response code=404
+2026-12-11 07:42:49,594 [DEBUG] yfinance:170 - toggling cookie strategy csrf -> basic
+2026-12-11 07:42:49,594 [DEBUG] yfinance:121 -   Entering _get_cookie_and_crumb()
+2026-12-11 07:42:49,594 [DEBUG] yfinance:401 - cookie_mode = 'basic'
+2026-12-11 07:42:49,594 [DEBUG] yfinance:121 -    Entering _get_cookie_and_crumb_basic()
+2026-12-11 07:42:49,594 [DEBUG] yfinance:121 -     Entering _get_cookie_basic()
+2026-12-11 07:42:49,594 [DEBUG] yfinance:121 -      Entering _load_cookie_curlCffi()
+2026-12-11 07:42:49,595 [DEBUG] peewee:3722 - ('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+2026-12-11 07:42:49,595 [DEBUG] yfinance:126 -      Exiting _load_cookie_curlCffi()
+2026-12-11 07:42:49,595 [DEBUG] yfinance:240 - reusing persistent cookie
+2026-12-11 07:42:49,596 [DEBUG] yfinance:126 -     Exiting _get_cookie_basic()
+2026-12-11 07:42:49,596 [DEBUG] yfinance:121 -     Entering _get_crumb_basic()
+2026-12-11 07:42:49,596 [DEBUG] yfinance:121 -      Entering _get_cookie_basic()
+2026-12-11 07:42:49,596 [DEBUG] yfinance:237 - reusing cookie
+2026-12-11 07:42:49,596 [DEBUG] yfinance:126 -      Exiting _get_cookie_basic()
+2026-12-11 07:42:49,756 [DEBUG] yfinance:286 - crumb = 'vxsiCijchco'
+2026-12-11 07:42:49,757 [DEBUG] yfinance:126 -     Exiting _get_crumb_basic()
+2026-12-11 07:42:49,757 [DEBUG] yfinance:126 -    Exiting _get_cookie_and_crumb_basic()
+2026-12-11 07:42:49,757 [DEBUG] yfinance:126 -   Exiting _get_cookie_and_crumb()
+2026-12-11 07:42:49,845 [DEBUG] yfinance:494 - response code=404
+2026-12-11 07:42:49,845 [DEBUG] yfinance:126 -  Exiting _make_request()
+2026-12-11 07:42:49,845 [DEBUG] yfinance:126 - Exiting post()
+2026-12-11 07:42:49,846 [ERROR] utils.ai_analyzer:228 - News sentiment failed for JINDALSTEL.NS: *** YAHOO! FINANCE IS CURRENTLY DOWN! ***
+2026-12-11 07:42:49,847 [DEBUG] groq._base_client:484 - Request options: {'method': 'post', 'url': '/openai/v1/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-722d5542-3d3f-4d06-a369-ba2a8a345a2f', 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': 'You are an expert Indian intraday options trader. Analyze this breakout signal and give a confidence score.\n\nSIGNAL DETAILS:\n- Stock: JINDALSTEL | Direction: SHORT\n- Current Price: ₹1122.30\n- VWAP: ₹1125.00 (Price is -0.24% below VWAP)\n- 9 EMA: ₹1122.58 (Price is -0.03% from 9 EMA)\n- Supertrend Line: ₹1123.78 (Price is -0.13% from ST)\n- Volume Ratio: 3.90x average (breakout threshold: 2.0x)\n- Stop-Loss: ₹1123.73 (Source: Setup High + 0.1*ATR) | Risk: ₹0.56\n- Target 1.5R: ₹1122.33 | Target 2.0R: ₹1122.05\n- Risk-to-Reward: 1:0.5\n- Candle Type: Trigger (Compression)\n- Signal Time: 07:42 IST | Prime Window (09:20–10:30): NO ⚠️\n\nSCORING CRITERIA (weight each factor):\n1. Volume strength (25%): Vol ratio > 3x = very strong. Between 2-3x = moderate.\n2. VWAP distance (20%): Ideal: 0.3%–1.5% above/below VWAP. Too far = chasing.\n3. EMA alignment (20%): Price close to but above/below 9 EMA = cleaner entry.\n4. Supertrend confidence (20%): Tighter ST distance = more reliable support/resistance.\n5. Time of day (15%): 09:20–10:30 AM IST is the prime breakout window.\n\nRespond ONLY with a valid JSON object in this exact format (no markdown, no extra text):\n{\n  "score": <integer 0-100>,\n  "grade": "<A|B|C|D>",\n  "reasoning": "<3-4 concise bullet points separated by |>",\n  "trade_advice": "<one actionable sentence>"\n}\n\nGrade scale: A=80-100 (high conviction), B=60-79 (decent setup), C=40-59 (borderline), D=0-39 (weak/skip).'}], 'model': 'llama-3.3-70b-versatile', 'max_tokens': 300, 'temperature': 0.2}}
+2026-12-11 07:42:49,848 [DEBUG] groq._base_client:1003 - Sending HTTP Request: POST https://api.groq.com/openai/v1/chat/completions
+2026-12-11 07:42:49,848 [DEBUG] httpcore.http11:47 - send_request_headers.started request=<Request [b'POST']>
+2026-12-11 07:42:49,848 [DEBUG] httpcore.http11:47 - send_request_headers.complete
+2026-12-11 07:42:49,848 [DEBUG] httpcore.http11:47 - send_request_body.started request=<Request [b'POST']>
+2026-12-11 07:42:49,849 [DEBUG] httpcore.http11:47 - send_request_body.complete
+2026-12-11 07:42:49,849 [DEBUG] httpcore.http11:47 - receive_response_headers.started request=<Request [b'POST']>
+2026-12-11 07:42:49,874 [DEBUG] httpcore.http11:47 - receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Fri, 11 Dec 2026 02:12:38 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Cache-Control', b'private, max-age=0, no-store, no-cache, must-revalidate'), (b'Server', b'cloudflare'), (b'vary', b'Origin'), (b'x-groq-region', b'bom'), (b'x-request-id', b'req_01m9hdzdzmep4arsnp3hjx7dpr'), (b'via', b'1.1 google'), (b'cf-cache-status', b'DYNAMIC'), (b'Strict-Transport-Security', b'max-age=15552000'), (b'Content-Encoding', b'br'), (b'CF-RAY', b'a680f72cae5f3f7f-BOM'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-12-11 07:42:49,875 [INFO] httpx:1025 - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-12-11 07:42:49,875 [DEBUG] httpcore.http11:47 - receive_response_body.started request=<Request [b'POST']>
+2026-12-11 07:42:49,875 [DEBUG] httpcore.http11:47 - receive_response_body.complete
+2026-12-11 07:42:49,876 [DEBUG] httpcore.http11:47 - response_closed.started
+2026-12-11 07:42:49,876 [DEBUG] httpcore.http11:47 - response_closed.complete
+2026-12-11 07:42:49,876 [DEBUG] groq._base_client:1041 - HTTP Response: POST https://api.groq.com/openai/v1/chat/completions "404 Not Found" Headers({'date': 'Fri, 11 Dec 2026 02:12:38 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate', 'server': 'cloudflare', 'vary': 'Origin', 'x-groq-region': 'bom', 'x-request-id': 'req_01m9hdzdzmep4arsnp3hjx7dpr', 'via': '1.1 google', 'cf-cache-status': 'DYNAMIC', 'strict-transport-security': 'max-age=15552000', 'content-encoding': 'br', 'cf-ray': 'a680f72cae5f3f7f-BOM', 'alt-svc': 'h3=":443"; ma=86400'})
+2026-12-11 07:42:49,876 [DEBUG] groq._base_client:1053 - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\Users\Ryzen\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\groq\_base_client.py", line 1051, in request
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ryzen\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 07:42:49,877 [DEBUG] groq._base_client:807 - Not retrying
+2026-12-11 07:42:49,877 [DEBUG] groq._base_client:1070 - Re-raising status error
+2026-12-11 07:42:49,877 [ERROR] utils.ai_analyzer:131 - AI scoring failed for JINDALSTEL.NS: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-11 07:42:49,917 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE749A01030 HTTP/1.1" 200 1372
+2026-12-11 07:42:49,950 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE749A01030&expiry_date=2026-12-29 HTTP/1.1" 200 2352
+2026-12-11 07:42:52,868 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "POST /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:42:53,209 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQSEsi8JuHenqqo8fXw8ISwz7dm6a2P0c-LdKv_fShM8xXBcjtbKgpXo3ZJtHJrLGLESYQ-Nzz2iS1ggwnUU-JzNMrwjpMwYn2CKunSo1nBdUlvJiuJ7va4pfDx6LP3e0Mcwx1hXijwfy1XFY-nnk2XthvFZJJxPu0trIANmpKQcmr2MNk7UcNd9H4A0Rn0R_Q6hKlURacVcKGRUYRSEw1gCtsn0eFsGQDsmJmg2OmBS6Y-PE4uqZDwypkWbSfXC4zFJNFgUwgdQDtkq-M_eFKctBdfjg&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None
+2026-12-11 07:42:53,442 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 2617
+2026-12-11 07:42:53,477 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE002A01018&expiry_date=2026-12-29 HTTP/1.1" 200 5627
+2026-12-11 07:42:53,514 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 1963
+2026-12-11 07:42:53,553 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE062A01020&expiry_date=2026-12-29 HTTP/1.1" 200 4742
+2026-12-11 07:42:53,594 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE155A01022 HTTP/1.1" 200 1290
+2026-12-11 07:42:53,629 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE155A01022&expiry_date=2026-12-29 HTTP/1.1" 200 3178
+2026-12-11 07:42:53,667 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE1TAE01010 HTTP/1.1" 200 30
+2026-12-11 07:42:53,711 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE081A01020 HTTP/1.1" 200 1642
+2026-12-11 07:42:53,744 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE081A01020&expiry_date=2026-12-29 HTTP/1.1" 200 3499
+2026-12-11 07:42:53,784 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 1986
+2026-12-11 07:42:53,817 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE040A01034&expiry_date=2026-12-29 HTTP/1.1" 200 4343
+2026-12-11 07:42:53,859 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 3352
+2026-12-11 07:42:53,896 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE090A01021&expiry_date=2026-12-29 HTTP/1.1" 200 6463
+2026-12-11 07:42:53,938 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 1960
+2026-12-11 07:42:53,969 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE009A01021&expiry_date=2026-12-29 HTTP/1.1" 200 4899
+2026-12-11 07:42:54,008 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 2289
+2026-12-11 07:42:54,039 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE467B01029&expiry_date=2026-12-29 HTTP/1.1" 200 5044
+2026-12-11 07:42:54,080 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE296A01032 HTTP/1.1" 200 2270
+2026-12-11 07:42:54,117 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE296A01032&expiry_date=2026-12-29 HTTP/1.1" 200 4424
+2026-12-11 07:42:54,160 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE918I01026 HTTP/1.1" 200 2025
+2026-12-11 07:42:54,197 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE918I01026&expiry_date=2026-12-29 HTTP/1.1" 200 3756
+2026-12-11 07:42:54,237 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE423A01024 HTTP/1.1" 200 1308
+2026-12-11 07:42:54,272 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE423A01024&expiry_date=2026-12-29 HTTP/1.1" 200 2608
+2026-12-11 07:42:54,310 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE742F01042 HTTP/1.1" 200 1825
+2026-12-11 07:42:54,345 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE742F01042&expiry_date=2026-12-29 HTTP/1.1" 200 3303
+2026-12-11 07:42:54,388 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE585B01010 HTTP/1.1" 200 2452
+2026-12-11 07:42:54,425 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE585B01010&expiry_date=2026-12-29 HTTP/1.1" 200 5405
+2026-12-11 07:42:54,462 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE101A01026 HTTP/1.1" 200 1593
+2026-12-11 07:42:54,493 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE101A01026&expiry_date=2026-12-29 HTTP/1.1" 200 3065
+2026-12-11 07:42:54,536 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE053A01029 HTTP/1.1" 200 1735
+2026-12-11 07:42:54,571 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE053A01029&expiry_date=2026-12-29 HTTP/1.1" 200 3239
+2026-12-11 07:42:54,607 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE271C01023 HTTP/1.1" 200 1610
+2026-12-11 07:42:54,638 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE271C01023&expiry_date=2026-12-29 HTTP/1.1" 200 3368
+2026-12-11 07:42:54,678 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE776C01039 HTTP/1.1" 200 2064
+2026-12-11 07:42:54,712 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE776C01039&expiry_date=2026-12-29 HTTP/1.1" 200 3332
+2026-12-11 07:42:54,756 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE066F01020 HTTP/1.1" 200 2354
+2026-12-11 07:42:54,793 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE066F01020&expiry_date=2026-12-29 HTTP/1.1" 200 4367
+2026-12-11 07:42:54,840 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE263A01024 HTTP/1.1" 200 1761
+2026-12-11 07:42:54,877 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE263A01024&expiry_date=2026-12-29 HTTP/1.1" 200 3312
+2026-12-11 07:42:54,921 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE134E01011 HTTP/1.1" 200 1475
+2026-12-11 07:42:54,954 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE134E01011&expiry_date=2026-12-29 HTTP/1.1" 200 2780
+2026-12-11 07:42:54,994 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE020B01018 HTTP/1.1" 200 1344
+2026-12-11 07:42:55,026 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE020B01018&expiry_date=2026-12-29 HTTP/1.1" 200 2565
+2026-12-11 07:42:55,067 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE522F01014 HTTP/1.1" 200 2092
+2026-12-11 07:42:55,102 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE522F01014&expiry_date=2026-12-29 HTTP/1.1" 200 4407
+2026-12-11 07:42:55,144 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/contract?instrument_key=NSE_EQ%7CINE213A01029 HTTP/1.1" 200 2389
+2026-12-11 07:42:55,180 [DEBUG] urllib3.connectionpool:546 - https://api.upstox.com:443 "GET /v2/option/chain?instrument_key=NSE_EQ%7CINE213A01029&expiry_date=2026-12-29 HTTP/1.1" 200 4788
+2026-12-11 07:42:57,685 [DEBUG] urllib3.connectionpool:546 - https://script.google.com:443 "GET /macros/s/AKfycbz_Xb2hqvJ7bFfY5JlFGiKasKio5DdYQtxNt_YwOUIl6SpE74hDt9gHObwROSPQGgKw_Q/exec HTTP/1.1" 302 0
+2026-12-11 07:42:58,023 [DEBUG] urllib3.connectionpool:546 - https://script.googleusercontent.com:443 "GET /macros/echo?user_content_key=AUkAhnQgrK1KueNXUNiZUuBcqPWuO6-bw-W2vl9FvNk3Fx6foihOq2ikT73I1UgBRaaMiehIQseayl_ZY0k5xQMukngpPxcpwUoo4qXl0-P5JyCqWuqVDfTYdTfWL2521opw-FWEYWm6yEI1JK7-xGlXVxZ9THtDn8btA811Wqae1SvXXd6g4WiJ28CG4-3EKPfyZQYcSqlsYTNmPCu_A3OvltRTcXdvMN8d-oV-pOQfwkuDeOasqIEHD2xFCuP6-dEiDcpAz7_FzM-xqkDpXX1zwv62s_jGsw&lib=M3FDsgkorgK7O0sJiXDYIMwOhEke882Nk HTTP/1.1" 200 None

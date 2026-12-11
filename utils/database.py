@@ -1,12 +1,16 @@
 """Google Sheets (Apps Script Web App) backend for saving & reading signals."""
 
 import os
+import time
 from datetime import datetime, timedelta
 
 import pytz
 import requests
 
 _IST = pytz.timezone("Asia/Kolkata")
+_SESSION = requests.Session()
+_ROWS_CACHE: dict = {"ts": 0.0, "data": None}
+_CACHE_TTL_SEC = 15.0
 
 
 def get_ist_now() -> datetime:
@@ -24,18 +28,29 @@ def _get_webhook_url() -> str:
     return url
 
 
+def _invalidate_cache():
+    _ROWS_CACHE["ts"] = 0.0
+    _ROWS_CACHE["data"] = None
+
+
 def _fetch_all_rows() -> list[dict]:
+    now = time.monotonic()
+    if _ROWS_CACHE["data"] is not None and (now - _ROWS_CACHE["ts"]) < _CACHE_TTL_SEC:
+        return _ROWS_CACHE["data"]
     url = _get_webhook_url()
     if not url:
         return []
     try:
-        r = requests.get(url, timeout=10)
+        r = _SESSION.get(url, timeout=10)
         if r.status_code == 200:
             data = r.json()
-            return data if isinstance(data, list) else []
+            rows = data if isinstance(data, list) else []
+            _ROWS_CACHE["ts"] = now
+            _ROWS_CACHE["data"] = rows
+            return rows
     except Exception:
         pass
-    return []
+    return _ROWS_CACHE["data"] if _ROWS_CACHE["data"] is not None else []
 
 
 def init_db():
@@ -46,9 +61,28 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
     url = _get_webhook_url()
     if not url or not signals:
         return 0
-    now_ist = datetime.now(_IST).strftime("%Y-%m-%d %H:%M:%S")
+    now_dt = datetime.now(_IST)
+    now_ist = now_dt.strftime("%Y-%m-%d %H:%M:%S")
+    existing = _fetch_all_rows()
+    recent_keys = set()
+    for row in existing:
+        sym = str(row.get("symbol", "")).strip()
+        d = str(row.get("direction", "")).strip()
+        ts_str = str(row.get("timestamp_ist", "")).strip()
+        try:
+            ts_dt = _IST.localize(datetime.strptime(ts_str[:19], "%Y-%m-%d %H:%M:%S"))
+            if (now_dt - ts_dt).total_seconds() < 600:
+                recent_keys.add((sym, d))
+        except Exception:
+            if ts_str[:16] == now_ist[:16]:
+                recent_keys.add((sym, d))
+
     payload = []
     for s in signals:
+        key = (str(s.get("symbol", "")).strip(), str(s.get("direction", "")).strip())
+        if key in recent_keys:
+            continue
+        recent_keys.add(key)
         ai = s.get("ai_score") if isinstance(s.get("ai_score"), dict) else {}
         payload.append({
             "timestamp_ist": s.get("timestamp_ist") or now_ist,
@@ -65,9 +99,12 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
             "max_ce_oi": s.get("max_ce_oi", ""),
             "max_pe_oi": s.get("max_pe_oi", ""),
         })
+    if not payload:
+        return 0
     try:
-        r = requests.post(url, json=payload, timeout=10)
+        r = _SESSION.post(url, json=payload, timeout=10)
         if r.status_code == 200:
+            _invalidate_cache()
             return len(payload)
     except Exception:
         pass

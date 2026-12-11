@@ -214,7 +214,7 @@ def analyze_ticker(
         df['EMA_9'] = calculate_ema(df, period=9)
         df['VWAP'] = calculate_vwap(df)
         df['ATR_14'] = calculate_atr(df, period=14)
-        df['VWAP_Slope'] = df['VWAP'] - df['VWAP'].shift(3)
+        df['VWAP_Slope'] = (df['VWAP'] - df['VWAP'].shift(3)) / df['ATR_14'].replace(0, pd.NA)
         df = add_compression_signals(df)
         
         st_df = calculate_supertrend(df, period=st_period, multiplier=st_multiplier)
@@ -254,8 +254,10 @@ def analyze_ticker(
                 bearish_regime = bearish_regime and trigger_window['ST_Sell_Trigger'].any()
 
             # 2. Setup (closed candle): ATR-based pullback to value OR compression, and not extended
-            near_value_long = min(abs(s_low - s_vwap), abs(s_low - s_ema9)) <= 0.3 * s_atr
-            near_value_short = min(abs(s_high - s_vwap), abs(s_high - s_ema9)) <= 0.3 * s_atr
+            dist_long = min(abs(s_low - s_vwap), abs(s_low - s_ema9))
+            dist_short = min(abs(s_high - s_vwap), abs(s_high - s_ema9))
+            near_value_long = dist_long <= 0.45 * s_atr
+            near_value_short = dist_short <= 0.45 * s_atr
 
             not_extended_long = (s_close - s_vwap) < 1.5 * s_atr
             not_extended_short = (s_vwap - s_close) < 1.5 * s_atr
@@ -268,14 +270,17 @@ def analyze_ticker(
             live_high = float(live_row['High'])
             live_low = float(live_row['Low'])
             live_volume = float(live_row['Volume'])
-            vol_sma = float(live_row['Vol_SMA20']) if 'Vol_SMA20' in live_row and live_row['Vol_SMA20'] > 0 else 0
+            vol_sma = float(live_row['Vol_SMA20']) if 'Vol_SMA20' in live_row and pd.notna(live_row['Vol_SMA20']) and live_row['Vol_SMA20'] > 0 else 0.0
 
+            elapsed_sec = tf_seconds
             if vol_sma > 0:
                 try:
                     candle_ts = df.index[-1]
                     now_ts = pd.Timestamp.now(tz=candle_ts.tz) if candle_ts.tz is not None else pd.Timestamp.now()
-                    elapsed_sec = max(10.0, min(tf_seconds, (now_ts - candle_ts).total_seconds()))
-                    effective_vol_ratio = ((live_volume / elapsed_sec) * tf_seconds) / vol_sma
+                    raw_elapsed = (now_ts - candle_ts).total_seconds()
+                    min_floor = max(15.0, tf_seconds * 0.15)
+                    elapsed_sec = max(min_floor, min(tf_seconds, raw_elapsed))
+                    effective_vol_ratio = min(20.0, ((live_volume / elapsed_sec) * tf_seconds) / vol_sma)
                 except Exception:
                     effective_vol_ratio = live_volume / vol_sma
             else:
@@ -286,8 +291,9 @@ def analyze_ticker(
             entry_long = s_high + 0.05 * s_atr
             entry_short = s_low - 0.05 * s_atr
 
-            long_triggered = long_armed and (live_high >= entry_long) and (live_close >= entry_long) and vol_condition
-            short_triggered = short_armed and (live_low <= entry_short) and (live_close <= entry_short) and vol_condition
+            # Require breakout of entry_long/short and hold above/below setup candle high/low to cut intrabar whipsaws
+            long_triggered = long_armed and (live_high >= entry_long) and (live_close >= s_high) and vol_condition
+            short_triggered = short_armed and (live_low <= entry_short) and (live_close <= s_low) and vol_condition
 
             if long_triggered or short_triggered:
                 direction = "LONG" if long_triggered else "SHORT"
@@ -309,6 +315,15 @@ def analyze_ticker(
                     sl_source = "Setup High + 0.1*ATR"
 
                 setup_tag = "Compression" if s_compressed else "Pullback"
+                # 0-4 lightweight setup quality score
+                _dist = dist_long if direction == "LONG" else dist_short
+                _ext = (s_close - s_vwap) if direction == "LONG" else (s_vwap - s_close)
+                setup_score = (
+                    int(abs(s_vwap_slope) > 0.15)
+                    + int(_dist <= 0.3 * s_atr or s_compressed)
+                    + int(effective_vol_ratio >= min_vol_ratio * 1.5)
+                    + int(_ext < 1.0 * s_atr)
+                )
                 return {
                     'symbol': symbol,
                     'timestamp': df.index[-1].strftime('%H:%M:%S') if hasattr(df.index[-1], 'strftime') else str(df.index[-1]),
@@ -326,6 +341,7 @@ def analyze_ticker(
                     'target_1_5': target_1_5,
                     'target_2_0': target_2_0,
                     'risk': risk,
+                    'setup_score': setup_score,
                     'df': df.tail(50),
                     'candle_type': f'Trigger ({setup_tag})',
                     'setup_triggered': True
@@ -398,6 +414,7 @@ def analyze_orb_vwap_index(
 
         st_df = calculate_supertrend(df, period=10, multiplier=1.2)
         df = pd.concat([df, st_df], axis=1)
+        df['ATR_14'] = calculate_atr(df, period=14)
         df['Vol_SMA20'] = df['Volume'].rolling(window=20).mean()
 
         dates = sorted(set(df.index.date))
@@ -439,32 +456,57 @@ def analyze_orb_vwap_index(
         sl_source = 'N/A'
         stop_loss = close
 
+        idx_atr = float(row['ATR_14']) if 'ATR_14' in row and pd.notna(row['ATR_14']) else close * 0.0015
+        retest_tol = max(close * 0.001, 0.25 * idx_atr)
+        mid_bar = (float(row['Low']) + float(row['High'])) / 2.0
+        setup_score = 0
+
         if len(post_orb) >= 2:
             prior = post_orb.iloc[:-1]
             # Check LONG (above VWAP, break & retest of PDH or ORB High)
             if close > vwap:
                 for lvl_name, lvl_val in [("PDH", pdh), ("ORB High", orb_high)]:
+                    # Avoid breaking ORB High directly into a nearby PDH wall
+                    if lvl_name == "ORB High" and pdh > lvl_val and (pdh - close) < 0.35 * idx_atr:
+                        continue
                     broke = (prior['Close'] > lvl_val).any()
-                    retested = float(row['Low']) <= lvl_val * 1.0015 and close > lvl_val
-                    if broke and retested:
+                    retested = float(row['Low']) <= (lvl_val + retest_tol) and close > lvl_val
+                    rejected = (close > float(row['Open'])) or (close >= mid_bar)
+                    if broke and retested and rejected:
                         direction = 'LONG'
                         setup_triggered = True
                         retested_level = lvl_name
-                        stop_loss = min(float(row['Low']), lvl_val * 0.999)
+                        stop_loss = min(float(row['Low']) - 0.1 * idx_atr, lvl_val - 0.1 * idx_atr)
                         sl_source = f"{lvl_name} Retest ({lvl_val:.2f})"
+                        setup_score = (
+                            1
+                            + int(close > float(row['Open']))
+                            + int(lvl_name == "PDH" or (pdh - close) >= idx_atr)
+                            + int(float(row['ST_Direction']) == 1 if 'ST_Direction' in row else 0)
+                        )
                         break
 
             # Check SHORT (below VWAP, break & retest of PDL or ORB Low)
             if not setup_triggered and close < vwap:
                 for lvl_name, lvl_val in [("PDL", pdl), ("ORB Low", orb_low)]:
+                    # Avoid breaking ORB Low directly into a nearby PDL floor
+                    if lvl_name == "ORB Low" and pdl < lvl_val and (close - pdl) < 0.35 * idx_atr:
+                        continue
                     broke = (prior['Close'] < lvl_val).any()
-                    retested = float(row['High']) >= lvl_val * 0.9985 and close < lvl_val
-                    if broke and retested:
+                    retested = float(row['High']) >= (lvl_val - retest_tol) and close < lvl_val
+                    rejected = (close < float(row['Open'])) or (close <= mid_bar)
+                    if broke and retested and rejected:
                         direction = 'SHORT'
                         setup_triggered = True
                         retested_level = lvl_name
-                        stop_loss = max(float(row['High']), lvl_val * 1.001)
+                        stop_loss = max(float(row['High']) + 0.1 * idx_atr, lvl_val + 0.1 * idx_atr)
                         sl_source = f"{lvl_name} Retest ({lvl_val:.2f})"
+                        setup_score = (
+                            1
+                            + int(close < float(row['Open']))
+                            + int(lvl_name == "PDL" or (close - pdl) >= idx_atr)
+                            + int(float(row['ST_Direction']) == -1 if 'ST_Direction' in row else 0)
+                        )
                         break
 
         risk = abs(close - stop_loss) if setup_triggered else 0.0
@@ -494,6 +536,7 @@ def analyze_orb_vwap_index(
             'target_1_5': target_1_5,
             'target_2_0': target_2_0,
             'risk': risk,
+            'setup_score': setup_score,
             'df': df.tail(50),
             'candle_type': '5m ORB+VWAP',
             'setup_triggered': setup_triggered,

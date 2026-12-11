@@ -795,7 +795,17 @@ def run_scan():
                         res['ai_blocked'] = False
 
                     if not res.get('ai_blocked', False):
-                        found_signals.append(res)
+                        _seen_signals = st.session_state.setdefault("_seen_live_signals", set())
+                        _sig_key = (res['symbol'], res.get('timestamp'), res['direction'])
+                        if _sig_key not in _seen_signals:
+                            _seen_signals.add(_sig_key)
+                            if _upstox.is_configured():
+                                from backtest_app import fetch_upstox_oi
+                                _oi = fetch_upstox_oi(symbol_name)
+                                res["pcr"] = _oi.get("pcr", "")
+                                res["max_ce_oi"] = _oi.get("max_ce_strike", "")
+                                res["max_pe_oi"] = _oi.get("max_pe_strike", "")
+                            found_signals.append(res)
 
             # ── Metrics table entry ─────────────────────────────────────────────
             ai_col = ""
@@ -1240,24 +1250,6 @@ with tab3:
         "Recommendations are automatically valid for **7 days** from their creation date, after which older entries are automatically purged."
     )
 
-    with st.expander("☁️ Streamlit Cloud Persistence Guide (Supabase / Neon / PostgreSQL)", expanded=False):
-        st.markdown("""
-        **Running on Streamlit Cloud?**
-        - **Local Machine**: Automatically uses local SQLite file (`options_recommendations.db`).
-        - **Streamlit Cloud**: To make database recommendations persist permanently across app reboots/sleeps, add your free **Supabase** or **Neon PostgreSQL** credentials to your app's **Streamlit Secrets**:
-        
-        ```toml
-        # In Streamlit Cloud -> Settings -> Secrets:
-        [postgres]
-        host = "your-supabase-or-neon-db.supabase.co"
-        port = 5432
-        dbname = "postgres"
-        user = "postgres"
-        password = "your-database-password"
-        ```
-        *Or simply set `DATABASE_URL = "postgresql://user:password@host:5432/dbname"` in secrets. The app automatically detects it!*
-        """)
-
     # Trigger auto-cleanup for >7 days old entries
     deleted_old = auto_cleanup_old_recommendations(days=7)
     if deleted_old > 0:
@@ -1368,6 +1360,8 @@ with tab3:
         # Present table
         display_cols = [c for c in display_cols if c in df_recs.columns]
         view_df = df_recs[display_cols].rename(columns=rename_map)
+        if "AI Score" in view_df.columns:
+            view_df["AI Score"] = view_df["AI Score"].astype(str)
         st.dataframe(view_df, width='stretch')
 
         # CSV Export and Clear All Row
@@ -1389,12 +1383,12 @@ with tab3:
         # Recommendation Details Expander
         st.markdown("#### 🔍 Detailed Recommendation Cards & Actions")
         for rec in db_recs:
-            rec_id = rec['id']
-            sym = rec['symbol']
-            dir_str = rec['direction']
-            ts = rec['timestamp_ist']
-            ai_sc = rec['ai_score']
-            ai_gr = rec['ai_grade']
+            rec_id = rec.get('id', '')
+            sym = rec.get('symbol', '')
+            dir_str = rec.get('direction', '')
+            ts = rec.get('timestamp_ist') or rec.get('timestamp') or rec.get('created_at') or 'N/A'
+            ai_sc = rec.get('ai_score')
+            ai_gr = rec.get('ai_grade')
             badge_color = "#28a745" if dir_str == "LONG" else "#dc3545"
             
             exp_label = f"📌 #{rec_id} · {sym} | {dir_str} Breakout | Price: ₹{rec['current_price']:.2f} | Time: {ts} | AI Score: {ai_sc if ai_sc else 'N/A'}"
