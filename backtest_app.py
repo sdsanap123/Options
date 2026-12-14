@@ -154,7 +154,9 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
         if not ohlc.empty:
             ohlc.index = pd.to_datetime(ohlc.index).tz_localize(None)
             end_ts = ts + timedelta(days=lookahead_days)
-            if check_next_day_10am and ts.hour >= 14 and (ts.hour > 14 or ts.minute >= 30):
+            if ts.hour < 14 or (ts.hour == 14 and ts.minute < 30):
+                end_ts = ts.replace(hour=15, minute=30, second=0)
+            elif check_next_day_10am:
                 end_ts = (ts + timedelta(days=1)).replace(hour=10, minute=0, second=0)
             bars = ohlc[(ohlc.index >= ts) & (ohlc.index <= end_ts)]
             if bars.empty:
@@ -191,13 +193,53 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
 
 # --- 4. UI ---
 def main():
-    st.subheader("📊 Options Signal Backtester")
+    st.markdown("### :blue[:material/analytics:] Options Signal Backtester")
     c_src, c_cfg = st.columns(2)
     with c_src:
+        source = st.radio("Signal Source", ["Google Sheets (Saved DB)", "Upload CSV / JSON"], horizontal=True)
         raw_df = pd.DataFrame()
-        uploaded = st.file_uploader("Upload telegram_chat.csv or signals.json", type=["csv", "json"])
-        if uploaded:
-            raw_df = load_from_csv(uploaded) if uploaded.name.endswith(".csv") else load_from_json(uploaded)
+        if source == "Google Sheets (Saved DB)":
+            from utils.database import get_recommendations
+            recs = get_recommendations(validity_days=30)
+            if recs:
+                raw_df = pd.DataFrame(recs).rename(columns={
+                    "timestamp_ist": "timestamp",
+                    "current_price": "entry",
+                    "stop_loss": "sl",
+                    "volume_ratio": "vol_ratio",
+                })
+                for col in ("entry", "sl", "target", "vol_ratio", "ai_score"):
+                    if col in raw_df.columns:
+                        raw_df[col] = pd.to_numeric(raw_df[col], errors="coerce").fillna(0.0)
+                if "ai_score" not in raw_df.columns:
+                    raw_df["ai_score"] = 0.0
+                if "vol_ratio" not in raw_df.columns:
+                    raw_df["vol_ratio"] = 0.0
+        else:
+            uploaded = st.file_uploader("Upload telegram_chat.csv or signals.json", type=["csv", "json"])
+            if uploaded:
+                if uploaded.name.endswith(".csv"):
+                    raw_df = load_from_csv(uploaded)
+                    if raw_df.empty:
+                        uploaded.seek(0)
+                        _csv_df = pd.read_csv(uploaded)
+                        _csv_df = _csv_df.rename(columns={
+                            "timestamp_ist": "timestamp",
+                            "current_price": "entry",
+                            "stop_loss": "sl",
+                            "volume_ratio": "vol_ratio",
+                        })
+                        if {"symbol", "direction", "entry", "sl", "target"}.issubset(_csv_df.columns):
+                            for col in ("entry", "sl", "target", "vol_ratio", "ai_score"):
+                                if col in _csv_df.columns:
+                                    _csv_df[col] = pd.to_numeric(_csv_df[col], errors="coerce").fillna(0.0)
+                            if "ai_score" not in _csv_df.columns:
+                                _csv_df["ai_score"] = 0.0
+                            if "vol_ratio" not in _csv_df.columns:
+                                _csv_df["vol_ratio"] = 0.0
+                            raw_df = _csv_df
+                else:
+                    raw_df = load_from_json(uploaded)
 
     with c_cfg:
         c_i, c_l = st.columns(2)
@@ -214,7 +256,9 @@ def main():
 
     raw_df = raw_df.dropna(subset=["symbol", "entry", "sl", "target"]).copy()
     if dedup:
-        raw_df["date_only"] = pd.to_datetime(raw_df["timestamp"]).dt.date
+        raw_df["timestamp"] = pd.to_datetime(raw_df["timestamp"], format="mixed", errors="coerce")
+        raw_df = raw_df.dropna(subset=["timestamp"]).copy()
+        raw_df["date_only"] = raw_df["timestamp"].dt.date
         raw_df = raw_df.drop_duplicates(subset=["symbol", "direction", "date_only"]).drop(columns=["date_only"])
 
     f1, f2, f3, f4 = st.columns(4)
@@ -249,7 +293,7 @@ def main():
 
     st.write(f"Loaded **{len(filtered)}** signals (after filters).")
 
-    if st.button("🚀 Run Backtest", type="primary"):
+    if st.button("Run Backtest", type="primary", icon=":material/play_arrow:"):
         res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead, check_next_day_10am=check_next_day_10am)
         if fetch_oi or require_short_oi:
             oi_map = {sym: fetch_upstox_oi(sym) for sym in res["symbol"].unique()}
