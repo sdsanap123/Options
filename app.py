@@ -710,12 +710,12 @@ if 'saved_refresh_choice' not in st.session_state:
 
 # ── Market Hours Helper ─────────────────────────────────────────────────────
 def _is_market_hours() -> bool:
-    """Return True if current IST time is within NSE market hours: Mon-Fri, 08:45–15:45."""
+    """Return True if current IST time is within NSE market hours: Mon-Fri, 09:15–15:30."""
     now_ist = get_ist_now()
-    if now_ist.weekday() >= 5:          # Saturday=5, Sunday=6
+    if now_ist.weekday() >= 5:
         return False
-    market_open  = now_ist.replace(hour=8,  minute=45, second=0, microsecond=0)
-    market_close = now_ist.replace(hour=15, minute=45, second=0, microsecond=0)
+    market_open = now_ist.replace(hour=9, minute=15, second=0, microsecond=0)
+    market_close = now_ist.replace(hour=15, minute=30, second=0, microsecond=0)
     return market_open <= now_ist <= market_close
 
 # ── Background Scanner Daemon Thread (Runs 24/7 on Server / Cloud) ───────────
@@ -1086,6 +1086,18 @@ def run_scan():
         st.session_state.running = False
         return
 
+    funnel = {
+        "total_tickers": total,
+        "fetched": len(batch_data),
+        "regime_mismatch": 0,
+        "no_pullback_or_extended": 0,
+        "no_price_hold": 0,
+        "early_bar": 0,
+        "low_vol_ratio": 0,
+        "triggered": 0,
+        "saved": 0,
+    }
+
     for idx, ticker in enumerate(tickers):
         symbol_name = ticker.replace(".NS", "")
         # Scale progress between 10% and 100%
@@ -1114,16 +1126,27 @@ def run_scan():
             )
 
         if res:
+            if res.get('setup_triggered'):
+                funnel["triggered"] += 1
+            else:
+                reason = res.get("reject_reason", "unclassified")
+                if reason in funnel:
+                    funnel[reason] += 1
             if res['setup_triggered']:
                 if ignore_vol or res['volume_ratio'] >= vol_mult:
                     # Recalculate target with dynamic risk ratio
-                    risk = res['risk']
-                    close = res['current_price']
-                    res['target_custom'] = close + (rr_factor * risk) if res['direction'] == 'LONG' else close - (rr_factor * risk)
+                    risk = float(res.get("risk") or 0.0)
+                    anchor_price = float(res.get("entry_stop") or res["current_price"])
+                    if risk > 0:
+                        res["target_custom"] = (
+                            anchor_price + (rr_factor * risk)
+                            if res["direction"] == "LONG"
+                            else anchor_price - (rr_factor * risk)
+                        )
 
                     # ── AI: News Sentiment ──────────────────────────────────────
                     if ai_enabled:
-                        my_bar.progress((idx + 1) / total, text=f"🤖 AI: News for {symbol_name}...")
+                        my_bar.progress(progress_val, text=f"🤖 AI: News for {symbol_name}...")
                         news = get_news_sentiment(ticker)
                         res['ai_news'] = news
 
@@ -1135,7 +1158,7 @@ def run_scan():
                             res['ai_blocked'] = False
 
                         # ── AI: Signal Scoring ──────────────────────────────────
-                        my_bar.progress((idx + 1) / total, text=f"🤖 AI: Scoring {symbol_name}...")
+                        my_bar.progress(progress_val, text=f"🤖 AI: Scoring {symbol_name}...")
                         ai_score = score_signal(res)
                         res['ai_score'] = ai_score
 
@@ -1206,6 +1229,7 @@ def run_scan():
         new_signals = filter_new_signals(found_signals)
         if new_signals:
             saved_num = save_recommendations_batch(new_signals, validity_days=7)
+            funnel["saved"] = saved_num
             if saved_num > 0:
                 st.toast(f"💾 Saved {saved_num} new recommendation(s) to Database!", icon="💾")
             # Store signals for notification trigger
@@ -1240,7 +1264,15 @@ def run_scan():
                 )
             
             tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
-            send_telegram_notification(st.session_state.telegram_bot_token, st.session_state.telegram_chat_id, tg_msg)
+            tg_ok, tg_detail = send_telegram_notification(
+                st.session_state.telegram_bot_token,
+                st.session_state.telegram_chat_id,
+                tg_msg,
+            )
+            if not tg_ok:
+                logger.warning(f"Telegram alert failed: {tg_detail}")
+                st.toast(f"⚠️ Telegram send failed: {tg_detail}", icon="⚠️")
+    st.session_state.scan_funnel = funnel
     st.session_state.scan_params = {
         'timeframe': timeframe,
         'ticker_source': ticker_source,
@@ -1888,10 +1920,10 @@ if auto_refresh:
         _eta = f"{_hrs}h {_mins}m" if _hrs else f"{_mins}m"
 
         st.sidebar.warning(
-            f"🔴 **Market Closed** — next check in **1 hour**\n"
+            f"🔴 **Market Closed** — re-checking every **5 min**\n"
             f"🕓 Market opens in **{_eta}** | Saved interval: **{st.session_state.saved_refresh_choice}**"
         )
-        time.sleep(3600)   # 1-hour heartbeat during off-hours
+        time.sleep(300)
         st.rerun()
 
 st.sidebar.caption(

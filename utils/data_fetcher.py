@@ -273,11 +273,12 @@ def analyze_ticker(
             vol_sma = float(live_row['Vol_SMA20']) if 'Vol_SMA20' in live_row and pd.notna(live_row['Vol_SMA20']) and live_row['Vol_SMA20'] > 0 else 0.0
 
             elapsed_sec = tf_seconds
+            raw_elapsed = tf_seconds
             if vol_sma > 0:
                 try:
                     candle_ts = df.index[-1]
                     now_ts = pd.Timestamp.now(tz=candle_ts.tz) if candle_ts.tz is not None else pd.Timestamp.now()
-                    raw_elapsed = (now_ts - candle_ts).total_seconds()
+                    raw_elapsed = max(0.0, (now_ts - candle_ts).total_seconds())
                     min_floor = max(15.0, tf_seconds * 0.15)
                     elapsed_sec = max(min_floor, min(tf_seconds, raw_elapsed))
                     effective_vol_ratio = min(20.0, ((live_volume / elapsed_sec) * tf_seconds) / vol_sma)
@@ -287,32 +288,42 @@ def analyze_ticker(
                 effective_vol_ratio = 0.0
 
             vol_condition = ignore_volume or (effective_vol_ratio > min_vol_ratio)
+            # Guard against sub-20% bar noise when live timestamp is within the current candle
+            bar_mature = (raw_elapsed >= tf_seconds * 0.20) or (raw_elapsed > tf_seconds)
 
             entry_long = s_high + 0.05 * s_atr
             entry_short = s_low - 0.05 * s_atr
 
-            # Require breakout of entry_long/short and hold above/below setup candle high/low to cut intrabar whipsaws
-            long_triggered = long_armed and (live_high >= entry_long) and (live_close >= s_high) and vol_condition
-            short_triggered = short_armed and (live_low <= entry_short) and (live_close <= s_low) and vol_condition
+            long_price_break = (live_high >= entry_long) and (live_close >= s_high)
+            short_price_break = (live_low <= entry_short) and (live_close <= s_low)
+
+            long_triggered = long_armed and long_price_break and vol_condition and bar_mature
+            short_triggered = short_armed and short_price_break and vol_condition and bar_mature
 
             if long_triggered or short_triggered:
                 direction = "LONG" if long_triggered else "SHORT"
                 entry_price = entry_long if direction == "LONG" else entry_short
 
                 if direction == "LONG":
-                    sl_raw = s_low - 0.1 * s_atr
-                    risk = max(abs(entry_price - sl_raw), entry_price * 0.0005)
+                    swing_low = float(df["Low"].iloc[-5:-1].min()) if len(df) >= 5 else s_low
+                    sl_anchor = min(s_low, swing_low) - (0.15 * s_atr)
+                    raw_risk = max(abs(entry_price - sl_anchor), entry_price * 0.001)
+                    min_risk = max(0.35 * s_atr, entry_price * 0.0015)
+                    risk = max(raw_risk, min_risk)
                     stop_loss = entry_price - risk
                     target_1_5 = entry_price + (1.5 * risk)
                     target_2_0 = entry_price + (2.0 * risk)
-                    sl_source = "Setup Low - 0.1*ATR"
+                    sl_source = "Swing/Setup Low - ATR"
                 else:
-                    sl_raw = s_high + 0.1 * s_atr
-                    risk = max(abs(sl_raw - entry_price), entry_price * 0.0005)
+                    swing_high = float(df["High"].iloc[-5:-1].max()) if len(df) >= 5 else s_high
+                    sl_anchor = max(s_high, swing_high) + (0.15 * s_atr)
+                    raw_risk = max(abs(sl_anchor - entry_price), entry_price * 0.001)
+                    min_risk = max(0.35 * s_atr, entry_price * 0.0015)
+                    risk = max(raw_risk, min_risk)
                     stop_loss = entry_price + risk
                     target_1_5 = entry_price - (1.5 * risk)
                     target_2_0 = entry_price - (2.0 * risk)
-                    sl_source = "Setup High + 0.1*ATR"
+                    sl_source = "Swing/Setup High + ATR"
 
                 setup_tag = "Compression" if s_compressed else "Pullback"
                 # 0-4 lightweight setup quality score
@@ -356,6 +367,19 @@ def analyze_ticker(
         ema_9 = float(row['EMA_9']) if 'EMA_9' in row else close
         st_line = float(row['ST_Line']) if 'ST_Line' in row else close
         
+        if not (bullish_regime or bearish_regime):
+            reject_reason = "regime_mismatch"
+        elif not (long_armed or short_armed):
+            reject_reason = "no_pullback_or_extended"
+        elif not (long_price_break or short_price_break):
+            reject_reason = "no_price_hold"
+        elif not bar_mature:
+            reject_reason = "early_bar"
+        elif not vol_condition:
+            reject_reason = "low_vol_ratio"
+        else:
+            reject_reason = "unclassified"
+
         return {
             'symbol': symbol,
             'timestamp': df.index[-1].strftime('%H:%M:%S') if hasattr(df.index[-1], 'strftime') else str(df.index[-1]),
@@ -374,7 +398,8 @@ def analyze_ticker(
             'risk': 0.0,
             'df': df.tail(50),
             'candle_type': 'Live/Incomplete',
-            'setup_triggered': False
+            'setup_triggered': False,
+            'reject_reason': reject_reason,
         }
         
     except Exception as e:
@@ -509,10 +534,17 @@ def analyze_orb_vwap_index(
                         )
                         break
 
-        risk = abs(close - stop_loss) if setup_triggered else 0.0
-        if risk == 0 and setup_triggered:
-            risk = close * 0.002
-            stop_loss = close - risk if direction == 'LONG' else close + risk
+        if setup_triggered:
+            if direction == "LONG":
+                stop_loss = min(float(row["Low"]) - 0.20 * idx_atr, lvl_val - 0.20 * idx_atr)
+                risk = max(abs(close - stop_loss), 0.35 * idx_atr, close * 0.001)
+                stop_loss = close - risk
+            else:
+                stop_loss = max(float(row["High"]) + 0.20 * idx_atr, lvl_val + 0.20 * idx_atr)
+                risk = max(abs(stop_loss - close), 0.35 * idx_atr, close * 0.001)
+                stop_loss = close + risk
+        else:
+            risk = 0.0
 
         target_1_5 = (close + 1.5 * risk) if direction == 'LONG' else (close - 1.5 * risk) if direction == 'SHORT' else close
         target_2_0 = (close + 2.0 * risk) if direction == 'LONG' else (close - 2.0 * risk) if direction == 'SHORT' else close
