@@ -415,6 +415,7 @@ def start_background_scanner():
                             if res and res.get('setup_triggered'):
                                 found_signals.append(res)
                     
+                    found_signals = filter_cooldown_signals(found_signals)
                     BACKGROUND_WORKER_STATUS["last_scan_time"] = get_ist_now().strftime("%H:%M:%S IST")
                     BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
 
@@ -449,6 +450,25 @@ def start_background_scanner():
 
     t = threading.Thread(target=_worker_loop, daemon=True)
     t.start()
+
+_SIGNAL_COOLDOWN: dict[tuple[str, str], float] = {}
+_COOLDOWN_LOCK = threading.Lock()
+COOLDOWN_SECONDS = 3600
+
+
+def filter_cooldown_signals(signals: list[dict], cooldown_seconds: int = COOLDOWN_SECONDS) -> list[dict]:
+    """Return only signals whose (symbol, direction) has not triggered within cooldown_seconds."""
+    now = time.time()
+    fresh = []
+    with _COOLDOWN_LOCK:
+        for sig in signals:
+            key = (sig["symbol"], sig["direction"])
+            last_ts = _SIGNAL_COOLDOWN.get(key)
+            if last_ts is None or (now - last_ts) >= cooldown_seconds:
+                _SIGNAL_COOLDOWN[key] = now
+                fresh.append(sig)
+    return fresh
+
 
 @st.cache_resource
 def init_background_scanner():
@@ -832,6 +852,8 @@ def run_scan():
     # Sort signals by AI score descending (highest conviction first)
     if ai_enabled:
         found_signals.sort(key=lambda s: s.get('ai_score', {}).get('score', 0) if s.get('ai_score') else 0, reverse=True)
+
+    found_signals = filter_cooldown_signals(found_signals)
 
     st.session_state.scan_results = found_signals
     st.session_state.all_ticker_metrics = all_metrics

@@ -11,6 +11,18 @@ import streamlit as st
 from utils.upstox_client import _get_session, fetch_intraday_upstox, get_instrument_key, is_configured
 
 
+def _to_ist_naive(values):
+    """Parse datetimes and normalize any tz-aware values to IST (Asia/Kolkata), returning tz-naive."""
+    dt = pd.to_datetime(values, errors="coerce")
+    if isinstance(dt, pd.DatetimeIndex):
+        return dt.tz_convert("Asia/Kolkata").tz_localize(None) if dt.tz is not None else dt
+    if isinstance(dt, pd.Series):
+        return dt.dt.tz_convert("Asia/Kolkata").dt.tz_localize(None) if dt.dt.tz is not None else dt
+    if pd.notna(dt) and getattr(dt, "tzinfo", None) is not None:
+        return dt.tz_convert("Asia/Kolkata").tz_localize(None)
+    return dt
+
+
 # --- 1. Signal Loaders ---
 def parse_telegram_text(text: str, msg_date: str) -> list[dict]:
     """Extract LONG/SHORT signals from a Telegram alert message."""
@@ -38,6 +50,21 @@ def parse_telegram_text(text: str, msg_date: str) -> list[dict]:
 
 def load_from_csv(file) -> pd.DataFrame:
     df = pd.read_csv(file)
+    if "symbol" in df.columns and "direction" in df.columns:
+        ts_col = next((c for c in ("timestamp", "timestamp_ist", "date", "created_at") if c in df.columns), None)
+        entry_col = next((c for c in ("entry", "current_price") if c in df.columns), None)
+        sl_col = next((c for c in ("sl", "stop_loss") if c in df.columns), None)
+        vol_col = next((c for c in ("vol_ratio", "volume_ratio") if c in df.columns), None)
+        return pd.DataFrame({
+            "timestamp": pd.to_datetime(df[ts_col]) if ts_col else pd.NaT,
+            "symbol": df["symbol"],
+            "direction": df["direction"],
+            "entry": pd.to_numeric(df[entry_col], errors="coerce") if entry_col else 0.0,
+            "sl": pd.to_numeric(df[sl_col], errors="coerce") if sl_col else 0.0,
+            "target": pd.to_numeric(df["target"], errors="coerce") if "target" in df.columns else 0.0,
+            "vol_ratio": pd.to_numeric(df[vol_col], errors="coerce") if vol_col else None,
+            "ai_score": pd.to_numeric(df["ai_score"], errors="coerce") if "ai_score" in df.columns else None,
+        })
     rows = []
     for _, r in df.iterrows():
         rows.extend(parse_telegram_text(str(r.get("message", "")), str(r.get("date", ""))))
@@ -144,15 +171,15 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
     results = []
     progress = st.progress(0)
     total = len(df)
-    days_span = max(10, (datetime.now() - pd.to_datetime(df["timestamp"]).min().tz_localize(None)).days + lookahead_days + 2)
+    days_span = max(10, (datetime.now() - _to_ist_naive(df["timestamp"]).min()).days + lookahead_days + 2)
     for idx, (_, row) in enumerate(df.iterrows()):
         progress.progress((idx + 1) / total)
-        ts = pd.to_datetime(row["timestamp"]).tz_localize(None)
+        ts = _to_ist_naive(row["timestamp"])
         ohlc = fetch_ohlc(row["symbol"], interval=interval, period=f"{days_span}d")
 
         outcome, exit_price, pnl_pct, r_mult = "NO_DATA", None, 0.0, 0.0
         if not ohlc.empty:
-            ohlc.index = pd.to_datetime(ohlc.index).tz_localize(None)
+            ohlc.index = _to_ist_naive(ohlc.index)
             end_ts = ts + timedelta(days=lookahead_days)
             if check_next_day_10am and ts.hour >= 14 and (ts.hour > 14 or ts.minute >= 30):
                 end_ts = (ts + timedelta(days=1)).replace(hour=10, minute=0, second=0)
@@ -178,11 +205,14 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
                     if lo <= target:
                         outcome, exit_price = "WIN", target
                         break
-            if outcome == "OPEN":
-                exit_price = float(bars.iloc[-1]["Close"])
-            sign = 1 if row["direction"] == "LONG" else -1
-            pnl_pct = round(sign * (exit_price - entry) / entry * 100, 2)
-            r_mult = round(sign * (exit_price - entry) / risk, 2)
+            if outcome == "OPEN" and bars.empty:
+                outcome = "NO_DATA"
+            else:
+                if outcome == "OPEN":
+                    exit_price = float(bars.iloc[-1]["Close"])
+                sign = 1 if row["direction"] == "LONG" else -1
+                pnl_pct = round(sign * (exit_price - entry) / entry * 100, 2)
+                r_mult = round(sign * (exit_price - entry) / risk, 2)
 
         results.append({**row.to_dict(), "outcome": outcome, "exit_price": exit_price, "pnl_pct": pnl_pct, "r_mult": r_mult})
     progress.empty()
@@ -212,7 +242,13 @@ def main():
         st.info("Upload a `telegram_chat.csv` / JSON file or switch to Local SQLite DB to begin.")
         return
 
-    raw_df = raw_df.dropna(subset=["symbol", "entry", "sl", "target"]).copy()
+    raw_df = raw_df.dropna(subset=["symbol", "entry", "sl"]).copy()
+    missing_target = raw_df["target"].isna()
+    if missing_target.any():
+        risk = (raw_df["entry"] - raw_df["sl"]).abs()
+        sign = (raw_df["direction"] == "LONG").map({True: 1, False: -1})
+        raw_df.loc[missing_target, "target"] = raw_df.loc[missing_target, "entry"] + (risk[missing_target] * 1.5 * sign[missing_target])
+    raw_df["timestamp"] = _to_ist_naive(raw_df["timestamp"])
     if dedup:
         raw_df["date_only"] = pd.to_datetime(raw_df["timestamp"]).dt.date
         raw_df = raw_df.drop_duplicates(subset=["symbol", "direction", "date_only"]).drop(columns=["date_only"])
@@ -230,7 +266,8 @@ def main():
 
     filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
     if skip_pre_open:
-        filtered = filtered[pd.to_datetime(filtered["timestamp"]).dt.time >= pd.to_datetime("09:15").time()]
+        ts = pd.to_datetime(filtered["timestamp"], errors="coerce")
+        filtered = filtered[(ts.dt.hour * 60 + ts.dt.minute) >= 9 * 60 + 15]
 
     # Enforce valid SL/Target direction and minimum R:R
     is_long = filtered["direction"] == "LONG"
