@@ -12,3 +12,6 @@ venv/
 # Databases & local data
 *.db
 options_recommendations.db
+debug.log
+utils/__pycache__/data_fetcher.cpython-314.pyc
+utils/__pycache__/database.cpython-314.pyc
