@@ -161,31 +161,30 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
             bars = ohlc[(ohlc.index >= ts) & (ohlc.index <= end_ts)]
             if bars.empty:
                 bars = ohlc[ohlc.index >= ts]
-            if not bars.empty:
-                entry, sl, target = row["entry"], row["sl"], row["target"]
-                risk = abs(entry - sl) or (entry * 0.005)
-                outcome = "OPEN"
-                for _, bar in bars.iterrows():
-                    hi, lo = float(bar["High"]), float(bar["Low"])
-                    if row["direction"] == "LONG":
-                        if lo <= sl:
-                            outcome, exit_price = "LOSS", sl
-                            break
-                        if hi >= target:
-                            outcome, exit_price = "WIN", target
-                            break
-                    else:
-                        if hi >= sl:
-                            outcome, exit_price = "LOSS", sl
-                            break
-                        if lo <= target:
-                            outcome, exit_price = "WIN", target
-                            break
-                if outcome == "OPEN":
-                    exit_price = float(bars.iloc[-1]["Close"])
-                sign = 1 if row["direction"] == "LONG" else -1
-                pnl_pct = round(sign * (exit_price - entry) / entry * 100, 2)
-                r_mult = round(sign * (exit_price - entry) / risk, 2)
+            entry, sl, target = row["entry"], row["sl"], row["target"]
+            risk = abs(entry - sl) or (entry * 0.005)
+            outcome = "OPEN"
+            for _, bar in bars.iterrows():
+                hi, lo = float(bar["High"]), float(bar["Low"])
+                if row["direction"] == "LONG":
+                    if lo <= sl:
+                        outcome, exit_price = "LOSS", sl
+                        break
+                    if hi >= target:
+                        outcome, exit_price = "WIN", target
+                        break
+                else:
+                    if hi >= sl:
+                        outcome, exit_price = "LOSS", sl
+                        break
+                    if lo <= target:
+                        outcome, exit_price = "WIN", target
+                        break
+            if outcome == "OPEN":
+                exit_price = float(bars.iloc[-1]["Close"])
+            sign = 1 if row["direction"] == "LONG" else -1
+            pnl_pct = round(sign * (exit_price - entry) / entry * 100, 2)
+            r_mult = round(sign * (exit_price - entry) / risk, 2)
 
         results.append({**row.to_dict(), "outcome": outcome, "exit_price": exit_price, "pnl_pct": pnl_pct, "r_mult": r_mult})
     progress.empty()
