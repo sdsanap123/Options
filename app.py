@@ -35,7 +35,6 @@ from utils.ai_analyzer import score_signal, get_news_sentiment
 from utils.database import (
     init_db,
     save_recommendations_batch,
-    filter_new_signals,
     get_recommendations,
     get_available_dates,
     get_db_stats,
@@ -770,25 +769,23 @@ def start_background_scanner():
                     BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
 
                     if found_signals:
-                        new_signals = filter_new_signals(found_signals)
-                        if new_signals:
-                            save_recommendations_batch(new_signals, validity_days=7)
+                        save_recommendations_batch(found_signals, validity_days=7)
+                        
+                        if tg_token and tg_chat:
+                            tg_lines = [f"⚡ <b>BACKGROUND SCANNER: SETUP DETECTED ({len(found_signals)})</b>\n"]
+                            for sig in found_signals[:10]:
+                                sym = sig['symbol'].replace('.NS', '')
+                                d = sig['direction']
+                                p = sig['current_price']
+                                sl = sig['stop_loss']
+                                t = sig.get('target_2_0', p)
+                                vr = sig['volume_ratio']
+                                rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
+                                emoji = "🟢" if d == "LONG" else "🔴"
+                                tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
                             
-                            if tg_token and tg_chat:
-                                tg_lines = [f"⚡ <b>BACKGROUND SCANNER: SETUP DETECTED ({len(new_signals)})</b>\n"]
-                                for sig in new_signals[:10]:
-                                    sym = sig['symbol'].replace('.NS', '')
-                                    d = sig['direction']
-                                    p = sig['current_price']
-                                    sl = sig['stop_loss']
-                                    t = sig.get('target_2_0', p)
-                                    vr = sig['volume_ratio']
-                                    rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
-                                    emoji = "🟢" if d == "LONG" else "🔴"
-                                    tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
-                                
-                                tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
-                                send_telegram_notification(tg_token, tg_chat, tg_msg)
+                            tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
+                            send_telegram_notification(tg_token, tg_chat, tg_msg)
 
                     # Sleep 2 minutes between scans during market hours
                     time.sleep(120)
@@ -1203,21 +1200,19 @@ def run_scan():
     
     # Save breakout recommendations to database (Auto-purges >7 day old records)
     if found_signals:
-        new_signals = filter_new_signals(found_signals)
-        if new_signals:
-            saved_num = save_recommendations_batch(new_signals, validity_days=7)
-            if saved_num > 0:
-                st.toast(f"💾 Saved {saved_num} new recommendation(s) to Database!", icon="💾")
-            # Store signals for notification trigger
-            notif_syms = [f"{s['symbol'].replace('.NS', '')} ({s['direction']})" for s in new_signals]
-            st.session_state.notify_signals = notif_syms
+        saved_num = save_recommendations_batch(found_signals, validity_days=7)
+        if saved_num > 0:
+            st.toast(f"💾 Saved {saved_num} new recommendation(s) to Database!", icon="💾")
+        # Store signals for notification trigger
+        notif_syms = [f"{s['symbol'].replace('.NS', '')} ({s['direction']})" for s in found_signals]
+        st.session_state.notify_signals = notif_syms
 
-            # ── Fire real Windows system notification immediately ──────────────────
-            title   = f"⚡ {len(notif_syms)} Setup(s) Found! — Options Scanner"
-            message = "Setup detected: " + ", ".join(notif_syms[:8])  # cap at 8 to stay within 255 chars
-            if len(notif_syms) > 8:
-                message += f" (+{len(notif_syms) - 8} more)"
-            send_windows_notification(title, message)
+        # ── Fire real Windows system notification immediately ──────────────────
+        title   = f"⚡ {len(notif_syms)} Setup(s) Found! — Options Scanner"
+        message = "Setup detected: " + ", ".join(notif_syms[:8])  # cap at 8 to stay within 255 chars
+        if len(notif_syms) > 8:
+            message += f" (+{len(notif_syms) - 8} more)"
+        send_windows_notification(title, message)
 
         # ── Send Telegram Bot Push Notification (iOS / Android / Cloud) ─────────
         if enable_telegram and st.session_state.telegram_bot_token and st.session_state.telegram_chat_id:

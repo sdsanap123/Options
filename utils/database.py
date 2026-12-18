@@ -57,7 +57,11 @@ def init_db():
     pass
 
 
-def _get_recent_keys(now_dt: datetime) -> set[tuple[str, str]]:
+def save_recommendations_batch(signals, validity_days: int = 7) -> int:
+    url = _get_webhook_url()
+    if not url or not signals:
+        return 0
+    now_dt = datetime.now(_IST)
     now_ist = now_dt.strftime("%Y-%m-%d %H:%M:%S")
     existing = _fetch_all_rows()
     recent_keys = set()
@@ -72,31 +76,6 @@ def _get_recent_keys(now_dt: datetime) -> set[tuple[str, str]]:
         except Exception:
             if ts_str[:16] == now_ist[:16]:
                 recent_keys.add((sym, d))
-    return recent_keys
-
-
-def filter_new_signals(signals: list[dict]) -> list[dict]:
-    """Return only signals whose (symbol, direction) was not recommended in the last 1 hour."""
-    if not signals:
-        return []
-    recent_keys = _get_recent_keys(datetime.now(_IST))
-    filtered = []
-    for s in signals:
-        key = (str(s.get("symbol", "")).strip(), str(s.get("direction", "")).strip())
-        if key in recent_keys:
-            continue
-        recent_keys.add(key)
-        filtered.append(s)
-    return filtered
-
-
-def save_recommendations_batch(signals, validity_days: int = 7) -> int:
-    url = _get_webhook_url()
-    if not url or not signals:
-        return 0
-    now_dt = datetime.now(_IST)
-    now_ist = now_dt.strftime("%Y-%m-%d %H:%M:%S")
-    recent_keys = _get_recent_keys(now_dt)
 
     payload = []
     for s in signals:
