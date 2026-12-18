@@ -71,7 +71,7 @@ def save_recommendations_batch(signals, validity_days: int = 7) -> int:
         ts_str = str(row.get("timestamp_ist", "")).strip()
         try:
             ts_dt = _IST.localize(datetime.strptime(ts_str[:19], "%Y-%m-%d %H:%M:%S"))
-            if (now_dt - ts_dt).total_seconds() < 3600:
+            if (now_dt - ts_dt).total_seconds() < 600:
                 recent_keys.add((sym, d))
         except Exception:
             if ts_str[:16] == now_ist[:16]:

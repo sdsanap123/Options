@@ -249,417 +249,67 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom Styling (PulseTrade Dark Theme: Cyan/Emerald/Rose + Mulish/Instrument Sans/Source Code Pro)
+# Custom Styling (Rich dark theme, glassmorphic headers, status badges)
 st.markdown("""
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@600;700;800&family=Source+Code+Pro:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-    :root {
-        --bg-surface: #0E1416;
-        --bg-sidebar: #171D1E;
-        --bg-card: #1B2122;
-        --bg-card-high: #252B2D;
-        --bg-long: #0F2419;
-        --bg-short: #261217;
-        --primary: #4CD7F6;
-        --on-primary: #003640;
-        --secondary: #4AE176;
-        --tertiary: #FF7F8B;
-        --warning: #F59E0B;
-        --text-main: #DEE3E6;
-        --text-muted: #BCC9CD;
-        --border-subtle: #3D494C;
-    }
-    html, body, [data-testid="stAppViewContainer"], .main {
-        background-color: var(--bg-surface) !important;
-        color: var(--text-main) !important;
-        font-family: 'Instrument Sans', sans-serif !important;
-    }
-    [data-testid="stSidebar"][aria-expanded="true"] {
-        width: 310px !important;
-        min-width: 310px !important;
-        max-width: 310px !important;
-    }
-    [data-testid="stSidebar"] {
-        background-color: #171D1E !important;
-        border-right: 1px solid #3D494C !important;
-        font-family: 'Instrument Sans', sans-serif !important;
-    }
-    [data-testid="stSidebar"] h1,
-    [data-testid="stSidebar"] h2,
-    [data-testid="stSidebar"] h3 {
-        font-family: 'Mulish', sans-serif !important;
-        color: #DEE3E6 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stVerticalBlockBorderWrapper"] {
-        background-color: #1B2122 !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 16px !important;
-        padding: 14px !important;
-        margin-bottom: 12px !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stExpander"] {
-        background-color: #1B2122 !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        overflow: hidden;
-    }
-    [data-testid="stSidebar"] [data-testid="stExpander"] summary {
-        padding: 10px 14px !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="base-input"] {
-        background-color: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="input"],
-    [data-testid="stSidebar"] [data-baseweb="select"] > div {
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        color: #DEE3E6 !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="input"] input {
-        background-color: transparent !important;
-        color: #DEE3E6 !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="input"]:focus-within,
-    [data-testid="stSidebar"] [data-baseweb="select"] > div:focus-within {
-        border-color: #4CD7F6 !important;
-        box-shadow: 0 0 0 1px #4CD7F6 !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="tag"] {
-        background-color: #0E222B !important;
-        border: 1px solid rgba(76, 215, 246, 0.4) !important;
-        color: #4CD7F6 !important;
-        border-radius: 9999px !important;
-        padding: 2px 10px !important;
-        margin: 2px 4px 2px 0 !important;
-        height: auto !important;
-    }
-    [data-testid="stSidebar"] [data-baseweb="tag"] span {
-        color: #4CD7F6 !important;
-        font-size: 12px !important;
-        font-weight: 600 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] {
-        gap: 8px !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label {
-        background-color: #171D1E !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 9999px !important;
-        padding: 8px 14px !important;
-        width: 100% !important;
-        transition: border-color 120ms ease-out, background-color 120ms ease-out;
-    }
-    [data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label:has(input:checked) {
-        background-color: #0E222B !important;
-        border-color: #4CD7F6 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stRadio"] div[role="radiogroup"] label p {
-        font-size: 13px !important;
-        line-height: 1.3 !important;
-        color: #DEE3E6 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stCheckbox"] label {
-        background-color: transparent !important;
-        border: none !important;
-        padding: 2px 0 !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stCheckbox"] label p {
-        color: #DEE3E6 !important;
-        font-size: 13.5px !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stSlider"] [data-testid="stThumbValue"] {
-        color: #4CD7F6 !important;
-        font-family: 'Source Code Pro', monospace !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stButton"] button {
-        width: 100% !important;
-        border-radius: 9999px !important;
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        color: #DEE3E6 !important;
-        font-weight: 600 !important;
-        font-size: 12.5px !important;
-        padding: 9px 14px !important;
-        white-space: nowrap !important;
-        transition: border-color 120ms ease-out, color 120ms ease-out !important;
-    }
-    [data-testid="stSidebar"] [data-testid="stButton"] button:hover {
-        border-color: #4CD7F6 !important;
-        color: #4CD7F6 !important;
-    }
-    [data-testid="stSidebar"] hr {
-        display: none !important;
+    .reportview-container {
+        background: #0f1115;
     }
     .main-header {
-        font-family: 'Mulish', sans-serif;
-        font-size: 1.75rem;
+        font-size: 2.2rem;
         font-weight: 800;
         text-align: center;
-        color: var(--text-main);
-        letter-spacing: -0.02em;
-        margin-bottom: 0.25rem;
+        background: linear-gradient(90deg, #ff4b4b, #29b6f6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 0.5rem;
     }
     .sub-header {
         text-align: center;
-        color: var(--text-muted);
-        font-size: 0.92rem;
-        margin-bottom: 1.5rem;
+        color: #8a99ad;
+        font-size: 1rem;
+        margin-bottom: 2rem;
     }
     .signal-card-long {
-        background: var(--bg-long);
-        border: 1px solid rgba(74, 225, 118, 0.3);
-        padding: 1.4rem;
-        border-radius: 20px;
-        margin-bottom: 0.85rem;
+        background: rgba(40, 167, 69, 0.1);
+        border-left: 5px solid #28a745;
+        padding: 1.2rem;
+        border-radius: 8px;
+        margin-bottom: 1rem;
     }
     .signal-card-short {
-        background: var(--bg-short);
-        border: 1px solid rgba(255, 127, 139, 0.3);
-        padding: 1.4rem;
-        border-radius: 20px;
-        margin-bottom: 0.85rem;
+        background: rgba(220, 53, 69, 0.1);
+        border-left: 5px solid #dc3545;
+        padding: 1.2rem;
+        border-radius: 8px;
+        margin-bottom: 1rem;
     }
     .metric-value {
-        font-family: 'Source Code Pro', monospace;
-        font-variant-numeric: tabular-nums;
-        font-size: 1.35rem;
+        font-size: 1.5rem;
         font-weight: 700;
-        color: var(--text-main);
+        color: #ffffff;
     }
     .metric-label {
-        font-size: 0.78rem;
-        font-weight: 600;
-        color: var(--text-muted);
-        letter-spacing: 0.02em;
+        font-size: 0.85rem;
+        color: #8a99ad;
     }
     .vol-breakout {
-        color: var(--warning);
-        font-weight: 700;
+        color: #ffc107;
+        font-weight: bold;
     }
-    /* Pill-shaped Segmented Tabs */
     .stTabs [data-baseweb="tab-list"] {
-        gap: 0.4rem;
-        background: var(--bg-sidebar);
-        border: 1px solid var(--border-subtle);
-        border-radius: 9999px;
-        padding: 0.35rem;
-        width: fit-content;
+        gap: 1rem;
     }
     .stTabs [data-baseweb="tab"] {
-        border-radius: 9999px !important;
-        padding: 0.45rem 1.15rem !important;
-        font-size: 0.85rem !important;
-        font-weight: 600 !important;
-        color: var(--text-muted) !important;
-        border: none !important;
-        background: transparent !important;
-    }
-    .stTabs [aria-selected="true"] {
-        background: var(--primary) !important;
-        color: var(--on-primary) !important;
-    }
-    .stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {
-        display: none !important;
-    }
-    /* Rounded Expanders & Inputs */
-    [data-testid="stExpander"] {
-        background-color: var(--bg-sidebar) !important;
-        border: 1px solid var(--border-subtle) !important;
-        border-radius: 12px !important;
-    }
-    /* Rounded KPI Metric Cards */
-    [data-testid="stMetric"] {
-        background-color: var(--bg-card) !important;
-        border: 1px solid var(--border-subtle) !important;
-        border-radius: 20px !important;
-        padding: 1.1rem 1.25rem !important;
-    }
-    [data-testid="stMetricLabel"] {
-        font-size: 0.78rem !important;
-        white-space: normal !important;
-    }
-    [data-testid="stMetricValue"] {
-        font-family: 'Source Code Pro', monospace !important;
-        font-variant-numeric: tabular-nums !important;
-        font-size: 1.45rem !important;
-        color: var(--text-main) !important;
-    }
-    /* Rounded File Uploader & Alert Banners */
-    [data-testid="stFileUploaderDropzone"] {
-        background-color: var(--bg-sidebar) !important;
-        border: 1px dashed #869397 !important;
-        border-radius: 16px !important;
-    }
-    [data-testid="stAlert"] {
-        border-radius: 16px !important;
-    }
-    /* Rounded Dataframes */
-    [data-testid="stDataFrame"] {
-        border: 1px solid var(--border-subtle) !important;
-        border-radius: 16px !important;
-        overflow: hidden !important;
-        background-color: var(--bg-card) !important;
-    }
-    .stButton > button[kind="primary"] {
-        background-color: var(--primary) !important;
-        color: var(--on-primary) !important;
-        border-radius: 9999px !important;
-        font-weight: 600 !important;
-        border: none !important;
-    }
-    /* =========================================================
-       GLOBAL WIDGET OVERRIDES (SIDEBAR + ALL 4 TABS)
-       ========================================================= */
-    [data-testid="stAppViewContainer"] [data-baseweb="base-input"] {
-        background-color: transparent !important;
-        border: none !important;
-        box-shadow: none !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="input"],
-    [data-testid="stAppViewContainer"] [data-baseweb="textarea"] {
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        min-height: 40px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="input"] input,
-    [data-testid="stAppViewContainer"] [data-baseweb="textarea"] textarea {
-        background-color: transparent !important;
-        color: #DEE3E6 !important;
-        font-family: 'Instrument Sans', sans-serif !important;
-        font-size: 13.5px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="input"]:focus-within,
-    [data-testid="stAppViewContainer"] [data-baseweb="textarea"]:focus-within {
-        border-color: #4CD7F6 !important;
-        box-shadow: 0 0 0 1px #4CD7F6 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="select"] > div {
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        color: #DEE3E6 !important;
-        min-height: 40px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="select"] > div:focus-within {
-        border-color: #4CD7F6 !important;
-        box-shadow: 0 0 0 1px #4CD7F6 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="select"] svg {
-        color: #BCC9CD !important;
-    }
-    body [data-baseweb="popover"] > div,
-    body [data-baseweb="menu"],
-    body ul[role="listbox"] {
-        background-color: #1B2122 !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        color: #DEE3E6 !important;
-    }
-    body ul[role="listbox"] li[role="option"] {
-        background-color: transparent !important;
-        color: #DEE3E6 !important;
-        border-radius: 8px !important;
-        margin: 2px 6px !important;
-    }
-    body ul[role="listbox"] li[role="option"]:hover,
-    body ul[role="listbox"] li[role="option"][aria-selected="true"] {
-        background-color: #0E222B !important;
-        color: #4CD7F6 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="tag"] {
-        background-color: #0E222B !important;
-        border: 1px solid rgba(76, 215, 246, 0.45) !important;
-        border-radius: 9999px !important;
-        color: #4CD7F6 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="tag"] span {
-        color: #4CD7F6 !important;
-        font-weight: 600 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="slider"] > div > div {
-        background-color: #303638 !important;
-        height: 6px !important;
-        border-radius: 9999px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="slider"] > div > div > div {
-        background-color: #4CD7F6 !important;
-        height: 6px !important;
-        border-radius: 9999px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-baseweb="slider"] [role="slider"] {
-        background-color: #4CD7F6 !important;
-        border: 2px solid #0E1416 !important;
-        width: 16px !important;
-        height: 16px !important;
-        border-radius: 9999px !important;
-        box-shadow: 0 0 0 1px rgba(76, 215, 246, 0.4) !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stThumbValue"] {
-        color: #4CD7F6 !important;
-        font-family: 'Source Code Pro', monospace !important;
-        font-weight: 600 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stTickBarMin"],
-    [data-testid="stAppViewContainer"] [data-testid="stTickBarMax"] {
-        color: #869397 !important;
-        font-family: 'Source Code Pro', monospace !important;
-        font-size: 11px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stCheckbox"] label {
-        background-color: transparent !important;
-        border: none !important;
-        gap: 10px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stCheckbox"] label > span:first-child {
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 6px !important;
-        width: 18px !important;
-        height: 18px !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stCheckbox"] label:has(input:checked) > span:first-child {
-        background-color: #4CD7F6 !important;
-        border-color: #4CD7F6 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stCheckbox"] label:has(input:checked) > span:first-child svg {
-        color: #003640 !important;
-        fill: #003640 !important;
-    }
-    [data-testid="stAppViewContainer"] [data-testid="stCheckbox"] label p {
-        color: #DEE3E6 !important;
-        font-size: 13.5px !important;
-    }
-    [data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] {
-        background-color: #1B2122 !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 20px !important;
-        padding: 20px !important;
-    }
-    [data-testid="stMain"] [data-testid="stExpander"] {
-        background-color: #171D1E !important;
-        border: 1px solid #3D494C !important;
-        border-radius: 12px !important;
-        overflow: hidden !important;
-    }
-    [data-testid="stMain"] [data-testid="stButton"] button,
-    [data-testid="stMain"] [data-testid="stDownloadButton"] button {
-        border-radius: 9999px !important;
-        background-color: #252B2D !important;
-        border: 1px solid #3D494C !important;
-        color: #DEE3E6 !important;
-        font-weight: 600 !important;
-        padding: 8px 18px !important;
-        white-space: nowrap !important;
+        padding: 0.5rem 1.5rem;
+        font-size: 1rem;
+        font-weight: 600;
     }
 </style>
 """, unsafe_allow_html=True)
 
 # App Header
-st.markdown('<div class="main-header">INTRADAY OPTION & BREAKOUT SCANNER</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-header">⚡ INTRADAY OPTION & BREAKOUT SCANNER ⚡</div>', unsafe_allow_html=True)
 st.markdown('<div class="sub-header">Anticipation + Trigger Strategy: Real-Time VWAP + 9 EMA + Supertrend (10, 1.2)</div>', unsafe_allow_html=True)
 
 
@@ -839,7 +489,7 @@ if "code" in st.query_params and _upstox_key and _upstox_secret:
         st.rerun()
 
 # Sidebar Configuration
-with st.sidebar.expander("Upstox Data Feed", icon=":material/lock:", expanded=not _upstox.is_configured()):
+with st.sidebar.expander("🔐 Upstox Data Feed", expanded=not _upstox.is_configured()):
     if _upstox.is_configured():
         st.success("Connected to Upstox API")
         if st.button("Disconnect Upstox", use_container_width=True):
@@ -853,7 +503,7 @@ with st.sidebar.expander("Upstox Data Feed", icon=":material/lock:", expanded=no
             _upstox_secret = st.text_input("Upstox API Secret", value=_upstox_secret, type="password", key="upstox_api_secret_input")
         if _upstox_key and _upstox_secret:
             _login_url = _upstox.get_login_url(_upstox_key, _upstox_redirect)
-            st.link_button("Login with Upstox", _login_url, icon=":material/key:", use_container_width=True)
+            st.link_button("🔑 Login with Upstox", _login_url, use_container_width=True)
         else:
             st.caption("Enter API Key & Secret above (or in Streamlit Secrets) to enable 1-click login.")
         _manual_tok = st.text_input("Or paste Access Token", type="password", key="upstox_manual_tok")
@@ -861,203 +511,202 @@ with st.sidebar.expander("Upstox Data Feed", icon=":material/lock:", expanded=no
             os.environ["UPSTOX_ACCESS_TOKEN"] = _manual_tok.strip()
             st.rerun()
 
-st.sidebar.markdown("#### :blue[:material/tune:] Scanner Settings")
+st.sidebar.markdown("### ⚙️ Scanner Settings")
 
-with st.sidebar:
-    # ── AI Settings ───────────────────────────────────────────────────────────
-    with st.container(border=True):
-        st.markdown(":blue[:material/neurology:] **AI Settings (Groq)**")
-        groq_key_input = st.text_input(
-            "Groq API Key",
-            value=st.session_state.groq_api_key,
-            type="password",
-            help="Get a free key at console.groq.com"
-        )
-        if groq_key_input:
-            st.session_state.groq_api_key = groq_key_input
-            os.environ["GROQ_API_KEY"] = groq_key_input
+# ── AI Settings ───────────────────────────────────────────────────────────────
+st.sidebar.markdown("### 🤖 AI Settings (Groq)")
+groq_key_input = st.sidebar.text_input(
+    "Groq API Key",
+    value=st.session_state.groq_api_key,
+    type="password",
+    help="Get a free key at console.groq.com"
+)
+if groq_key_input:
+    st.session_state.groq_api_key = groq_key_input
+    os.environ["GROQ_API_KEY"] = groq_key_input
 
-        ai_enabled = st.checkbox(
-            "Enable AI Analysis",
-            value=bool(st.session_state.groq_api_key),
-            help="Score each signal with Groq AI (0–100 confidence) and filter by news sentiment."
-        )
-        if ai_enabled and not st.session_state.groq_api_key:
-            st.warning("⚠️ Enter a Groq API key above to enable AI.")
-            ai_enabled = False
+ai_enabled = st.sidebar.checkbox(
+    "🧠 Enable AI Analysis",
+    value=bool(st.session_state.groq_api_key),
+    help="Score each signal with Groq AI (0–100 confidence) and filter by news sentiment."
+)
+if ai_enabled and not st.session_state.groq_api_key:
+    st.sidebar.warning("⚠️ Enter a Groq API key above to enable AI.")
+    ai_enabled = False
 
-        min_ai_score = st.slider(
-            "Min AI Confidence Score",
-            min_value=0, max_value=100, value=50, step=5,
-            disabled=not ai_enabled,
-            help="Only show signals with AI score ≥ this value."
-        ) if ai_enabled else 0
+min_ai_score = st.sidebar.slider(
+    "Min AI Confidence Score",
+    min_value=0, max_value=100, value=50, step=5,
+    disabled=not ai_enabled,
+    help="Only show signals with AI score ≥ this value."
+) if ai_enabled else 0
 
-        block_negative_news = st.checkbox(
-            "Block Negative-News Signals",
-            value=True,
-            disabled=not ai_enabled,
-            help="Suppress signals where Groq detects strongly negative news."
-        ) if ai_enabled else False
+block_negative_news = st.sidebar.checkbox(
+    "🚫 Block Negative-News Signals",
+    value=True,
+    disabled=not ai_enabled,
+    help="Suppress signals where Groq detects strongly negative news."
+) if ai_enabled else False
 
-with st.sidebar:
-    with st.container(border=True):
-        # 1. Ticker Source Selection
-        ticker_source = st.selectbox(
-            "Select Ticker List",
-            options=["Nifty & Sensex Options", "Nifty 50", "Bank Nifty", "High Beta / Options Active", "All NSE Stocks", "Custom List"],
-            index=0
-        )
+st.sidebar.markdown("---")
 
-        if ticker_source == "Nifty & Sensex Options":
-            ns_map = {"NIFTY (^NSEI)": "^NSEI", "SENSEX (^BSESN)": "^BSESN"}
-            ns_selected = st.multiselect(
-                "Select Index for VWAP + ORB (5m)",
-                options=list(ns_map.keys()),
-                default=list(ns_map.keys())
-            )
-            tickers = [ns_map[k] for k in ns_selected] or ["^NSEI", "^BSESN"]
-            st.caption("Strategy: 5-min VWAP + ORB (9:15–9:30) & PDH/PDL Break-Retest (ATM Options)")
-        elif ticker_source == "Custom List":
-            custom_input = st.text_area(
-                "Enter Tickers (comma-separated)",
-                value="RELIANCE, HDFCBANK, TATAMOTORS, SBIN"
-            )
-            tickers = [t.strip().upper() for t in custom_input.split(",") if t.strip()]
-            # Add NSE suffix if missing
-            tickers = [t + ".NS" if not t.endswith(".NS") and "." not in t else t for t in tickers]
-        elif ticker_source == "All NSE Stocks":
-            try:
-                equity_df = load_equity_data()
-                if not equity_df.empty:
-                    tickers = [f"{sym}.NS" for sym in equity_df['SYMBOL'].tolist()]
-                else:
-                    tickers = ALL_CATEGORIES["Nifty 50"] # Fallback
-                    st.error("Could not load NSE database. Defaulting to Nifty 50.")
-            except Exception as e:
-                tickers = ALL_CATEGORIES["Nifty 50"] # Fallback
-                st.error(f"Error loading NSE database: {e}")
+# 1. Ticker Source Selection
+ticker_source = st.sidebar.selectbox(
+    "Select Ticker List",
+    options=["Nifty & Sensex Options", "Nifty 50", "Bank Nifty", "High Beta / Options Active", "All NSE Stocks", "Custom List"],
+    index=0
+)
+
+if ticker_source == "Nifty & Sensex Options":
+    ns_map = {"NIFTY (^NSEI)": "^NSEI", "SENSEX (^BSESN)": "^BSESN"}
+    ns_selected = st.sidebar.multiselect(
+        "Select Index for VWAP + ORB (5m)",
+        options=list(ns_map.keys()),
+        default=list(ns_map.keys())
+    )
+    tickers = [ns_map[k] for k in ns_selected] or ["^NSEI", "^BSESN"]
+    st.sidebar.caption("📌 Strategy: 5-min VWAP + ORB (9:15–9:30) & PDH/PDL Break-Retest (ATM Options)")
+elif ticker_source == "Custom List":
+    custom_input = st.sidebar.text_area(
+        "Enter Tickers (comma-separated)",
+        value="RELIANCE, HDFCBANK, TATAMOTORS, SBIN"
+    )
+    tickers = [t.strip().upper() for t in custom_input.split(",") if t.strip()]
+    # Add NSE suffix if missing
+    tickers = [t + ".NS" if not t.endswith(".NS") and "." not in t else t for t in tickers]
+elif ticker_source == "All NSE Stocks":
+    try:
+        equity_df = load_equity_data()
+        if not equity_df.empty:
+            tickers = [f"{sym}.NS" for sym in equity_df['SYMBOL'].tolist()]
         else:
-            tickers = ALL_CATEGORIES[ticker_source]
+            tickers = ALL_CATEGORIES["Nifty 50"] # Fallback
+            st.sidebar.error("Could not load NSE database. Defaulting to Nifty 50.")
+    except Exception as e:
+        tickers = ALL_CATEGORIES["Nifty 50"] # Fallback
+        st.sidebar.error(f"Error loading NSE database: {e}")
+else:
+    tickers = ALL_CATEGORIES[ticker_source]
 
-        # 2. Timeframe Selection
-        timeframe_label = st.radio(
-            "Select Timeframe",
-            options=["2-Minute (Ultra-Fast)", "5-Minute (Recommended)"],
-            index=1
+# 2. Timeframe Selection
+timeframe_label = st.sidebar.radio(
+    "Select Timeframe",
+    options=["2-Minute (Ultra-Fast)", "5-Minute (Recommended)"],
+    index=1
+)
+timeframe = "2m" if "2" in timeframe_label else "5m"
+
+# 3. Setup parameters
+st.sidebar.markdown("---")
+st.sidebar.markdown("### 🎯 Criteria Thresholds")
+vol_mult = st.sidebar.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=1.5, step=0.1)
+st_mult = st.sidebar.slider("Supertrend Multiplier", min_value=1.0, max_value=3.0, value=1.2, step=0.1)
+
+# Add Supertrend Flip Lookback slider
+st_lookback = st.sidebar.slider(
+    "Supertrend Flip Lookback (candles)",
+    min_value=0,
+    max_value=20,
+    value=0,
+    help="0 means Supertrend is ALREADY Bullish/Bearish (Trend State Filter). >0 checks for fresh flip within N candles."
+)
+
+# Add Volume Bypass checkbox (highly useful off-market)
+ignore_vol = st.sidebar.checkbox(
+    "Bypass Volume Filter",
+    value=False,
+    help="Useful for off-market testing or when trading volume is dry."
+)
+
+rr_ratio = st.sidebar.selectbox("Risk-to-Reward Ratio Target", options=["1:1.5", "1:2.0", "1:2.5"], index=0)
+rr_factor = 1.5 if "1.5" in rr_ratio else (2.0 if "2.0" in rr_ratio else 2.5)
+
+# Refresh Mode & Notifications
+st.sidebar.markdown("---")
+st.sidebar.markdown("### 🔄 Auto-Refresh Settings")
+auto_refresh = st.sidebar.checkbox("🔄 Enable Auto-Refresh", value=False)
+
+_in_market = _is_market_hours()
+refresh_seconds_map = {
+    "1 min":  60,
+    "2 min":  120,
+    "5 min":  300,
+    "10 min": 600,
+}
+
+if auto_refresh:
+    if _in_market:
+        # Show the real selectbox during market hours
+        refresh_choice = st.sidebar.selectbox(
+            "Auto-Refresh Interval",
+            options=["1 min", "2 min", "5 min", "10 min"],
+            index=list(refresh_seconds_map.keys()).index(
+                st.session_state.saved_refresh_choice
+                if st.session_state.saved_refresh_choice in refresh_seconds_map
+                else "1 min"
+            ),
+            help="Select auto-refresh interval during market hours."
         )
-        timeframe = "2m" if "2" in timeframe_label else "5m"
-
-with st.sidebar:
-    # 3. Setup parameters
-    with st.container(border=True):
-        st.markdown(":blue[:material/track_changes:] **Criteria Thresholds**")
-        vol_mult = st.slider("Volume Breakout Multiplier", min_value=1.0, max_value=4.0, value=1.5, step=0.1)
-        st_mult = st.slider("Supertrend Multiplier", min_value=1.0, max_value=3.0, value=1.2, step=0.1)
-
-        # Add Supertrend Flip Lookback slider
-        st_lookback = st.slider(
-            "Supertrend Flip Lookback (candles)",
-            min_value=0,
-            max_value=20,
-            value=0,
-            help="0 means Supertrend is ALREADY Bullish/Bearish (Trend State Filter). >0 checks for fresh flip within N candles."
+        # Persist user's choice whenever they change it
+        if refresh_choice != st.session_state.saved_refresh_choice:
+            st.session_state.saved_refresh_choice = refresh_choice
+        refresh_interval = refresh_seconds_map[refresh_choice]
+    else:
+        # Outside market hours — lock at 1 hour, show saved preference greyed out
+        refresh_choice = st.session_state.saved_refresh_choice  # restore label
+        refresh_interval = 3600  # 1 hour
+        st.sidebar.selectbox(
+            "Auto-Refresh Interval",
+            options=["1 min", "2 min", "5 min", "10 min"],
+            index=list(refresh_seconds_map.keys()).index(
+                st.session_state.saved_refresh_choice
+                if st.session_state.saved_refresh_choice in refresh_seconds_map
+                else "1 min"
+            ),
+            disabled=True,
+            help="Locked outside market hours. Resumes at market open (08:45 IST)."
         )
+else:
+    # Auto-refresh disabled — still read preference for display
+    refresh_choice = st.session_state.saved_refresh_choice
+    refresh_interval = refresh_seconds_map.get(refresh_choice, 60)
 
-        # Add Volume Bypass checkbox (highly useful off-market)
-        ignore_vol = st.checkbox(
-            "Bypass Volume Filter",
-            value=False,
-            help="Useful for off-market testing or when trading volume is dry."
+st.sidebar.markdown("---")
+st.sidebar.markdown("### 🔔 Setup Notification Triggers")
+enable_sound_alert = st.sidebar.checkbox("🔊 Audio Sound Alert", value=True, help="Play multi-tone chime alert when a setup is found.")
+enable_desktop_alert = st.sidebar.checkbox("💻 Desktop Browser Popup", value=True, help="Trigger browser desktop popup notification when a setup is found.")
+
+enable_telegram = st.sidebar.checkbox(
+    "📱 Telegram Push Alerts (iOS / Android)",
+    value=bool(st.session_state.telegram_bot_token and st.session_state.telegram_chat_id),
+    help="Send instant push notifications to your mobile phone via Telegram Bot when setups fire."
+)
+
+if enable_telegram:
+    with st.sidebar.expander("📱 Telegram Bot Config", expanded=not (st.session_state.telegram_bot_token and st.session_state.telegram_chat_id)):
+        st.markdown(
+            "**Quick Setup:**\n"
+            "1. Search `@BotFather` on Telegram → `/newbot` to get your **Bot Token**.\n"
+            "2. Search `@userinfobot` on Telegram to get your numeric **Chat ID**."
         )
+        t_token = st.text_input("Bot Token", value=st.session_state.telegram_bot_token, type="password", help="e.g. 123456789:ABCdefGhIJKlmNo")
+        t_chat  = st.text_input("Chat ID", value=st.session_state.telegram_chat_id, help="e.g. 987654321")
+        if t_token != st.session_state.telegram_bot_token:
+            st.session_state.telegram_bot_token = t_token.strip()
+        if t_chat != st.session_state.telegram_chat_id:
+            st.session_state.telegram_chat_id = t_chat.strip()
 
-        rr_ratio = st.selectbox("Risk-to-Reward Ratio Target", options=["1:1.5", "1:2.0", "1:2.5"], index=0)
-        rr_factor = 1.5 if "1.5" in rr_ratio else (2.0 if "2.0" in rr_ratio else 2.5)
+if st.sidebar.button("🧪 Test Sound & Notifications", help="Click to test audio sound chime, browser desktop popup, and Telegram alert"):
+    st.session_state.trigger_test_alert = True
 
-    # Refresh Mode & Notifications
-    with st.container(border=True):
-        st.markdown(":blue[:material/autorenew:] **Auto-Refresh Settings**")
-        auto_refresh = st.checkbox("Enable Auto-Refresh", value=False)
-
-        _in_market = _is_market_hours()
-        refresh_seconds_map = {
-            "1 min":  60,
-            "2 min":  120,
-            "5 min":  300,
-            "10 min": 600,
-        }
-
-        if auto_refresh:
-            if _in_market:
-                # Show the real selectbox during market hours
-                refresh_choice = st.selectbox(
-                    "Auto-Refresh Interval",
-                    options=["1 min", "2 min", "5 min", "10 min"],
-                    index=list(refresh_seconds_map.keys()).index(
-                        st.session_state.saved_refresh_choice
-                        if st.session_state.saved_refresh_choice in refresh_seconds_map
-                        else "1 min"
-                    ),
-                    help="Select auto-refresh interval during market hours."
-                )
-                # Persist user's choice whenever they change it
-                if refresh_choice != st.session_state.saved_refresh_choice:
-                    st.session_state.saved_refresh_choice = refresh_choice
-                refresh_interval = refresh_seconds_map[refresh_choice]
-            else:
-                # Outside market hours — lock at 1 hour, show saved preference greyed out
-                refresh_choice = st.session_state.saved_refresh_choice  # restore label
-                refresh_interval = 3600  # 1 hour
-                st.selectbox(
-                    "Auto-Refresh Interval",
-                    options=["1 min", "2 min", "5 min", "10 min"],
-                    index=list(refresh_seconds_map.keys()).index(
-                        st.session_state.saved_refresh_choice
-                        if st.session_state.saved_refresh_choice in refresh_seconds_map
-                        else "1 min"
-                    ),
-                    disabled=True,
-                    help="Locked outside market hours. Resumes at market open (08:45 IST)."
-                )
-        else:
-            # Auto-refresh disabled — still read preference for display
-            refresh_choice = st.session_state.saved_refresh_choice
-            refresh_interval = refresh_seconds_map.get(refresh_choice, 60)
-
-    with st.container(border=True):
-        st.markdown(":orange[:material/notifications_active:] **Setup Notification Triggers**")
-        enable_sound_alert = st.checkbox("Audio Sound Alert", value=True, help="Play multi-tone chime alert when a setup is found.")
-        enable_desktop_alert = st.checkbox("Desktop Browser Popup", value=True, help="Trigger browser desktop popup notification when a setup is found.")
-
-        enable_telegram = st.checkbox(
-            "Telegram Push Alerts (iOS / Android)",
-            value=bool(st.session_state.telegram_bot_token and st.session_state.telegram_chat_id),
-            help="Send instant push notifications to your mobile phone via Telegram Bot when setups fire."
-        )
-
-        if enable_telegram:
-            with st.expander("Telegram Bot Config", expanded=not (st.session_state.telegram_bot_token and st.session_state.telegram_chat_id)):
-                st.markdown(
-                    "**Quick Setup:**\n"
-                    "1. Search `@BotFather` on Telegram → `/newbot` to get your **Bot Token**.\n"
-                    "2. Search `@userinfobot` on Telegram to get your numeric **Chat ID**."
-                )
-                t_token = st.text_input("Bot Token", value=st.session_state.telegram_bot_token, type="password", help="e.g. 123456789:ABCdefGhIJKlmNo")
-                t_chat  = st.text_input("Chat ID", value=st.session_state.telegram_chat_id, help="e.g. 987654321")
-                if t_token != st.session_state.telegram_bot_token:
-                    st.session_state.telegram_bot_token = t_token.strip()
-                if t_chat != st.session_state.telegram_chat_id:
-                    st.session_state.telegram_chat_id = t_chat.strip()
-
-        if st.button("Test Sound & Notifications", icon=":material/science:", help="Click to test audio sound chime, browser desktop popup, and Telegram alert"):
-            st.session_state.trigger_test_alert = True
+st.sidebar.markdown("---")
 
 # Main Scan Trigger Button
 col_btn1, col_btn2 = st.sidebar.columns(2)
 with col_btn1:
-    scan_clicked = st.button("Scan Now", icon=":material/search:", width='stretch')
+    scan_clicked = st.button("🔍 Scan Now", width='stretch')
 with col_btn2:
-    clear_clicked = st.button("Clear Logs", icon=":material/cleaning_services:", width='stretch')
+    clear_clicked = st.button("🧹 Clear Logs", width='stretch')
 
 if clear_clicked:
     st.session_state.scan_results = []
@@ -1426,12 +1075,7 @@ if st.session_state.get('notify_signals'):
 
 # ── Layout Tabs ────────────────────────────────────────────────────────────────
 
-tab1, tab2, tab3, tab4 = st.tabs([
-    ":material/local_fire_department: Active Signals & Charts",
-    ":material/list_alt: All Scanned Tickers",
-    ":material/database: Saved Recommendations DB",
-    ":material/candlestick_chart: Signal Backtester",
-])
+tab1, tab2, tab3, tab4 = st.tabs(["🔥 Active Signals & Charts", "📋 All Scanned Tickers", "💾 Saved Recommendations DB", "📊 Signal Backtester"])
 
 # TAB 1: Active Signals
 with tab1:
@@ -1537,12 +1181,12 @@ with tab1:
             st.markdown(html_content, unsafe_allow_html=True)
 
             # ── Inline Interactive Breakout Chart ───────────────────────────────
-            with st.expander(f"View Chart & 1-Hour Projection — {symbol}", icon=":material/candlestick_chart:", expanded=False):
+            with st.expander(f"📈 View Chart & 1-Hour Projection — {symbol}", expanded=False):
                 render_breakout_chart(signal)
 
             # ── AI Detail Expander ──────────────────────────────────────────────
             if ai_score_data or ai_news_data:
-                with st.expander(f"AI Analysis — {symbol}", icon=":material/neurology:", expanded=False):
+                with st.expander(f"🤖 AI Analysis — {symbol}", expanded=False):
                     col_ai1, col_ai2 = st.columns(2)
                     if ai_score_data:
                         with col_ai1:
@@ -1569,7 +1213,7 @@ with tab1:
 
 # TAB 2: All Scanned Tickers
 with tab2:
-    st.markdown("### :blue[:material/assignment:] Current Scan Log & Metrics")
+    st.markdown("### 📋 Current Scan Log & Metrics")
     st.write("Below is the list of all checked tickers with their live metrics for the current session.")
     
     if st.session_state.last_scan_time == "Never":
@@ -1585,39 +1229,7 @@ with tab2:
                     df_log["PCR"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("pcr"))
                     df_log["Max CE OI"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("max_ce_strike"))
                     df_log["Max PE OI"] = df_log[_sym_col].map(lambda s: _oi_cache.get(s, {}).get("max_pe_strike"))
-            _th2 = "".join(f'<th style="padding:12px 14px;font-size:11px;font-weight:600;color:#BCC9CD;text-transform:uppercase;letter-spacing:0.3px;text-align:{"right" if any(k in c for k in ("Price","VWAP","EMA","Vol","PCR","OI")) else "left"};">{c}</th>' for c in df_log.columns)
-            _rows2 = []
-            for _, _r in df_log.iterrows():
-                _dir_v = str(_r.get("Direction", "")).upper()
-                _row_bg = "rgba(15,36,25,0.6)" if _dir_v == "LONG" else "rgba(38,18,23,0.6)" if _dir_v == "SHORT" else "transparent"
-                _tds2 = []
-                for _col in df_log.columns:
-                    _val = _r[_col]
-                    if _col == "Direction":
-                        if _dir_v in ("LONG", "SHORT"):
-                            _bg = "#00B954" if _dir_v == "LONG" else "#FF7F8B"
-                            _fg = "#004119" if _dir_v == "LONG" else "#7D0023"
-                            _tds2.append(f'<td style="padding:11px 14px;"><span style="background:{_bg};color:{_fg};padding:2px 10px;border-radius:9999px;font-size:11px;font-weight:700;">{_val}</span></td>')
-                        else:
-                            _tds2.append(f'<td style="padding:11px 14px;font-size:13px;color:#869397;">{_val}</td>')
-                    elif _col == "Setup Triggered":
-                        _is_yes = str(_val).strip().lower() in ("yes", "true", "✅ yes")
-                        _bg = "#00B954" if _is_yes else "#303638"
-                        _fg = "#004119" if _is_yes else "#BCC9CD"
-                        _lbl = "Yes" if _is_yes else "No"
-                        _tds2.append(f'<td style="padding:11px 14px;"><span style="background:{_bg};color:{_fg};padding:2px 10px;border-radius:9999px;font-size:11px;font-weight:600;">{_lbl}</span></td>')
-                    elif _col == "Vol Ratio":
-                        _tds2.append(f'<td style="padding:11px 14px;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#F59E0B;text-align:right;font-variant-numeric:tabular-nums;">{_val}</td>')
-                    elif _col == "AI Score":
-                        _has_ai = str(_val).strip() not in ("", "None", "nan", "—", "-")
-                        _c = "#F59E0B" if _has_ai else "#869397"
-                        _tds2.append(f'<td style="padding:11px 14px;font-family:\'Source Code Pro\',monospace;font-size:12px;color:{_c};">{_val if _has_ai else "—"}</td>')
-                    elif any(k in _col for k in ("Price", "VWAP", "EMA", "PCR", "OI")):
-                        _tds2.append(f'<td style="padding:11px 14px;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#DEE3E6;text-align:right;font-variant-numeric:tabular-nums;">{_val}</td>')
-                    else:
-                        _tds2.append(f'<td style="padding:11px 14px;font-size:13px;font-weight:600;color:#DEE3E6;">{_val}</td>')
-                _rows2.append(f'<tr style="background:{_row_bg};border-top:1px solid rgba(61,73,76,0.5);">{"".join(_tds2)}</tr>')
-            st.markdown(f'<div style="overflow-x:auto;border-radius:16px;background:#1B2122;border:1px solid #3D494C;"><table style="width:100%;border-collapse:collapse;text-align:left;"><thead style="background:#252B2D;border-bottom:1px solid #3D494C;"><tr>{_th2}</tr></thead><tbody>{"".join(_rows2)}</tbody></table></div>', unsafe_allow_html=True)
+            st.dataframe(df_log, width='stretch')
         else:
             st.warning("No data retrieved for scanned tickers.")
 
@@ -1628,7 +1240,7 @@ with tab3:
     active_backend = db_stats.get('backend', 'Local SQLite')
 
     st.markdown(
-        f"### :blue[:material/save:] Saved Breakout Recommendations Database "
+        f"### 💾 Saved Breakout Recommendations Database "
         f"<span style='font-size:0.85rem;padding:3px 10px;border-radius:15px;background:rgba(41,182,246,0.15);border:1px solid #29b6f6;color:#29b6f6;font-weight:600;'>"
         f"⚡ Active Backend: {active_backend}</span>",
         unsafe_allow_html=True
@@ -1655,7 +1267,7 @@ with tab3:
         st.metric("Recorded Trading Days", f"{db_stats['distinct_dates_count']} day(s)")
 
     st.markdown("---")
-    st.markdown("#### :blue[:material/filter_alt:] Filter Recommendations by Date & Criteria")
+    st.markdown("#### 🔍 Filter Recommendations by Date & Criteria")
 
     f_col1, f_col2, f_col3, f_col4 = st.columns([2, 2, 2, 2])
     
@@ -1750,63 +1362,26 @@ with tab3:
         view_df = df_recs[display_cols].rename(columns=rename_map)
         if "AI Score" in view_df.columns:
             view_df["AI Score"] = view_df["AI Score"].astype(str)
-
-        # Render styled HTML table matching PulseTrade design
-        def _fmt_2dp(v, suffix=""):
-            try:
-                if str(v).strip() in ("", "None", "nan", "N/A", "-"):
-                    return "—"
-                return f"{float(str(v).replace('₹','').replace('x','').replace(',','')):.2f}{suffix}"
-            except Exception:
-                return str(v)
-
-        _th_html = "".join(f'<th style="padding:12px 16px;font-size:11px;font-weight:600;color:#BCC9CD;text-transform:uppercase;letter-spacing:0.3px;white-space:nowrap;text-align:{"right" if any(k in c for k in ("Price","Loss","Target","Vol","Days","PCR","OI")) else "left"};">{c}</th>' for c in view_df.columns)
-        _rows_html = []
-        for _, _r in view_df.iterrows():
-            _tds = []
-            for _col in view_df.columns:
-                _val = _r[_col]
-                if _col == "Direction":
-                    _is_l = str(_val).upper() == "LONG"
-                    _bg = "#00B954" if _is_l else "#FF7F8B"
-                    _fg = "#004119" if _is_l else "#7D0023"
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;"><span style="background:{_bg};color:{_fg};padding:2px 10px;border-radius:9999px;font-size:11px;font-weight:700;">{_val}</span></td>')
-                elif _col == "Stop Loss (₹)":
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#FF7F8B;text-align:right;font-variant-numeric:tabular-nums;">{_fmt_2dp(_val)}</td>')
-                elif _col == "Target (₹)":
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#4AE176;text-align:right;font-variant-numeric:tabular-nums;">{_fmt_2dp(_val)}</td>')
-                elif _col == "Vol Ratio":
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#F59E0B;text-align:right;font-variant-numeric:tabular-nums;">{_fmt_2dp(_val, "x")}</td>')
-                elif _col == "Price (₹)":
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#DEE3E6;text-align:right;font-variant-numeric:tabular-nums;">{_fmt_2dp(_val)}</td>')
-                elif any(k in _col for k in ("Days", "PCR", "OI")):
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:13px;color:#DEE3E6;text-align:right;font-variant-numeric:tabular-nums;">{_val}</td>')
-                elif _col == "Timestamp (IST)":
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-family:\'Source Code Pro\',monospace;font-size:12px;color:#BCC9CD;font-variant-numeric:tabular-nums;">{_val}</td>')
-                else:
-                    _tds.append(f'<td style="padding:12px 16px;white-space:nowrap;font-size:13px;font-weight:600;color:#DEE3E6;">{_val}</td>')
-            _rows_html.append(f'<tr style="border-top:1px solid rgba(61,73,76,0.5);">{"".join(_tds)}</tr>')
-        st.markdown(f'<div style="overflow-x:auto;border-radius:16px;background:#1B2122;border:1px solid #3D494C;"><table style="width:100%;border-collapse:collapse;text-align:left;"><thead style="background:#252B2D;border-bottom:1px solid #3D494C;"><tr>{_th_html}</tr></thead><tbody>{"".join(_rows_html)}</tbody></table></div>', unsafe_allow_html=True)
+        st.dataframe(view_df, width='stretch')
 
         # CSV Export and Clear All Row
         col_exp, col_clr = st.columns([3, 1])
         with col_exp:
             csv_data = df_recs.to_csv(index=False).encode('utf-8')
             st.download_button(
-                label="Export Filtered Recommendations (CSV)",
-                icon=":material/download:",
+                label="📥 Export Filtered Recommendations (CSV)",
                 data=csv_data,
                 file_name=f"options_recommendations_{get_ist_now().strftime('%Y%m%d_%H%M%S')}.csv",
                 mime="text/csv"
             )
         with col_clr:
-            if st.button("Clear All DB Records", icon=":material/delete_sweep:"):
+            if st.button("🗑️ Clear All DB Records"):
                 c_num = clear_all_recommendations()
                 st.success(f"Cleared {c_num} recommendation(s) from database.")
                 st.rerun()
 
         # Recommendation Details Expander
-        st.markdown("#### :blue[:material/manage_search:] Detailed Recommendation Cards & Actions")
+        st.markdown("#### 🔍 Detailed Recommendation Cards & Actions")
         for rec in db_recs:
             rec_id = rec.get('id', '')
             sym = rec.get('symbol', '')
@@ -1816,8 +1391,8 @@ with tab3:
             ai_gr = rec.get('ai_grade')
             badge_color = "#28a745" if dir_str == "LONG" else "#dc3545"
             
-            exp_label = f"#{rec_id} · {sym} | {dir_str} Breakout | Price: ₹{rec['current_price']:.2f} | Time: {ts} | AI Score: {ai_sc if ai_sc else 'N/A'}"
-            with st.expander(exp_label, icon=":material/push_pin:"):
+            exp_label = f"📌 #{rec_id} · {sym} | {dir_str} Breakout | Price: ₹{rec['current_price']:.2f} | Time: {ts} | AI Score: {ai_sc if ai_sc else 'N/A'}"
+            with st.expander(exp_label):
                 c1, c2, c3 = st.columns(3)
                 with c1:
                     st.markdown(f"**Symbol:** `{sym}`")
