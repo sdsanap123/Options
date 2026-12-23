@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from utils.upstox_client import _get_session, fetch_intraday_upstox, get_instrument_key, is_configured
+from utils.upstox_client import _candles_to_df, _get_session, fetch_intraday_upstox, get_instrument_key, is_configured
 
 
 def _to_ist_naive(values):
@@ -166,8 +166,88 @@ def fetch_upstox_oi(symbol: str) -> dict:
         return {}
 
 
+def find_option_contract(symbol: str, signal_date, entry_price: float, direction: str, moneyness: str = "ATM") -> dict:
+    """Pick nearest unexpired CE/PE contract (expiry >= signal_date) at ATM or 1-step ITM."""
+    token = os.getenv("UPSTOX_ACCESS_TOKEN", "").strip()
+    ikey = get_instrument_key(symbol)
+    if not token or not ikey:
+        return {}
+    try:
+        cache = st.session_state.setdefault("_opt_contracts_cache", {})
+        if ikey not in cache:
+            headers = {"Authorization": f"Bearer {token}", "Accept": "application/json"}
+            r = _get_session().get("https://api.upstox.com/v2/option/contract", params={"instrument_key": ikey}, headers=headers, timeout=8)
+            cache[ikey] = r.json().get("data", []) if r.status_code == 200 else []
+        contracts = cache[ikey]
+        opt_type = "CE" if direction == "LONG" else "PE"
+        sig_str = pd.to_datetime(signal_date).strftime("%Y-%m-%d")
+        expiries = sorted({c.get("expiry") for c in contracts if c.get("expiry") and c["expiry"] >= sig_str})
+        if not expiries:
+            return {}
+        expiry = expiries[0]
+        cands = [c for c in contracts if c.get("expiry") == expiry and c.get("instrument_type") == opt_type and c.get("strike_price") is not None]
+        if not cands:
+            return {}
+        if moneyness == "ITM":
+            pool = [c for c in cands if (c["strike_price"] <= entry_price if opt_type == "CE" else c["strike_price"] >= entry_price)]
+            chosen = max(pool, key=lambda c: c["strike_price"]) if (pool and opt_type == "CE") else (min(pool, key=lambda c: c["strike_price"]) if pool else min(cands, key=lambda c: abs(c["strike_price"] - entry_price)))
+        else:
+            chosen = min(cands, key=lambda c: abs(c["strike_price"] - entry_price))
+        return {
+            "instrument_key": chosen.get("instrument_key"),
+            "trading_symbol": chosen.get("trading_symbol"),
+            "strike": chosen.get("strike_price"),
+            "expiry": expiry,
+        }
+    except Exception:
+        return {}
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def fetch_option_ohlc(instrument_key: str, interval: str = "5m", period: str = "10d") -> pd.DataFrame:
+    """Fetch intraday OHLC for an active Upstox option instrument_key."""
+    token = os.getenv("UPSTOX_ACCESS_TOKEN", "").strip()
+    if not token or not instrument_key:
+        return pd.DataFrame()
+    headers = {"Accept": "application/json", "Authorization": f"Bearer {token}"}
+    api_interval = "30minute" if interval == "30m" else "1minute"
+    days = int(period.replace("d", "")) if period.endswith("d") and period[:-1].isdigit() else 10
+    to_date = datetime.now().strftime("%Y-%m-%d")
+    from_date = (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%d")
+    frames = []
+    session = _get_session()
+    try:
+        r_hist = session.get(f"https://api.upstox.com/v2/historical-candle/{instrument_key}/{api_interval}/{to_date}/{from_date}", headers=headers, timeout=10)
+        if r_hist.status_code == 200:
+            c = r_hist.json().get("data", {}).get("candles", [])
+            if c:
+                frames.append(_candles_to_df(c))
+        r_intra = session.get(f"https://api.upstox.com/v2/historical-candle/intraday/{instrument_key}/{api_interval}", headers=headers, timeout=10)
+        if r_intra.status_code == 200:
+            c = r_intra.json().get("data", {}).get("candles", [])
+            if c:
+                frames.append(_candles_to_df(c))
+        if not frames:
+            return pd.DataFrame()
+        df = pd.concat(frames)
+        df = df[~df.index.duplicated(keep="last")].sort_index()
+        rule = {"5m": "5min", "15m": "15min", "1h": "1h", "1d": "1D"}.get(interval)
+        if rule:
+            df = df.resample(rule).agg({"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum"}).dropna()
+        return df
+    except Exception:
+        return pd.DataFrame()
+
+
 # --- 3. Backtest Engine ---
-def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int = 1, check_next_day_10am: bool = False) -> pd.DataFrame:
+def backtest_signals(
+    df: pd.DataFrame,
+    interval: str = "5m",
+    lookahead_days: int = 1,
+    check_next_day_10am: bool = False,
+    run_options: bool = False,
+    opt_moneyness: str = "ATM",
+) -> pd.DataFrame:
     results = []
     progress = st.progress(0)
     total = len(df)
@@ -178,9 +258,9 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
         ohlc = fetch_ohlc(row["symbol"], interval=interval, period=f"{days_span}d")
 
         outcome, exit_price, pnl_pct, r_mult = "NO_DATA", None, 0.0, 0.0
+        sl_ts, end_ts = None, ts + timedelta(days=lookahead_days)
         if not ohlc.empty:
             ohlc.index = _to_ist_naive(ohlc.index)
-            end_ts = ts + timedelta(days=lookahead_days)
             if check_next_day_10am and ts.hour >= 14 and (ts.hour > 14 or ts.minute >= 30):
                 end_ts = (ts + timedelta(days=1)).replace(hour=10, minute=0, second=0)
             bars = ohlc[(ohlc.index >= ts) & (ohlc.index <= end_ts)]
@@ -188,33 +268,64 @@ def backtest_signals(df: pd.DataFrame, interval: str = "5m", lookahead_days: int
                 bars = ohlc[ohlc.index >= ts]
             entry, sl, target = row["entry"], row["sl"], row["target"]
             risk = abs(entry - sl) or (entry * 0.005)
-            outcome = "OPEN"
-            for _, bar in bars.iterrows():
-                hi, lo = float(bar["High"]), float(bar["Low"])
-                if row["direction"] == "LONG":
-                    if lo <= sl:
-                        outcome, exit_price = "LOSS", sl
-                        break
-                    if hi >= target:
-                        outcome, exit_price = "WIN", target
-                        break
-                else:
-                    if hi >= sl:
-                        outcome, exit_price = "LOSS", sl
-                        break
-                    if lo <= target:
-                        outcome, exit_price = "WIN", target
-                        break
-            if outcome == "OPEN" and bars.empty:
+            if bars.empty:
                 outcome = "NO_DATA"
             else:
-                if outcome == "OPEN":
-                    exit_price = float(bars.iloc[-1]["Close"])
-                sign = 1 if row["direction"] == "LONG" else -1
+                is_long = row["direction"] == "LONG"
+                sign = 1 if is_long else -1
+                outcome = "OPEN"
+                for bar_ts, bar in bars.iterrows():
+                    hi, lo = float(bar["High"]), float(bar["Low"])
+                    if is_long:
+                        if lo <= sl:
+                            outcome, exit_price, sl_ts = "LOSS", sl, bar_ts
+                            break
+                        if hi >= target:
+                            outcome = "WIN"
+                            break
+                    else:
+                        if hi >= sl:
+                            outcome, exit_price, sl_ts = "LOSS", sl, bar_ts
+                            break
+                        if lo <= target:
+                            outcome = "WIN"
+                            break
+                if outcome != "LOSS":
+                    exit_price = float(bars["High"].max()) if is_long else float(bars["Low"].min())
+                    if outcome == "OPEN":
+                        outcome = "WIN" if sign * (exit_price - entry) > 0 else "LOSS"
                 pnl_pct = round(sign * (exit_price - entry) / entry * 100, 2)
                 r_mult = round(sign * (exit_price - entry) / risk, 2)
 
-        results.append({**row.to_dict(), "outcome": outcome, "exit_price": exit_price, "pnl_pct": pnl_pct, "r_mult": r_mult})
+        rec = {**row.to_dict(), "outcome": outcome, "exit_price": exit_price, "pnl_pct": pnl_pct, "r_mult": r_mult}
+        if run_options:
+            opt_sym = opt_strike = opt_expiry = opt_entry = opt_exit = opt_pnl_pct = None
+            if outcome != "NO_DATA":
+                c = find_option_contract(row["symbol"], ts, row["entry"], row["direction"], opt_moneyness)
+                if c.get("instrument_key"):
+                    opt_sym, opt_strike, opt_expiry = c["trading_symbol"], c["strike"], c["expiry"]
+                    opt_df = fetch_option_ohlc(c["instrument_key"], interval=interval, period=f"{days_span}d")
+                    if not opt_df.empty:
+                        opt_df.index = _to_ist_naive(opt_df.index)
+                        ob = opt_df[(opt_df.index >= ts) & (opt_df.index <= end_ts)]
+                        if not ob.empty:
+                            opt_entry = float(ob.iloc[0]["Open"]) or float(ob.iloc[0]["Close"])
+                            if outcome == "LOSS" and sl_ts is not None:
+                                at_sl = ob[ob.index >= sl_ts]
+                                opt_exit = float(at_sl.iloc[0]["Close"]) if not at_sl.empty else float(ob.iloc[-1]["Close"])
+                            else:
+                                opt_exit = float(ob["High"].max())
+                            if opt_entry > 0:
+                                opt_pnl_pct = round((opt_exit - opt_entry) / opt_entry * 100, 2)
+            rec.update({
+                "opt_symbol": opt_sym,
+                "opt_strike": opt_strike,
+                "opt_expiry": opt_expiry,
+                "opt_entry": opt_entry,
+                "opt_exit": opt_exit,
+                "opt_pnl_pct": opt_pnl_pct,
+            })
+        results.append(rec)
     progress.empty()
     return pd.DataFrame(results)
 
@@ -264,6 +375,10 @@ def main():
     require_short_oi = q2.checkbox("Require bearish OI (PCR <= 1.0) for SHORTs (uses Live OI)", value=False)
     check_next_day_10am = q3.checkbox("Check late entries (>=14:30) through next day 10:00 AM", value=True)
 
+    o1, o2 = st.columns(2)
+    run_options = o1.checkbox("🎯 Option Testing (nearest unexpired monthly contract)", value=False)
+    opt_moneyness = o2.selectbox("Option Strike", ["ATM", "ITM"], index=0, disabled=not run_options)
+
     filtered = raw_df[raw_df["direction"].isin(dirs)].copy()
     if skip_pre_open:
         ts = pd.to_datetime(filtered["timestamp"], errors="coerce")
@@ -287,7 +402,14 @@ def main():
     st.write(f"Loaded **{len(filtered)}** signals (after filters).")
 
     if st.button("🚀 Run Backtest", type="primary"):
-        res = backtest_signals(filtered.head(200), interval=interval, lookahead_days=lookahead, check_next_day_10am=check_next_day_10am)
+        res = backtest_signals(
+            filtered.head(200),
+            interval=interval,
+            lookahead_days=lookahead,
+            check_next_day_10am=check_next_day_10am,
+            run_options=run_options,
+            opt_moneyness=opt_moneyness,
+        )
         if fetch_oi or require_short_oi:
             oi_map = {sym: fetch_upstox_oi(sym) for sym in res["symbol"].unique()}
             res["pcr"] = res["symbol"].map(lambda s: oi_map.get(s, {}).get("pcr"))
@@ -306,6 +428,13 @@ def main():
         c2.metric("Win Rate", f"{win_rate}%", f"{wins}W / {losses}L")
         c3.metric("Total R-Multiple", f"{valid['r_mult'].sum():.2f}R")
         c4.metric("Avg Return %", f"{valid['pnl_pct'].mean():.2f}%")
+
+        if run_options and "opt_pnl_pct" in res.columns:
+            opt_valid = res.dropna(subset=["opt_pnl_pct"])
+            oc1, oc2, oc3 = st.columns(3)
+            oc1.metric("Options Evaluated", len(opt_valid))
+            oc2.metric("Avg Option Return %", f"{opt_valid['opt_pnl_pct'].mean():.2f}%" if not opt_valid.empty else "N/A")
+            oc3.metric("Option Wins / Losses", f"{(opt_valid['opt_pnl_pct'] > 0).sum()}W / {(opt_valid['opt_pnl_pct'] <= 0).sum()}L")
 
         if not valid.empty:
             valid_sorted = valid.sort_values("timestamp")

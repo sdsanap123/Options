@@ -395,54 +395,49 @@ def start_background_scanner():
                 except Exception:
                     pass
 
-                # Check market hours
-                if _is_market_hours():
-                    default_tickers = ALL_CATEGORIES.get("High Beta / Options Active", ALL_CATEGORIES["Nifty 50"])
-                    batch_data, err_msg = fetch_batch_intraday_data(default_tickers, interval="5m", period="5d")
-                    
-                    found_signals = []
-                    if not err_msg and batch_data:
-                        for ticker in default_tickers:
-                            pre_fetched = batch_data.get(ticker)
-                            if ticker in ("^NSEI", "^BSESN"):
-                                res = analyze_orb_vwap_index(ticker, interval="5m", period="5d", pre_fetched_df=pre_fetched)
-                            else:
-                                res = analyze_ticker(
-                                    ticker, interval="5m", period="5d",
-                                    pre_fetched_df=pre_fetched,
-                                    st_period=10, st_multiplier=1.2, min_vol_ratio=1.5
-                                )
-                            if res and res.get('setup_triggered'):
-                                found_signals.append(res)
-                    
-                    found_signals = filter_cooldown_signals(found_signals)
-                    BACKGROUND_WORKER_STATUS["last_scan_time"] = get_ist_now().strftime("%H:%M:%S IST")
-                    BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
+                # ponytail: market-hours gate removed so autorun works 24/7
+                default_tickers = ALL_CATEGORIES["Nifty 50"]
+                batch_data, err_msg = fetch_batch_intraday_data(default_tickers, interval="5m", period="5d")
+                
+                found_signals = []
+                if not err_msg and batch_data:
+                    for ticker in default_tickers:
+                        pre_fetched = batch_data.get(ticker)
+                        if ticker in ("^NSEI", "^BSESN"):
+                            res = analyze_orb_vwap_index(ticker, interval="5m", period="5d", pre_fetched_df=pre_fetched)
+                        else:
+                            res = analyze_ticker(
+                                ticker, interval="5m", period="5d",
+                                pre_fetched_df=pre_fetched,
+                                st_period=10, st_multiplier=1.2, min_vol_ratio=1.5
+                            )
+                        if res and res.get('setup_triggered'):
+                            found_signals.append(res)
+                
+                found_signals = filter_cooldown_signals(found_signals)
+                BACKGROUND_WORKER_STATUS["last_scan_time"] = get_ist_now().strftime("%H:%M:%S IST")
+                BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
 
-                    if found_signals:
-                        save_recommendations_batch(found_signals, validity_days=7)
+                if found_signals:
+                    save_recommendations_batch(found_signals, validity_days=7)
+                    
+                    if tg_token and tg_chat:
+                        tg_lines = [f"⚡ <b>BACKGROUND SCANNER: SETUP DETECTED ({len(found_signals)})</b>\n"]
+                        for sig in found_signals[:10]:
+                            sym = sig['symbol'].replace('.NS', '')
+                            d = sig['direction']
+                            p = sig['current_price']
+                            sl = sig['stop_loss']
+                            t = sig.get('target_2_0', p)
+                            vr = sig['volume_ratio']
+                            rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
+                            emoji = "🟢" if d == "LONG" else "🔴"
+                            tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
                         
-                        if tg_token and tg_chat:
-                            tg_lines = [f"⚡ <b>BACKGROUND SCANNER: SETUP DETECTED ({len(found_signals)})</b>\n"]
-                            for sig in found_signals[:10]:
-                                sym = sig['symbol'].replace('.NS', '')
-                                d = sig['direction']
-                                p = sig['current_price']
-                                sl = sig['stop_loss']
-                                t = sig.get('target_2_0', p)
-                                vr = sig['volume_ratio']
-                                rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
-                                emoji = "🟢" if d == "LONG" else "🔴"
-                                tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
-                            
-                            tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
-                            send_telegram_notification(tg_token, tg_chat, tg_msg)
+                        tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
+                        send_telegram_notification(tg_token, tg_chat, tg_msg)
 
-                    # Sleep 2 minutes between scans during market hours
-                    time.sleep(120)
-                else:
-                    BACKGROUND_WORKER_STATUS["last_scan_time"] = f"{get_ist_now().strftime('%H:%M:%S IST')} (Off-Market)"
-                    time.sleep(1800)
+                time.sleep(120)
 
             except Exception as e:
                 BACKGROUND_WORKER_STATUS["last_error"] = str(e)
@@ -574,7 +569,7 @@ st.sidebar.markdown("---")
 ticker_source = st.sidebar.selectbox(
     "Select Ticker List",
     options=["Nifty & Sensex Options", "Nifty 50", "Bank Nifty", "High Beta / Options Active", "All NSE Stocks", "Custom List"],
-    index=0
+    index=1
 )
 
 if ticker_source == "Nifty & Sensex Options":
@@ -655,37 +650,19 @@ refresh_seconds_map = {
 }
 
 if auto_refresh:
-    if _in_market:
-        # Show the real selectbox during market hours
-        refresh_choice = st.sidebar.selectbox(
-            "Auto-Refresh Interval",
-            options=["1 min", "2 min", "5 min", "10 min"],
-            index=list(refresh_seconds_map.keys()).index(
-                st.session_state.saved_refresh_choice
-                if st.session_state.saved_refresh_choice in refresh_seconds_map
-                else "1 min"
-            ),
-            help="Select auto-refresh interval during market hours."
-        )
-        # Persist user's choice whenever they change it
-        if refresh_choice != st.session_state.saved_refresh_choice:
-            st.session_state.saved_refresh_choice = refresh_choice
-        refresh_interval = refresh_seconds_map[refresh_choice]
-    else:
-        # Outside market hours — lock at 1 hour, show saved preference greyed out
-        refresh_choice = st.session_state.saved_refresh_choice  # restore label
-        refresh_interval = 3600  # 1 hour
-        st.sidebar.selectbox(
-            "Auto-Refresh Interval",
-            options=["1 min", "2 min", "5 min", "10 min"],
-            index=list(refresh_seconds_map.keys()).index(
-                st.session_state.saved_refresh_choice
-                if st.session_state.saved_refresh_choice in refresh_seconds_map
-                else "1 min"
-            ),
-            disabled=True,
-            help="Locked outside market hours. Resumes at market open (08:45 IST)."
-        )
+    refresh_choice = st.sidebar.selectbox(
+        "Auto-Refresh Interval",
+        options=["1 min", "2 min", "5 min", "10 min"],
+        index=list(refresh_seconds_map.keys()).index(
+            st.session_state.saved_refresh_choice
+            if st.session_state.saved_refresh_choice in refresh_seconds_map
+            else "1 min"
+        ),
+        help="Select auto-refresh interval (runs 24/7 including off-hours)."
+    )
+    if refresh_choice != st.session_state.saved_refresh_choice:
+        st.session_state.saved_refresh_choice = refresh_choice
+    refresh_interval = refresh_seconds_map[refresh_choice]
 else:
     # Auto-refresh disabled — still read preference for display
     refresh_choice = st.session_state.saved_refresh_choice
@@ -1390,6 +1367,8 @@ with tab3:
         # Present table
         display_cols = [c for c in display_cols if c in df_recs.columns]
         view_df = df_recs[display_cols].rename(columns=rename_map)
+        if "AI Score" in view_df.columns:
+            view_df["AI Score"] = pd.to_numeric(view_df["AI Score"], errors="coerce")
         st.dataframe(view_df, width='stretch')
 
         # CSV Export and Clear All Row
@@ -1457,40 +1436,10 @@ with tab3:
 
 # ── Autorefresh runner logic ──────────────────────────────────────────────────
 if auto_refresh:
-    _in_market_now = _is_market_hours()
-    _now_ist = get_ist_now()
-
-    if _in_market_now:
-        # ── In-market: scan at user's chosen interval ───────────────────────
-        st.sidebar.success(
-            f"🟢 **Market Open** — scanning every **{refresh_choice}**"
-        )
-        time.sleep(refresh_interval)
-        st.rerun()
-    else:
-        # ── Outside market hours: sleep 1 hour then re-check ─────────────
-        # Calculate next market open (08:45 IST next trading day)
-        _market_open_today = _now_ist.replace(hour=8, minute=45, second=0, microsecond=0)
-        if _now_ist < _market_open_today and _now_ist.weekday() < 5:
-            _next_open = _market_open_today
-        else:
-            # advance to next weekday
-            _days_ahead = 1
-            while (_now_ist + __import__('datetime').timedelta(days=_days_ahead)).weekday() >= 5:
-                _days_ahead += 1
-            _next_day = _now_ist + __import__('datetime').timedelta(days=_days_ahead)
-            _next_open = _next_day.replace(hour=8, minute=45, second=0, microsecond=0)
-
-        _mins_to_open = max(0, int((_next_open - _now_ist).total_seconds() // 60))
-        _hrs, _mins = divmod(_mins_to_open, 60)
-        _eta = f"{_hrs}h {_mins}m" if _hrs else f"{_mins}m"
-
-        st.sidebar.warning(
-            f"🔴 **Market Closed** — next check in **1 hour**\n"
-            f"🕓 Market opens in **{_eta}** | Saved interval: **{st.session_state.saved_refresh_choice}**"
-        )
-        time.sleep(3600)   # 1-hour heartbeat during off-hours
-        st.rerun()
+    _status = "🟢 **Market Open**" if _is_market_hours() else "🟡 **Off-Hours (Active)**"
+    st.sidebar.success(f"{_status} — scanning every **{refresh_choice}**")
+    time.sleep(refresh_interval)
+    st.rerun()
 
 st.sidebar.caption(
     f"🤖 **Background Server Scanner:** {'🟢 Active' if BACKGROUND_WORKER_STATUS['is_running'] else '⚪ Stopped'} "
