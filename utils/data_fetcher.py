@@ -14,6 +14,7 @@ from utils.indicators import (
 from utils import upstox_client
 
 logger = logging.getLogger(__name__)
+ENABLE_YFINANCE_FALLBACK = False  # ponytail: flip to True to re-enable yfinance price fallback
 
 def fetch_intraday_data(symbol: str, interval: str = "5m", period: str = "5d") -> Optional[pd.DataFrame]:
     """
@@ -24,6 +25,9 @@ def fetch_intraday_data(symbol: str, interval: str = "5m", period: str = "5d") -
         df_upstox = upstox_client.fetch_intraday_upstox(symbol, interval=interval, period=period)
         if df_upstox is not None and not df_upstox.empty:
             return df_upstox
+
+    if not ENABLE_YFINANCE_FALLBACK:
+        return None
 
     ticker_symbol = symbol
     if not ticker_symbol.endswith('.NS') and '.' not in ticker_symbol:
@@ -82,6 +86,9 @@ def fetch_batch_intraday_data(tickers: List[str], interval: str = "5m", period: 
         results = upstox_client.fetch_batch_upstox(tickers, interval=interval, period=period)
         if results:
             return results, None
+
+    if not ENABLE_YFINANCE_FALLBACK:
+        return {}, "Upstox returned no data and yfinance fallback is disabled."
 
     # Standardize tickers to have .NS suffix if needed
     standardized_tickers = []

@@ -52,9 +52,15 @@ def _load_instrument_map() -> Dict[str, str]:
     return _INSTRUMENT_MAP
 
 
+_INDEX_KEYS = {"^NSEI": "NSE_INDEX|Nifty 50"}
+
+
 def get_instrument_key(symbol: str) -> Optional[str]:
-    """Resolve a ticker like 'RELIANCE.NS' or 'RELIANCE' to an Upstox instrument_key."""
-    clean = symbol.replace(".NS", "").replace(".BO", "").strip().upper()
+    """Resolve a ticker like 'RELIANCE.NS', 'RELIANCE', or '^NSEI' to an Upstox instrument_key."""
+    upper = symbol.strip().upper()
+    if upper in _INDEX_KEYS:
+        return _INDEX_KEYS[upper]
+    clean = upper.replace(".NS", "").replace(".BO", "")
     return _load_instrument_map().get(clean)
 
 
@@ -150,7 +156,7 @@ def fetch_batch_upstox(
     _load_instrument_map()
 
     results: Dict[str, pd.DataFrame] = {}
-    valid_symbols = [s for s in symbols if not s.startswith("^")]
+    valid_symbols = [s for s in symbols if not s.startswith("^") or s.strip().upper() in _INDEX_KEYS]
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         future_to_sym = {

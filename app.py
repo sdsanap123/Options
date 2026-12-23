@@ -367,6 +367,42 @@ def _is_market_hours() -> bool:
     market_close = now_ist.replace(hour=15, minute=45, second=0, microsecond=0)
     return market_open <= now_ist <= market_close
 
+def _get_market_direction() -> tuple[str, float]:
+    """Return ('UP'|'DOWN'|'FLAT', pct_change) from Nifty 50 last ~1h (12 x 5m candles)."""
+    # ponytail: uses 12-candle return on ^NSEI; swap threshold/window if too noisy
+    try:
+        data, err = fetch_batch_intraday_data(["^NSEI"], interval="5m", period="5d")
+        df = data.get("^NSEI") if not err and data else None
+        if df is None or len(df) < 2:
+            return "FLAT", 0.0
+        prev = float(df["Close"].iloc[-min(12, len(df))])
+        last = float(df["Close"].iloc[-1])
+        pct = ((last - prev) / prev) * 100 if prev else 0.0
+        if pct >= 0.1:
+            return "UP", pct
+        if pct <= -0.1:
+            return "DOWN", pct
+        return "FLAT", pct
+    except Exception:
+        return "FLAT", 0.0
+
+def _apply_market_direction(signals: list[dict], market_dir: str) -> list[dict]:
+    """Prioritise trend-aligned signals; keep counter-trend only if very strong and mark them."""
+    if market_dir not in ("UP", "DOWN"):
+        return signals
+    kept = []
+    for s in signals:
+        d = s.get("direction")
+        is_counter = (market_dir == "UP" and d == "SHORT") or (market_dir == "DOWN" and d == "LONG")
+        ai_score = (s.get("ai_score") or {}).get("score", 0)
+        is_strong = ai_score >= 75 or float(s.get("volume_ratio", 0)) >= 2.5
+        if is_counter and not is_strong:
+            continue
+        s["strong_counter_trend"] = bool(is_counter)
+        kept.append(s)
+    kept.sort(key=lambda s: (s.get("strong_counter_trend", False), -((s.get("ai_score") or {}).get("score", 0))))
+    return kept
+
 # ── Background Scanner Daemon Thread (Runs 24/7 on Server / Cloud) ───────────
 BACKGROUND_WORKER_STATUS = {
     "is_running": False,
@@ -414,6 +450,8 @@ def start_background_scanner():
                         if res and res.get('setup_triggered'):
                             found_signals.append(res)
                 
+                market_dir, _ = _get_market_direction()
+                found_signals = _apply_market_direction(found_signals, market_dir)
                 found_signals = filter_cooldown_signals(found_signals)
                 BACKGROUND_WORKER_STATUS["last_scan_time"] = get_ist_now().strftime("%H:%M:%S IST")
                 BACKGROUND_WORKER_STATUS["last_found_count"] = len(found_signals)
@@ -432,7 +470,8 @@ def start_background_scanner():
                             vr = sig['volume_ratio']
                             rvol_str = f"🔥 <b>{vr:.2f}x</b>" if vr >= 2.0 else f"{vr:.2f}x"
                             emoji = "🟢" if d == "LONG" else "🔴"
-                            tg_lines.append(f"{emoji} <b>{sym}</b> ({d})\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
+                            ct_tag = " ⚡ <b>COUNTER-TREND</b>" if sig.get("strong_counter_trend") else ""
+                            tg_lines.append(f"{emoji} <b>{sym}</b> ({d}){ct_tag}\n• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n• Vol Ratio: {rvol_str}\n")
                         
                         tg_msg = "\n".join(tg_lines) + f"⏱️ <b>Time:</b> {get_ist_now().strftime('%H:%M:%S IST')}"
                         send_telegram_notification(tg_token, tg_chat, tg_msg)
@@ -446,8 +485,12 @@ def start_background_scanner():
     t = threading.Thread(target=_worker_loop, daemon=True)
     t.start()
 
-_SIGNAL_COOLDOWN: dict[tuple[str, str], float] = {}
-_COOLDOWN_LOCK = threading.Lock()
+@st.cache_resource
+def _get_cooldown_state():
+    # ponytail: cache_resource keeps cooldown alive across Streamlit reruns & threads
+    return {}, threading.Lock()
+
+_SIGNAL_COOLDOWN, _COOLDOWN_LOCK = _get_cooldown_state()
 COOLDOWN_SECONDS = 3600
 
 
@@ -830,6 +873,11 @@ def run_scan():
     if ai_enabled:
         found_signals.sort(key=lambda s: s.get('ai_score', {}).get('score', 0) if s.get('ai_score') else 0, reverse=True)
 
+    market_dir, market_pct = _get_market_direction()
+    st.session_state.market_dir = market_dir
+    st.session_state.market_pct = market_pct
+    found_signals = _apply_market_direction(found_signals, market_dir)
+
     found_signals = filter_cooldown_signals(found_signals)
 
     st.session_state.scan_results = found_signals
@@ -866,8 +914,9 @@ def run_scan():
                 ai_str = f" | AI: {sig['ai_score']['score']}/100" if sig.get('ai_score') else ""
                 
                 direction_emoji = "🟢" if d == "LONG" else "🔴"
+                ct_tag = " ⚡ <b>COUNTER-TREND</b>" if sig.get("strong_counter_trend") else ""
                 tg_lines.append(
-                    f"{direction_emoji} <b>{sym}</b> ({d})\n"
+                    f"{direction_emoji} <b>{sym}</b> ({d}){ct_tag}\n"
                     f"• Price: ₹{p:.2f} | SL: ₹{sl:.2f} | Target: ₹{t:.2f}\n"
                     f"• Vol Ratio: {rvol_str}{ai_str}\n"
                 )
@@ -1074,7 +1123,10 @@ with tab1:
     with col_stat1:
         display_timeframe = st.session_state.scan_params['timeframe'] if st.session_state.scan_params else timeframe
         display_tickers_count = st.session_state.scan_params['tickers_count'] if st.session_state.scan_params else len(tickers)
-        st.markdown(f"**Last Scanned At:** `{st.session_state.last_scan_time}` | **Timeframe:** `{display_timeframe}` | **Total Tickers:** `{display_tickers_count}`")
+        mkt_dir = st.session_state.get("market_dir")
+        mkt_pct = st.session_state.get("market_pct", 0.0)
+        mkt_str = f" | **Market:** `{mkt_dir} ({mkt_pct:+.2f}%)`" if mkt_dir else ""
+        st.markdown(f"**Last Scanned At:** `{st.session_state.last_scan_time}` | **Timeframe:** `{display_timeframe}` | **Total Tickers:** `{display_tickers_count}`{mkt_str}")
     with col_stat2:
         if st.session_state.last_scan_time != "Never":
             st.success(f"Found {len(st.session_state.scan_results)} setups!")
@@ -1127,10 +1179,17 @@ with tab1:
                     f'{emoji} {sentiment}{rf_str}</span>'
                 )
 
+            ct_badge_html = (
+                '<span style="background:rgba(255,152,0,0.2);border:1px solid #ff9800;'
+                'color:#ffb74d;padding:3px 10px;border-radius:20px;font-weight:700;font-size:0.85rem;margin-left:6px;">'
+                '⚡ STRONG COUNTER-TREND</span>'
+                if signal.get("strong_counter_trend") else ""
+            )
+
             html_content = f"""<div class="{card_class}">
 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; flex-wrap: wrap; gap: 0.4rem;">
 <div style="display:flex;align-items:center;flex-wrap:wrap;gap:0.3rem;">
-<span style="font-size: 1.4rem; font-weight: bold; color: #fff;">{symbol}</span>{score_badge_html}{news_badge_html}
+<span style="font-size: 1.4rem; font-weight: bold; color: #fff;">{symbol}</span>{score_badge_html}{news_badge_html}{ct_badge_html}
 </div>
 <span style="background: rgba(255,255,255,0.15); padding: 3px 10px; border-radius: 20px; font-weight: bold; color: {text_color};">{badge}</span>
 </div>
